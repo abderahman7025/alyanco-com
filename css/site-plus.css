@@ -1,0 +1,116 @@
+/* ALYA & CO. : corrections communes à toutes les pages.
+   Chargé après les styles de chaque page, donc prioritaire à spécificité égale. */
+
+/* ── Contraste (WCAG AA) ─────────────────────────────────────────
+   Sur fond clair : doré et gris plus foncés (contraste >= 4,5:1 sur la crème).
+   Sur fond sombre : on garde les teintes claires d'origine. */
+:root {
+  --gold: #866631;
+  --light: #74625A;
+}
+.announcement, .article-cta, .blog-hero, .btn-add, .btn-dark, .btn-primary,
+.cart-notif, .cat-btn.active, .collection-hero, .comparison-table th, .confirm-hero,
+.contact-bottom, .contact-info, .cta-section, .cta-strip, .delivery-table th,
+.faq-cta, .faq-hero, .form-submit, .free-shipping-note, .impact-item, .newsletter-btn,
+.page-hero, .payment-tab.active, .products-section, .products-section.dark,
+.progress-step.active .progress-num, .promo-btn, .sidebar-product, .story-strip-image,
+.story-visual-inner.dark-bg, .timeline-section, .values-section, footer {
+  --gold: #C9A96A;
+  --light: #BFAE9F;
+}
+
+/* ── Clavier : repère de focus visible ── */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+a:focus:not(:focus-visible), button:focus:not(:focus-visible) { outline: none; }
+
+/* ── Apparition des sections : plus courte et plus discrète ── */
+.reveal {
+  transform: translateY(14px);
+  transition-duration: .5s !important;
+}
+
+/* ── Mouvement réduit (préférence système) ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .announcement-track, .promo-banner-inner { animation: none !important; }
+}
+
+/* ── Accueil : vidéo produit à la place des bulles ── */
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── Fiches produits : photo plus grande, moins de vide ── */
+.product-hero-image .gallery-main-wrap { padding: 16px; }
+.product-hero-image .gallery-main-wrap img,
+.product-hero-image .gallery-main-wrap video {
+  width: 100%;
+  max-width: 560px;
+  max-height: 560px;
+  animation: none;
+}
+@media (max-width: 768px) {
+  .product-hero-image .gallery-main-wrap img,
+  .product-hero-image .gallery-main-wrap video { max-height: 70vw; }
+}
+
+/* Tableau "Caractéristiques" : bordure complète au lieu du trait doré à gauche */
+.desc-specs li {
+  border-left: 0;
+  border: 1px solid rgba(134, 102, 49, 0.14);
+}
+
+/* ── Barre "Ajouter au panier" fixe sur mobile (créée par site-plus.js) ── */
+.sticky-atc {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 80;
+  display: none;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  background: rgba(250, 246, 241, 0.97);
+  border-top: 1px solid rgba(134, 102, 49, 0.18);
+  transform: translateY(100%);
+  transition: transform .3s cubic-bezier(.22, 1, .36, 1);
+}
+.sticky-atc.show { transform: translateY(0); }
+.sticky-atc-info { flex: 1; min-width: 0; }
+.sticky-atc-name {
+  font-size: 13px;
+  color: var(--dark);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sticky-atc-price { font-size: 15px; font-weight: 500; color: var(--dark); }
+.sticky-atc-btn {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 0;
+  background: var(--dark);
+  color: #FAF6F1;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .sticky-atc { display: flex; }
+  body.has-sticky-atc { padding-bottom: 72px; }
+}

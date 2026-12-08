@@ -207,18 +207,18 @@ body.cursor-hover .cursor-dot { width: 14px; height: 14px; background: var(--gol
 body.cursor-hover .cursor-ring { width: 60px; height: 60px; opacity: 0.3; }
 .announcement { background: var(--dark); color: var(--sand); padding: 10px 0; overflow: hidden; position: relative; z-index: 100; }
 .announcement-track { display: flex; width: max-content; animation: ticker 20s linear infinite; }
-.announcement-item { font-family: var(--font-sans); font-size: 11px; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; padding: 0 60px; display: flex; align-items: center; gap: 12px; white-space: nowrap; flex-shrink: 0; }
-.announcement-item::before { content: '✦'; color: var(--gold); font-size: 8px; }
+.announcement-item { font-family: var(--font-sans); font-size: 12px; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; padding: 0 60px; display: flex; align-items: center; gap: 12px; white-space: nowrap; flex-shrink: 0; }
+.announcement-item::before { content: '✦'; color: var(--gold); font-size: 11px; }
 @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 nav { position: sticky; top: 0; z-index: 90; padding: 0 60px; height: 72px; display: flex; align-items: center; justify-content: space-between; background: rgba(250, 246, 241, 0.85); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(184, 151, 90, 0.12); transition: all 0.4s var(--ease); }
 .nav-logo { font-family: var(--font-serif); font-size: 22px; font-weight: 500; letter-spacing: 0.12em; color: var(--dark); text-decoration: none; }
 .nav-links { display: flex; gap: 40px; list-style: none; }
-.nav-links a { font-size: 11px; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--mid); text-decoration: none; transition: color 0.3s; position: relative; padding: 12px 4px; }
+.nav-links a { font-size: 12px; font-weight: 400; letter-spacing: 0.15em; text-transform: uppercase; color: var(--mid); text-decoration: none; transition: color 0.3s; position: relative; padding: 12px 4px; }
 .nav-links a::after { content: ''; position: absolute; bottom: 8px; left: 0; width: 0; height: 1px; background: var(--gold); transition: width 0.3s var(--ease); }
 .nav-links a:hover, .nav-links a.active { color: var(--dark); }
 .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
 .nav-right { display: flex; align-items: center; gap: 24px; }
-.nav-cart { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--dark); text-decoration: none; display: flex; align-items: center; gap: 8px; font-weight: 400; }
+.nav-cart { font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--dark); text-decoration: none; display: flex; align-items: center; gap: 8px; font-weight: 400; }
 .cart-icon { font-size: 18px; }
 .menu-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; background: none; border: none; }
 .menu-toggle span { display: block; width: 22px; height: 1.5px; background: var(--dark); transition: all 0.3s var(--ease); }
@@ -230,7 +230,7 @@ nav { position: sticky; top: 0; z-index: 90; padding: 0 60px; height: 72px; disp
 .collection-hero-bg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
 .collection-hero-bg-text { font-family: var(--font-serif); font-size: 280px; font-weight: 600; color: rgba(184,151,90,0.07); white-space: nowrap; user-select: none; }
 .collection-hero-content { position: relative; z-index: 1; }
-.collection-eyebrow { font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; display: flex; align-items: center; justify-content: center; gap: 16px; }
+.collection-eyebrow { font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; display: flex; align-items: center; justify-content: center; gap: 16px; }
 .collection-eyebrow::before, .collection-eyebrow::after { content: ''; width: 40px; height: 1px; background: var(--gold); }
 .collection-title { font-family: var(--font-serif); font-size: clamp(48px, 6vw, 88px); font-weight: 300; color: var(--dark); line-height: 1.05; margin-bottom: 24px; }
 .collection-title em { font-style: italic; color: var(--gold); }
@@ -238,10 +238,10 @@ nav { position: sticky; top: 0; z-index: 90; padding: 0 60px; height: 72px; disp
 .collection-stats { display: flex; gap: 48px; justify-content: center; padding-top: 40px; border-top: 1px solid rgba(184,151,90,0.15); margin-top: 40px; }
 .stat-item { text-align: center; }
 .stat-num { font-family: var(--font-serif); font-size: 32px; font-weight: 300; color: var(--dark); line-height: 1; }
-.stat-label { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--light); margin-top: 6px; }
+.stat-label { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--light); margin-top: 6px; }
 .products-section { padding: 80px; }
 .section-header { text-align: center; margin-bottom: 56px; }
-.section-eyebrow { font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; display: flex; align-items: center; justify-content: center; gap: 16px; }
+.section-eyebrow { font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; display: flex; align-items: center; justify-content: center; gap: 16px; }
 .section-eyebrow::before, .section-eyebrow::after { content: ''; width: 40px; height: 1px; background: var(--gold); }
 .section-title { font-family: var(--font-serif); font-size: clamp(32px, 3.5vw, 48px); font-weight: 300; color: var(--dark); line-height: 1.2; }
 .section-title em { font-style: italic; color: var(--gold); }
@@ -251,10 +251,10 @@ nav { position: sticky; top: 0; z-index: 90; padding: 0 60px; height: 72px; disp
 .product-image { aspect-ratio: 1; overflow: hidden; background: linear-gradient(135deg, var(--sand) 0%, var(--warm) 100%); display: flex; align-items: center; justify-content: center; }
 .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease); }
 .product-card:hover .product-image img { transform: scale(1.05); }
-.product-badge { position: absolute; top: 16px; left: 16px; background: var(--gold); color: var(--white); font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; padding: 6px 12px; }
+.product-badge { position: absolute; top: 16px; left: 16px; background: var(--gold); color: var(--white); font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; padding: 6px 12px; }
 .product-info { padding: 24px; }
-.product-stars { font-size: 11px; color: var(--gold); margin-bottom: 6px; }
-.product-stars span { color: var(--light); font-size: 10px; margin-left: 4px; }
+.product-stars { font-size: 12px; color: var(--gold); margin-bottom: 6px; }
+.product-stars span { color: var(--light); font-size: 11px; margin-left: 4px; }
 .product-name { font-family: var(--font-serif); font-size: 17px; font-weight: 400; color: var(--dark); line-height: 1.4; margin-bottom: 8px; }
 .product-desc { font-size: 12px; color: var(--light); line-height: 1.6; margin-bottom: 16px; }
 .product-bottom { display: flex; align-items: center; justify-content: space-between; }
@@ -267,7 +267,7 @@ nav { position: sticky; top: 0; z-index: 90; padding: 0 60px; height: 72px; disp
 .story-strip-image { background: var(--dark); display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; }
 .story-strip-image-inner { font-family: var(--font-serif); font-size: 140px; font-weight: 600; color: rgba(255,255,255,0.05); user-select: none; }
 .story-strip-content { padding: 60px 80px; display: flex; flex-direction: column; justify-content: center; background: var(--warm); }
-.story-eyebrow { font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; display: flex; align-items: center; gap: 16px; }
+.story-eyebrow { font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; display: flex; align-items: center; gap: 16px; }
 .story-eyebrow::before { content: ''; width: 30px; height: 1px; background: var(--gold); }
 .story-title { font-family: var(--font-serif); font-size: clamp(28px, 3vw, 44px); font-weight: 300; color: var(--dark); margin-bottom: 20px; line-height: 1.25; }
 .story-title em { font-style: italic; color: var(--gold); }
@@ -282,7 +282,7 @@ nav { position: sticky; top: 0; z-index: 90; padding: 0 60px; height: 72px; disp
 .newsletter-form { display: flex; max-width: 480px; margin: 0 auto; border: 1px solid var(--dark); }
 .newsletter-input { flex: 1; padding: 18px 24px; background: transparent; border: none; outline: none; font-family: var(--font-sans); font-size: 13px; color: var(--dark); }
 .newsletter-input::placeholder { color: var(--light); }
-.newsletter-btn { padding: 18px 32px; background: var(--dark); color: var(--cream); border: none; font-family: var(--font-sans); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; cursor: none; transition: background 0.3s; }
+.newsletter-btn { padding: 18px 32px; background: var(--dark); color: var(--cream); border: none; font-family: var(--font-sans); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; cursor: none; transition: background 0.3s; }
 .newsletter-btn:hover { background: var(--gold); }
 footer { background: var(--dark); color: var(--cream); padding: 80px; }
 .footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 60px; padding-bottom: 60px; border-bottom: 1px solid rgba(255,255,255,0.08); margin-bottom: 40px; }
@@ -291,7 +291,7 @@ footer { background: var(--dark); color: var(--cream); padding: 80px; }
 .footer-socials { display: flex; gap: 16px; }
 .footer-social { width: 40px; height: 40px; border: 1px solid rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: var(--light); text-decoration: none; font-size: 14px; transition: all 0.3s; }
 .footer-social:hover { border-color: var(--gold); color: var(--gold); }
-.footer-col-title { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 24px; }
+.footer-col-title { font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 24px; }
 .footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
 .footer-links a { font-size: 13px; color: var(--light); text-decoration: none; transition: color 0.3s; }
 .footer-links a:hover { color: var(--cream); }
@@ -309,6 +309,17 @@ body::before { content: ''; position: fixed; inset: 0; background-image: url("da
 @media (max-width: 600px) { .product-stars { flex-wrap: wrap; } .product-stars > span:last-child { display: block; width: 100%; margin-top: 2px; } }
 @media(max-width:600px){.footer-legal{display:none!important;}}
 </style>
+<link rel="stylesheet" href="/css/site-plus.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ALYA &amp; CO.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://alyanco.com/collection-gants">
+<meta property="og:title" content="Collection Gants Exfoliants Soie de Mûrier — ALYA &amp; CO.">
+<meta property="og:description" content="Collection gants exfoliants soie de mûrier certifiés OEKO TEX®. Corps, visage, accessoires cheveux. 100% naturel, bio. Livraison offerte dès 45€ — ALYA & CO.">
+<meta property="og:image" content="https://alyanco.com/images/og/pack-1an-full-body.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -366,12 +377,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="products-grid">
     <a href="produits/pack-1an-full-body" class="product-card reveal reveal-delay-1">
       <div class="product-image">
-        <img src="/images/produits/pack-1an-full-body.webp" alt="Pack 1 An Full&nbsp;Body">
+        <img src="/images/produits/pack-1an-full-body.webp" alt="Pack 1 An Full&nbsp;Body" loading="lazy" decoding="async">
         <div class="product-badge">Bestseller</div>
       </div>
       <div class="product-info">
         <div class="product-name">Pack 1 An Full&nbsp;Body</div>
-        <div class="product-stars">★★★★★ 4.9/5 <span>- 542 avis <span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid #A8958A;color:#A8958A;font-size:9px;font-weight:500;vertical-align:text-bottom;">✓</span></span></div>
+        <div class="product-stars">★★★★★ 4.9/5 <span>- 542 avis <span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid #A8958A;color:#A8958A;font-size:11px;font-weight:500;vertical-align:text-bottom;">✓</span></span></div>
         <div class="product-desc">Corps + visage. Peau douce toute l'année. Économisez 48% vs l'achat séparé.</div>
         <div class="product-bottom">
           <div class="product-price"><span class="price-current">29,99€</span><span class="price-old">39,99€</span></div>
@@ -381,11 +392,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     <a href="produits/gant-corps" class="product-card reveal reveal-delay-2">
       <div class="product-image">
-        <img src="/images/produits/gant-corps.webp" alt="Gant exfoliant corps">
+        <img src="/images/produits/gant-corps.webp" alt="Gant exfoliant corps" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <div class="product-name">Gant Exfoliant Corps — Soie de Mûrier</div>
-        <div class="product-stars">★★★★★ 4.8/5 <span>- 216 avis <span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid #A8958A;color:#A8958A;font-size:9px;font-weight:500;vertical-align:text-bottom;">✓</span></span></div>
+        <div class="product-stars">★★★★★ 4.8/5 <span>- 216 avis <span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid #A8958A;color:#A8958A;font-size:11px;font-weight:500;vertical-align:text-bottom;">✓</span></span></div>
         <div class="product-desc">Gommage doux pour le corps. Hypoallergénique, toutes peaux. Résultats visibles dès la 1ère utilisation.</div>
         <div class="product-bottom">
           <div class="product-price"><span class="price-current">24,99€</span></div>
@@ -395,11 +406,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     <a href="produits/gant-visage" class="product-card reveal reveal-delay-3">
       <div class="product-image">
-        <img src="/images/produits/gant-visage.webp" alt="Gant exfoliant visage">
+        <img src="/images/produits/gant-visage.webp" alt="Gant exfoliant visage" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <div class="product-name">Gant Exfoliant Visage — Soie de Mûrier</div>
-        <div class="product-stars">★★★★★ 4.8/5 <span>- 334 avis <span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid #A8958A;color:#A8958A;font-size:9px;font-weight:500;vertical-align:text-bottom;">✓</span></span></div>
+        <div class="product-stars">★★★★★ 4.8/5 <span>- 334 avis <span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid #A8958A;color:#A8958A;font-size:11px;font-weight:500;vertical-align:text-bottom;">✓</span></span></div>
         <div class="product-desc">Ultra-doux pour le visage. Élimine les cellules mortes, anti-acné, anti-points noirs.</div>
         <div class="product-bottom">
           <div class="product-price"><span class="price-current">14,99€</span></div>
@@ -409,11 +420,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </a>
     <a href="produits/chouchou-soie" class="product-card reveal reveal-delay-4">
       <div class="product-image">
-        <img src="/images/produits/chouchou-soie.webp" alt="Chouchou satin">
+        <img src="/images/produits/chouchou-soie.webp" alt="Chouchou satin" loading="lazy" decoding="async">
       </div>
       <div class="product-info">
         <div class="product-name">Chouchou Tenue Parfaite — Satin</div>
-        <div class="product-stars">★★★★★ 4.8/5 <span>- 65 avis <span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid #A8958A;color:#A8958A;font-size:9px;font-weight:500;vertical-align:text-bottom;">✓</span></span></div>
+        <div class="product-stars">★★★★★ 4.8/5 <span>- 65 avis <span style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid #A8958A;color:#A8958A;font-size:11px;font-weight:500;vertical-align:text-bottom;">✓</span></span></div>
         <div class="product-desc">Satin de mûrier. Préserve vos cheveux, évite la casse, les nœuds et les frisottis.</div>
         <div class="product-bottom">
           <div class="product-price"><span class="price-current">5,39€</span><span class="price-old">8,99€</span></div>
@@ -508,5 +519,6 @@ window.addEventListener('scroll', () => { document.querySelector('nav').style.bo
 <script src="/newsletter-popup.js"></script>
 <script src="/js/i18n.js"></script>
 <script src="/prices.js"></script>
+<script src="/js/site-plus.js" defer></script>
 </body>
 </html>
