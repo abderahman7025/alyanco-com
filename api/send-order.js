@@ -192,6 +192,13 @@ const PACK_COMPOSITIONS = {
   'pack-dentifrice-3m':  [{ id: 'dentifrice-siwak', qty: 3 }]
 };
 
+// Vignette JPG absolue pour les e-mails (les messageries n'affichent ni les chemins relatifs ni toujours le WebP)
+const EMAIL_IMAGE_IDS = new Set(['brosse-siwak','tetes-recharges','dentifrice-siwak','pack-siwak-complet','gant-corps','gant-visage','pack-1an-full-body','chouchou-soie','pack-tetes-x3','pack-dentifrice-3m','sac-cadeau']);
+function emailImage(item) {
+  const id = String(item && item.id || '');
+  return EMAIL_IMAGE_IDS.has(id) ? `https://alyanco.com/images/produits/email/${id}.jpg` : 'https://alyanco.com/favicon.svg';
+}
+
 async function decrementStock(items) {
   const url   = process.env.upstash_redis_rest_KV_REST_API_URL   || process.env.UPSTASH_REDIS_REST_URL   || process.env.KV_REST_API_URL;
   const token = process.env.upstash_redis_rest_KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
@@ -389,7 +396,7 @@ export default async function handler(req, res) {
         <table cellpadding="0" cellspacing="0" border="0">
           <tr>
             <td style="padding-right:16px;vertical-align:middle;">
-              <img src="${item.image}" alt="${item.name}" width="60" height="60"
+              <img src="${emailImage(item)}" alt="" width="60" height="60"
                 style="width:60px;height:60px;object-fit:cover;display:block;background:#EAD1BF;">
             </td>
             <td style="vertical-align:middle;">

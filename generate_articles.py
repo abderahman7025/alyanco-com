@@ -262,7 +262,7 @@ RELATED_SIWAK = [
 RELATED_PEAU = [
     {'url':'exfoliation-erreurs','img':IMGS['exfol'],'alt':'Erreurs exfoliation','cat':'Soie & Peau','title':'Exfoliation : les erreurs que tout le monde fait','time':'5 min de lecture'},
     {'url':'peau-sensible-exfoliation','img':IMGS['sensible'],'alt':'Peau sensible','cat':'Soie & Peau','title':'Peau sensible : les 5 règles d\'or pour une exfoliation sans irritation','time':'5 min de lecture'},
-    {'url':'soie-murier-superieure-gants','img':'https://cdn.shopify.com/s/files/1/0779/8259/7466/files/Copie_de_Copie_de_93_1000_x_1333_px_1000_x_1000_px_3.png','alt':'Soie de mûrier','cat':'Soie & Peau','title':'Pourquoi la soie de mûrier est supérieure à tous les autres gants exfoliants','time':'5 min de lecture'},
+    {'url':'soie-murier-superieure-gants','img':'/images/produits/gant-corps.webp','alt':'Soie de mûrier','cat':'Soie & Peau','title':'Pourquoi la soie de mûrier est supérieure à tous les autres gants exfoliants','time':'5 min de lecture'},
 ]
 RELATED_ECO = [
     {'url':'zero-dechet-salle-de-bain','img':IMGS['eco'],'alt':'Zéro déchet','cat':'Éco-responsabilité','title':'Zéro déchet dans sa salle de bain : le guide complet','time':'4 min de lecture'},
