@@ -369,7 +369,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="product-hero-image reveal">
     <div class="product-hero-image-deco"></div>
     
-    <img src="../images/pack-dentifrice.webp" alt="Pack Dentifrices Siwak en Poudre 3 mois ALYA & CO.">
+    <div class="gallery-main-wrap">
+      <img src="../images/pack-dentifrice-ia.webp" alt="Pack Dentifrices Siwak en Poudre 3 mois ALYA & CO.">
+    </div>
+    <div class="gallery-thumbs">
+      <button class="gallery-thumb active" onclick="switchGallery(this, '../images/pack-dentifrice-ia.webp')">
+        <img src="../images/pack-dentifrice-ia.webp" alt="Pack Dentifrices Siwak en Poudre 3 mois ALYA & CO.">
+      </button>
+      <button class="gallery-thumb" onclick="switchGallery(this, '../images/pack-dentifrice.webp')">
+        <img src="../images/pack-dentifrice.webp" alt="Pack Dentifrices Siwak en Poudre 3 mois ALYA & CO.">
+      </button>
+      <button class="gallery-thumb gallery-thumb-video" type="button" aria-label="Voir la vidéo du produit" data-video="/videos/pack-dentifrice-3m.mp4" data-poster="/videos/pack-dentifrice-3m.jpg">
+        <img src="/videos/pack-dentifrice-3m.jpg" alt="Vidéo du produit" loading="lazy">
+      </button>
+    </div>
   </div>
   <div class="product-hero-info reveal reveal-delay-1">
     <div class="product-top-info">
@@ -840,6 +853,7 @@ function switchGallery(el, src) {
 </script>
 <script src="/newsletter-popup.js"></script>
 <script src="/js/stock-display.js"></script>
+<script src="/js/product-video.js"></script>
 <script src="/js/i18n.js"></script>
 <script src="/prices.js"></script>
 </body>
