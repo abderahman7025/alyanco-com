@@ -4,8 +4,23 @@
 
   /* Apparition des sections : déclenchée dès que le bloc entre à l'écran
      (l'observateur de chaque page attend 15 % du bloc, ce qui laisse de grands vides). */
-  var reveals = document.querySelectorAll('.reveal');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Cartes et blocs répétés : apparition en cascade, même s'ils n'ont pas la classe .reveal */
+  var CASCADE = '.product-card, .review-card, .blog-card, .value-item, .values-grid > *, .faq-item, .impact-item, .timeline-item';
+  document.querySelectorAll(CASCADE).forEach(function (el) {
+    if (!el.classList.contains('reveal') && !el.closest('.reveal')) el.classList.add('m-in');
+  });
+  /* Décalage progressif entre éléments voisins (max 6 pas) */
+  var seen = new Set();
+  document.querySelectorAll('.reveal, .m-in').forEach(function (el) {
+    var parent = el.parentElement; if (!parent || seen.has(parent)) return; seen.add(parent);
+    var k = 0;
+    Array.prototype.forEach.call(parent.children, function (c) {
+      if (c.classList.contains('reveal') || c.classList.contains('m-in')) { c.style.setProperty('--i', Math.min(k, 6)); k++; }
+    });
+  });
+  var reveals = document.querySelectorAll('.reveal, .m-in');
   if (reveals.length) {
     if (reduce || !('IntersectionObserver' in window)) {
       reveals.forEach(function (el) { el.classList.add('visible'); });
@@ -58,5 +73,22 @@
       var visible = entries[0].isIntersecting || entries[0].boundingClientRect.top > 0;
       bar.classList.toggle('show', !visible);
     }).observe(atc);
+  }
+
+  /* Navigation : cachée en descendant, visible en remontant */
+  var nav = document.querySelector('nav');
+  if (nav && !reduce) {
+    var lastY = window.scrollY, ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function () {
+        var y = window.scrollY;
+        nav.classList.toggle('nav-scrolled', y > 10);
+        var menuOpen = document.querySelector('.mobile-nav.open, .mobile-nav.active, body.menu-open');
+        if (!menuOpen && y > 400 && y > lastY + 4) nav.classList.add('nav-hidden');
+        else if (y < lastY - 4 || y < 400) nav.classList.remove('nav-hidden');
+        lastY = y; ticking = false;
+      });
+    }, { passive: true });
   }
 })();
