@@ -6,7 +6,7 @@ window.ALYA_T_IT = {
   _lang: 'it',
 
   announce: [
-    'Spedizione Mondial Relay 72h gratuita da 45€*',
+    'Spedizione Mondial Relay gratuita in punto di ritiro da 45 € (FR, BE, LU, DE, NL)',
     '100% Naturale · Biologico · Ecologico',
     'Certificato OEKO TEX® Standard 100',
     'Oltre 1500 recensioni ★ 4,8/5'
@@ -106,8 +106,8 @@ window.ALYA_T_IT = {
     val2_text:   'Zero plastica inutile, testine biodegradabili, guanti senza prodotto chimico. Prendersi cura di sé senza danneggiare il pianeta.',
     val3_title:  'Certificato OEKO TEX®',
     val3_text:   'I nostri guanti sono certificati OEKO TEX® Standard 100 — nessuna sostanza tossica nella produzione. Una garanzia di qualità e sicurezza.',
-    val4_title:  'Consegna 72h Gratuita',
-    val4_text:   'Consegna Mondial Relay 72h gratuita da €45* di acquisto. Tutti i nostri prodotti sono in stock in Francia, pronti per essere spediti immediatamente.',
+    val4_title:  'Consegna 48–72h Gratuita',
+    val4_text:   'Consegna Mondial Relay 48–72h gratuita da €45 di acquisto. Tutti i nostri prodotti sono in stock in Francia, pronti per essere spediti immediatamente.',
 
     test_ey:     'Recensioni clienti',
     test_title:  'Si fidano <em>di noi</em>',
@@ -186,13 +186,13 @@ window.ALYA_T_IT = {
     a12: 'Il guanto è 100% naturale e privo di prodotti chimici. Si prega di consultare il medico prima dell\'uso.',
 
     q13: 'La spedizione è gratuita?',
-    a13: 'Sì! <strong>La spedizione Mondial Relay è gratuita per qualsiasi ordine da 45€*</strong> (Francia, Belgio, Lussemburgo, Germania & Paesi Bassi).',
+    a13: 'Sì! <strong>La spedizione Mondial Relay è gratuita per qualsiasi ordine da 45 €</strong> (Francia, Belgio, Lussemburgo, Germania & Paesi Bassi).',
 
     q14: 'Quando viene spedito il mio ordine?',
     a14: 'Gli ordini effettuati <strong>prima delle 14h</strong> vengono spediti lo stesso giorno (dal lunedì al venerdì). Riceverai un\'email di conferma con il numero di tracciamento.',
 
     q15: 'Qual è il tempo di consegna?',
-    a15: '<strong>Mondial Relay:</strong> 2-5 giorni lavorativi. <strong>Colissimo:</strong> 2-3 giorni lavorativi.',
+    a15: 'Spediamo entro <strong>24–48 ore lavorative</strong>. Poi: <strong>Mondial Relay:</strong> 48–72 ore lavorative in punto di ritiro. <strong>Colissimo:</strong> 24–48 ore lavorative a domicilio.',
 
     q16: 'Posso modificare o annullare il mio ordine?',
     a16: 'Puoi modificare o annullare l\'ordine <strong>prima della spedizione</strong>, contattandoci rapidamente all\'indirizzo <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
@@ -204,13 +204,13 @@ window.ALYA_T_IT = {
     a18: 'Sì, assolutamente. Tutti i pagamenti vengono elaborati tramite <strong>Stripe</strong>. Le transazioni sono crittografate in SSL/TLS. I tuoi dati bancari non vengono mai memorizzati sui nostri server.',
 
     q19: 'Quali metodi di pagamento accettate?',
-    a19: 'Accettiamo tutte le <strong>carte bancarie</strong> (Visa, Mastercard, American Express), oltre ad <strong>Apple Pay e Google Pay</strong>. Il pagamento è elaborato in modo 100% sicuro tramite Stripe.',
+    a19: 'Accettiamo <strong>carte bancarie</strong>: Visa, Mastercard, American Express e CB. Al pagamento, <strong>Apple Pay o Google Pay</strong> compaiono solo se dispositivo e browser li supportano. Pagamento sicuro con Stripe.',
 
     cq1: 'Quali sono i tempi di consegna?',
-    ca1: 'La consegna standard via Mondial Relay richiede 3-5 giorni lavorativi. La consegna express a domicilio (Colissimo) richiede 2-3 giorni lavorativi.',
+    ca1: 'Spediamo entro 24–48 ore lavorative dalla Francia. Poi Mondial Relay consegna in punto di ritiro in 48–72 ore lavorative, Colissimo a domicilio in 24–48 ore lavorative.',
 
     cq2: 'La spedizione è davvero gratuita?',
-    ca2: 'Sì! La spedizione Mondial Relay è gratuita da 45€* (FR, BE, LU, DE & NL). Al di sotto, si applica una tariffa fissa di 3,90€.',
+    ca2: 'Sì, da 45 € la spedizione Mondial Relay in punto di ritiro è gratuita (FR, BE, LU, DE e NL). Al di sotto, da 4,15 € in base al peso. La consegna a domicilio Colissimo parte da 6,30 € e non è mai gratuita, qualunque sia l\'importo.',
 
     cq3: 'Posso restituire un prodotto?',
     ca3: 'I nostri prodotti sono articoli di igiene personale. Non possono essere restituiti né rimborsati.',
@@ -228,7 +228,7 @@ window.ALYA_T_IT = {
     ca7: 'Una testina di ricambio Siwak dura in media 4-6 settimane con uso quotidiano.',
 
     cq8: 'Posso pagare a rate?',
-    ca8: 'Accettiamo carte bancarie (Visa, Mastercard, Amex), Apple Pay e Google Pay. Pagamento 100% sicuro tramite Stripe.',
+    ca8: 'Accettiamo carte bancarie (Visa, Mastercard, American Express, CB). Apple Pay o Google Pay compaiono solo su dispositivi compatibili. Pagamento sicuro con Stripe.',
 
     no_results:  'Nessun risultato trovato',
     cta_eyebrow: 'Hai bisogno di aiuto?',
@@ -311,9 +311,9 @@ window.ALYA_T_IT = {
   livraison: {
     eyebrow:    'Servizio clienti',
     title:      'La tua<br><em>Spedizione</em>',
-    sub:        'Spedizione Mondial Relay 72h gratuita da 45€* di acquisto.',
+    sub:        'Spedizione Mondial Relay 48–72h gratuita da 45 € di acquisto.',
     i1_title:   'Gratuita da 45€',
-    i1_text:    'La spedizione Mondial Relay è gratuita da 45€*. Al di sotto, si applica una tariffa fissa.',
+    i1_text:    'La spedizione Mondial Relay è gratuita da 45 €. Al di sotto, si applicano costi in base al peso.',
     i2_title:   'Spedizione rapida',
     i2_text:    'I tuoi ordini vengono spediti lo stesso giorno o il giorno seguente. Consegna in 48–72h via Mondial Relay.',
     i3_title:   'Pacco perso?',
@@ -324,7 +324,7 @@ window.ALYA_T_IT = {
     mr_desc:       'Consegna in punto di ritiro in 48–72h. Oltre 15.000 punti di ritiro in Francia.',
     colissimo_desc:'Consegna a domicilio in 24–48h tramite La Poste.',
     intl_desc:     'Consegniamo in Europa e a livello internazionale tramite Mondial Relay o Colissimo.',
-    free_note:     'Spedizione Mondial Relay GRATUITA da 45€*'
+    free_note:     'Spedizione Mondial Relay GRATUITA da 45 €'
   },
 
   col_siwak: {
@@ -542,7 +542,7 @@ window.ALYA_T_IT = {
       eyebrow: 'Collezione Siwak',
       title:   'Spazzolino da denti<br><em>Siwak Ricaricabile</em>',
       desc:    'Il primo spazzolino ricaricabile 100% naturale. Realizzato in legno di Salvadora persica (Siwak), riconosciuto dall\'OMS come superiore a uno spazzolino classico. Include 3 testine biodegradabili.',
-      bullets: ['Naturalmente antibatterico', 'Sbiancante senza agenti chimici', 'Biodegradabile', 'Adatto a tutta la famiglia', 'Spedizione Mondial Relay 72h']
+      bullets: ['Naturalmente antibatterico', 'Sbiancante senza agenti chimici', 'Biodegradabile', 'Adatto a tutta la famiglia', 'Spedizione Mondial Relay 48–72h']
     },
     'gant-corps': {
       eyebrow: 'Guanti Esfolianti',
@@ -572,13 +572,13 @@ window.ALYA_T_IT = {
       eyebrow: 'Collezione Siwak',
       title:   'Testine di<br><em>Ricambio Siwak</em>',
       desc:    'Pack di 3 testine biodegradabili Siwak per lo spazzolino ricaricabile ALYA & CO. Zero plastica, 100% naturale. Cambia ogni 4-6 settimane per un\'igiene orale ottimale.',
-      bullets: ['Legno di Siwak 100% naturale', 'Compatibile con lo spazzolino ALYA & CO.', 'Biodegradabile — zero plastica', 'Pack di 3 = 3-4 mesi di fornitura', 'Consegna Mondial Relay 72h']
+      bullets: ['Legno di Siwak 100% naturale', 'Compatibile con lo spazzolino ALYA & CO.', 'Biodegradabile — zero plastica', 'Pack di 3 = 3-4 mesi di fornitura', 'Consegna Mondial Relay 48–72h']
     },
     'dentifrice-siwak': {
       eyebrow: 'Collezione Siwak',
       title:   'Dentifricio Siwak<br><em>in Polvere</em>',
       desc:    'Dentifricio in polvere di Siwak 100% naturale. Senza fluoro, senza SLS, senza additivi artificiali. Rimineralizza, sbianca e rinfresca l\'alito in modo naturale.',
-      bullets: ['100% ingredienti naturali', 'Senza fluoro, senza SLS', 'Rimineralizzante e sbiancante', 'Alito fresco naturalmente', 'Consegna Mondial Relay 72h']
+      bullets: ['100% ingredienti naturali', 'Senza fluoro, senza SLS', 'Rimineralizzante e sbiancante', 'Alito fresco naturalmente', 'Consegna Mondial Relay 48–72h']
     },
     'chouchou-soie': {
       eyebrow: 'Accessori',
@@ -590,7 +590,7 @@ window.ALYA_T_IT = {
         'Riduce il crespo e l\'elettricità statica',
         'Durevole — resistente all\'uso quotidiano',
         'Elegante — finitura premium curata',
-        'Consegna Mondial Relay 72h'
+        'Consegna Mondial Relay 48–72h'
       ]
     },
     'pack-tetes-x3': {

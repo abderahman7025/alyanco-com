@@ -149,7 +149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script src="/api/prices"></script>
-<script src="cart.js?v=5"></script>
+<script src="cart.js?v=6"></script>
 <script>
 /* ── CONFIRMATION PAGE TRANSLATIONS ─────────────────────────────────── */
 var CONF = (function(){
@@ -160,7 +160,7 @@ var CONF = (function(){
       items_title:'Votre <em style="font-style:italic;color:var(--gold)">commande</em>', total_paid:'Total payé',
       back:'← Retour à l\'accueil', shop:'Continuer mes achats',
       delivery_title:'Livraison', shipping_title:'Expédition',
-      colissimo:'Colissimo — 48h', mondial_relay:'Mondial Relay — 72h',
+      colissimo:'Colissimo — 24–48h', mondial_relay:'Mondial Relay — 48–72h',
       dispatch:'Votre colis sera expédié sous 24–48h.', tracking:'Vous recevrez un email de suivi dès le départ.',
       qty:'Quantité : ', footer:'© 2022 ALYA & CO. Tous droits réservés.', page_title:'Commande confirmée — ALYA & CO.' },
     en:{ title:'Order <em>confirmed!</em>', subtitle:'Thank you for your trust. Your order has been received.', merci:'THANK YOU',
@@ -168,7 +168,7 @@ var CONF = (function(){
       items_title:'Your <em style="font-style:italic;color:var(--gold)">order</em>', total_paid:'Total paid',
       back:'← Back to home', shop:'Continue shopping',
       delivery_title:'Delivery', shipping_title:'Shipping',
-      colissimo:'Colissimo — 48h', mondial_relay:'Mondial Relay — 72h',
+      colissimo:'Colissimo — 24–48h', mondial_relay:'Mondial Relay — 48–72h',
       dispatch:'Your parcel will be dispatched within 24–48h.', tracking:'You will receive a tracking email once shipped.',
       qty:'Quantity: ', footer:'© 2022 ALYA & CO. All rights reserved.', page_title:'Order confirmed — ALYA & CO.' },
     nl:{ title:'Bestelling <em>bevestigd!</em>', subtitle:'Bedankt voor uw vertrouwen. Uw bestelling is ontvangen.', merci:'DANKJEWEL',
@@ -176,7 +176,7 @@ var CONF = (function(){
       items_title:'Uw <em style="font-style:italic;color:var(--gold)">bestelling</em>', total_paid:'Totaal betaald',
       back:'← Terug naar home', shop:'Verder winkelen',
       delivery_title:'Bezorging', shipping_title:'Verzending',
-      colissimo:'Colissimo — 48u', mondial_relay:'Mondial Relay — 72u',
+      colissimo:'Colissimo — 24–48u', mondial_relay:'Mondial Relay — 48–72u',
       dispatch:'Uw pakket wordt binnen 24–48u verzonden.', tracking:'U ontvangt een tracking-e-mail zodra het is verzonden.',
       qty:'Aantal: ', footer:'© 2022 ALYA & CO. Alle rechten voorbehouden.', page_title:'Bestelling bevestigd — ALYA & CO.' },
     de:{ title:'Bestellung <em>bestätigt!</em>', subtitle:'Vielen Dank für Ihr Vertrauen. Ihre Bestellung wurde erhalten.', merci:'DANKE',
@@ -184,7 +184,7 @@ var CONF = (function(){
       items_title:'Ihre <em style="font-style:italic;color:var(--gold)">Bestellung</em>', total_paid:'Gesamt bezahlt',
       back:'← Zurück zur Startseite', shop:'Weiter einkaufen',
       delivery_title:'Lieferung', shipping_title:'Versand',
-      colissimo:'Colissimo — 48h', mondial_relay:'Mondial Relay — 72h',
+      colissimo:'Colissimo — 24–48h', mondial_relay:'Mondial Relay — 48–72h',
       dispatch:'Ihr Paket wird innerhalb von 24–48h versandt.', tracking:'Sie erhalten eine Tracking-E-Mail nach dem Versand.',
       qty:'Menge: ', footer:'© 2022 ALYA & CO. Alle Rechte vorbehalten.', page_title:'Bestellung bestätigt — ALYA & CO.' },
     it:{ title:'Ordine <em>confermato!</em>', subtitle:'Grazie per la tua fiducia. Il tuo ordine è stato ricevuto.', merci:'GRAZIE',
@@ -192,7 +192,7 @@ var CONF = (function(){
       items_title:'Il tuo <em style="font-style:italic;color:var(--gold)">ordine</em>', total_paid:'Totale pagato',
       back:'← Torna alla home', shop:'Continua gli acquisti',
       delivery_title:'Consegna', shipping_title:'Spedizione',
-      colissimo:'Colissimo — 48h', mondial_relay:'Mondial Relay — 72h',
+      colissimo:'Colissimo — 24–48h', mondial_relay:'Mondial Relay — 48–72h',
       dispatch:'Il tuo pacco sarà spedito entro 24–48h.', tracking:'Riceverai una email di tracciamento non appena spedito.',
       qty:'Quantità: ', footer:'© 2022 ALYA & CO. Tutti i diritti riservati.', page_title:'Ordine confermato — ALYA & CO.' },
     pt:{ title:'Encomenda <em>confirmada!</em>', subtitle:'Obrigado pela sua confiança. A sua encomenda foi recebida.', merci:'OBRIGADO',
@@ -200,7 +200,7 @@ var CONF = (function(){
       items_title:'A sua <em style="font-style:italic;color:var(--gold)">encomenda</em>', total_paid:'Total pago',
       back:'← Voltar ao início', shop:'Continuar as compras',
       delivery_title:'Entrega', shipping_title:'Envio',
-      colissimo:'Colissimo — 48h', mondial_relay:'Mondial Relay — 72h',
+      colissimo:'Colissimo — 24–48h', mondial_relay:'Mondial Relay — 48–72h',
       dispatch:'A sua encomenda será enviada em 24–48h.', tracking:'Receberá um email de rastreamento assim que for enviado.',
       qty:'Quantidade: ', footer:'© 2022 ALYA & CO. Todos os direitos reservados.', page_title:'Encomenda confirmada — ALYA & CO.' },
     es:{ title:'Pedido <em>confirmado!</em>', subtitle:'Gracias por tu confianza. Tu pedido ha sido recibido.', merci:'GRACIAS',
@@ -208,7 +208,7 @@ var CONF = (function(){
       items_title:'Tu <em style="font-style:italic;color:var(--gold)">pedido</em>', total_paid:'Total pagado',
       back:'← Volver al inicio', shop:'Seguir comprando',
       delivery_title:'Entrega', shipping_title:'Envío',
-      colissimo:'Colissimo — 48h', mondial_relay:'Mondial Relay — 72h',
+      colissimo:'Colissimo — 24–48h', mondial_relay:'Mondial Relay — 48–72h',
       dispatch:'Tu paquete será enviado en 24–48h.', tracking:'Recibirás un email de seguimiento una vez enviado.',
       qty:'Cantidad: ', footer:'© 2022 ALYA & CO. Todos los derechos reservados.', page_title:'Pedido confirmado — ALYA & CO.' }
   };

@@ -6,7 +6,7 @@ window.ALYA_T_NL = {
   _lang: 'nl',
 
   announce: [
-    'Gratis Mondial Relay 72u levering vanaf €45*',
+    'Gratis Mondial Relay levering naar afhaalpunt vanaf €45 (FR, BE, LU, DE, NL)',
     '100% Natuurlijk · Bio · Milieuvriendelijk',
     'OEKO TEX® Standard 100 gecertificeerd',
     'Meer dan 1500 reviews ★ 4,8/5'
@@ -106,8 +106,8 @@ window.ALYA_T_NL = {
     val2_text:   'Geen onnodig plastic, biologisch afbreekbare opzetborstels, handschoenen zonder chemisch product. Voor uzelf zorgen zonder de planeet te schaden.',
     val3_title:  'OEKO TEX® Gecertificeerd',
     val3_text:   'Onze handschoenen zijn OEKO TEX® Standard 100 gecertificeerd — geen giftige stoffen in de productie. Een garantie van kwaliteit en veiligheid.',
-    val4_title:  'Gratis 72u Levering',
-    val4_text:   'Gratis Mondial Relay 72u levering vanaf €45* aankoop. Al onze producten zijn op voorraad in Frankrijk, klaar om direct verzonden te worden.',
+    val4_title:  'Gratis 48–72u Levering',
+    val4_text:   'Gratis Mondial Relay 48–72u levering vanaf €45 aankoop. Al onze producten zijn op voorraad in Frankrijk, klaar om direct verzonden te worden.',
 
     test_ey:     'Klantbeoordelingen',
     test_title:  'Zij vertrouwen <em>ons</em>',
@@ -186,13 +186,13 @@ window.ALYA_T_NL = {
     a12: 'De handschoen is 100% natuurlijk en chemievrij. Hij is over het algemeen compatibel met zwangerschap. Wij raden echter aan uw arts of vroedvrouw te raadplegen voor gebruik, met name op de buik.',
 
     q13: 'Is de levering gratis?',
-    a13: 'Ja! <strong>Mondial Relay levering is gratis voor elke bestelling vanaf €45*</strong> (Frankrijk, België, Luxemburg, Duitsland & Nederland). Onder dit bedrag gelden leveringskosten.',
+    a13: 'Ja! <strong>Mondial Relay levering is gratis voor elke bestelling vanaf €45</strong> (Frankrijk, België, Luxemburg, Duitsland & Nederland). Onder dit bedrag gelden leveringskosten.',
 
     q14: 'Wanneer wordt mijn bestelling verzonden?',
     a14: 'Bestellingen geplaatst <strong>vóór 14u</strong> worden dezelfde dag verzonden (maandag t/m vrijdag). U ontvangt een bevestigingsmail met uw trackingnummer zodra het verzonden is.',
 
     q15: 'Wat is de levertijd?',
-    a15: '<strong>Mondial Relay:</strong> 2 tot 5 werkdagen. <strong>Colissimo:</strong> 2 tot 3 werkdagen. Tijden zijn indicatief. Bij ongewone vertraging, contacteer ons via <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
+    a15: 'We verzenden binnen <strong>24–48 werkuren</strong>. Daarna: <strong>Mondial Relay:</strong> 48–72 werkuren naar een afhaalpunt. <strong>Colissimo:</strong> 24–48 werkuren naar je huis. Bij ongewone vertraging, contacteer ons via <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
 
     q16: 'Kan ik mijn bestelling wijzigen of annuleren?',
     a16: 'U kunt uw bestelling wijzigen of annuleren <strong>vóór verzending</strong>, door ons snel te contacteren via <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
@@ -204,13 +204,13 @@ window.ALYA_T_NL = {
     a18: 'Ja, absoluut. Alle betalingen worden verwerkt via <strong>Stripe</strong>. Transacties zijn SSL/TLS versleuteld. Uw bankgegevens worden nooit op onze servers opgeslagen.',
 
     q19: 'Welke betaalmethoden accepteert u?',
-    a19: 'We accepteren alle <strong>bankkaarten</strong> (Visa, Mastercard, American Express), evenals <strong>Apple Pay en Google Pay</strong>. Betaling verloopt 100% veilig via Stripe.',
+    a19: 'We accepteren <strong>bankkaarten</strong>: Visa, Mastercard, American Express en CB. Bij het betalen verschijnen <strong>Apple Pay of Google Pay</strong> alleen als je toestel en browser ze ondersteunen. Veilig betalen via Stripe.',
 
     cq1: 'Wat zijn de levertijden?',
-    ca1: 'Standaard levering via Mondial Relay duurt 3 tot 5 werkdagen. Thuislevering (Colissimo) duurt 2 tot 3 werkdagen.',
+    ca1: 'We verzenden binnen 24–48 werkuren vanuit Frankrijk. Daarna levert Mondial Relay in 48–72 werkuren aan een afhaalpunt en Colissimo in 24–48 werkuren thuis.',
 
     cq2: 'Is levering echt gratis?',
-    ca2: 'Ja! Mondial Relay levering is gratis vanaf €45* (FR, BE, LU, DE & NL). Onder dit bedrag geldt een forfaitair tarief van €3,90.',
+    ca2: 'Ja, vanaf €45 is Mondial Relay levering naar een afhaalpunt gratis (FR, BE, LU, DE & NL). Daaronder vanaf €4,15 afhankelijk van het gewicht. Colissimo thuislevering vanaf €6,30 en nooit gratis, ongeacht het bedrag.',
 
     cq3: 'Kan ik een product retourneren?',
     ca3: 'Onze producten zijn persoonlijke hygiëneartikelen. Conform de Franse consumentenwet kunnen zij niet worden geretourneerd of terugbetaald.',
@@ -228,7 +228,7 @@ window.ALYA_T_NL = {
     ca7: 'Een Siwak opzetborstel gaat gemiddeld 4 tot 6 weken mee bij dagelijks gebruik.',
 
     cq8: 'Kan ik in termijnen betalen?',
-    ca8: 'We accepteren bankkaarten (Visa, Mastercard, Amex), Apple Pay en Google Pay. Betaling 100% veilig via Stripe.',
+    ca8: 'We accepteren bankkaarten (Visa, Mastercard, American Express, CB). Apple Pay of Google Pay verschijnen alleen op compatibele toestellen. Veilig betalen via Stripe.',
 
     no_results:  'Geen resultaten gevonden',
     cta_eyebrow: 'Hulp nodig?',
@@ -311,9 +311,9 @@ window.ALYA_T_NL = {
   livraison: {
     eyebrow:    'Klantenservice',
     title:      'Uw<br><em>Verzending</em>',
-    sub:        'Gratis Mondial Relay 72u levering vanaf €45* aankoop.',
+    sub:        'Gratis Mondial Relay 48–72u levering vanaf €45 aankoop.',
     i1_title:   'Gratis vanaf €45',
-    i1_text:    'Mondial Relay levering is gratis vanaf €45*. Onder dit bedrag geldt een forfaitair tarief.',
+    i1_text:    'Mondial Relay levering is gratis vanaf €45. Onder dit bedrag worden kosten per gewicht berekend.',
     i2_title:   'Snelle verzending',
     i2_text:    'Uw bestellingen worden dezelfde dag of de volgende dag verzonden. Levering in 48–72u via Mondial Relay.',
     i3_title:   'Pakket verloren?',
@@ -324,7 +324,7 @@ window.ALYA_T_NL = {
     mr_desc:       'Levering aan een afhaalpunt in 48–72u. Meer dan 15.000 afhaalpunten in heel Frankrijk.',
     colissimo_desc:'Thuislevering in 24–48u via La Poste. Levering in brievenbus of met handtekening.',
     intl_desc:     'We leveren in Europa en internationaal via Mondial Relay of Colissimo.',
-    free_note:     'Gratis Mondial Relay levering vanaf €45*'
+    free_note:     'Gratis Mondial Relay levering vanaf €45'
   },
 
   col_siwak: {
@@ -542,7 +542,7 @@ window.ALYA_T_NL = {
       eyebrow: 'Siwak Collectie',
       title:   'Oplaadbare<br><em>Siwak Tandenborstel</em>',
       desc:    'De eerste 100% natuurlijke oplaadbare tandenborstel. Gemaakt van Salvadora persica hout (Siwak), erkend door de WHO als superieur aan een gewone borstel. Inclusief 3 biologisch afbreekbare opzetborstels.',
-      bullets: ['Natuurlijk antibacterieel', 'Wittend zonder agressieve chemicaliën', 'Biologisch afbreekbaar', 'Geschikt voor het hele gezin', 'Mondial Relay 72u levering']
+      bullets: ['Natuurlijk antibacterieel', 'Wittend zonder agressieve chemicaliën', 'Biologisch afbreekbaar', 'Geschikt voor het hele gezin', 'Mondial Relay 48–72u levering']
     },
     'gant-corps': {
       eyebrow: 'Exfolierende Handschoenen',
@@ -572,13 +572,13 @@ window.ALYA_T_NL = {
       eyebrow: 'Siwak Collectie',
       title:   'Siwak<br><em>Opzetborstels</em>',
       desc:    'Set van 3 biologisch afbreekbare Siwak opzetborstels voor de ALYA & CO. oplaadbare borstel. Geen plastic, 100% natuurlijk. Vervang elke 4 tot 6 weken voor optimale mondhygiëne.',
-      bullets: ['100% natuurlijk Siwak hout', 'Compatibel met de ALYA & CO. borstel', 'Biologisch afbreekbaar — geen plastic', 'Set van 3 = 3 tot 4 maanden', 'Mondial Relay 72u levering']
+      bullets: ['100% natuurlijk Siwak hout', 'Compatibel met de ALYA & CO. borstel', 'Biologisch afbreekbaar — geen plastic', 'Set van 3 = 3 tot 4 maanden', 'Mondial Relay 48–72u levering']
     },
     'dentifrice-siwak': {
       eyebrow: 'Siwak Collectie',
       title:   'Siwak<br><em>Tandpoeder</em>',
       desc:    '100% natuurlijk Siwak tandpoeder. Geen fluoride, geen SLS, geen kunstmatige toevoegingen. Remineraliseert, bleekvit en verfrist de adem op natuurlijke wijze.',
-      bullets: ['100% natuurlijke ingrediënten', 'Geen fluoride, geen SLS', 'Remineraliserend & wittend', 'Verse adem op natuurlijke wijze', 'Mondial Relay 72u levering']
+      bullets: ['100% natuurlijke ingrediënten', 'Geen fluoride, geen SLS', 'Remineraliserend & wittend', 'Verse adem op natuurlijke wijze', 'Mondial Relay 48–72u levering']
     },
     'chouchou-soie': {
       eyebrow: 'Accessoires',
@@ -590,7 +590,7 @@ window.ALYA_T_NL = {
         'Vermindert kroes en statische elektriciteit',
         'Duurzaam — bestand tegen dagelijks gebruik',
         'Elegant — verzorgde premium afwerking',
-        'Mondial Relay 72h levering'
+        'Mondial Relay 48–72h levering'
       ]
     },
     'pack-tetes-x3': {

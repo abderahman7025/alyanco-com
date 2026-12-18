@@ -187,7 +187,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div class="cursor-dot" id="cursorDot"></div>
 <div class="cursor-ring" id="cursorRing"></div>
-<div class="announcement"><div class="announcement-track"><div class="announcement-item">Livraison Mondial Relay 72h OFFERTE dès 45€*</div><div class="announcement-item">100% Naturel · Bio · Éco-Responsable</div><div class="announcement-item">Certifié OEKO TEX® Standard 100</div><div class="announcement-item">Plus de 1500 avis ⭐ 4,8/5</div><div class="announcement-item">Livraison Mondial Relay 72h OFFERTE dès 45€*</div><div class="announcement-item">100% Naturel · Bio · Éco-Responsable</div><div class="announcement-item">Certifié OEKO TEX® Standard 100</div><div class="announcement-item">Plus de 1500 avis ⭐ 4,8/5</div></div></div>
+<div class="announcement"><div class="announcement-track"><div class="announcement-item">Livraison Mondial Relay offerte dès 45 € en point relais (FR, BE, LU, DE, NL)</div><div class="announcement-item">100% Naturel · Bio · Éco-Responsable</div><div class="announcement-item">Certifié OEKO TEX® Standard 100</div><div class="announcement-item">Plus de 1500 avis ⭐ 4,8/5</div><div class="announcement-item">Livraison Mondial Relay offerte dès 45 € en point relais (FR, BE, LU, DE, NL)</div><div class="announcement-item">100% Naturel · Bio · Éco-Responsable</div><div class="announcement-item">Certifié OEKO TEX® Standard 100</div><div class="announcement-item">Plus de 1500 avis ⭐ 4,8/5</div></div></div>
 
 <nav>
   <a href="index" class="nav-logo">ALYA&nbsp;&amp;&nbsp;CO.</a>
@@ -246,7 +246,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script src="/api/prices"></script>
-<script src="cart.js?v=5"></script>
+<script src="cart.js?v=6"></script>
 <script>
 const dot = document.getElementById('cursorDot'), ring = document.getElementById('cursorRing');
 let mx=0,my=0,rx=0,ry=0;
@@ -406,11 +406,11 @@ function renderCart() {
     '<div class="carrier-label">'+CT.carrier_label+'</div>' +
     '<div class="carrier-option'+(carrier==='mondial-relay'?' selected':'')+'" onclick="selectCarrier(\'mondial-relay\')">' +
       '<div class="carrier-radio"></div>' +
-      '<div class="carrier-info"><div class="carrier-name">'+CT.carrier_mr+' <small>(72h)</small></div>'+mrPriceHtml+'</div>' +
+      '<div class="carrier-info"><div class="carrier-name">'+CT.carrier_mr+' <small>('+SHIP.carriers['mondial-relay'].delay+')</small></div>'+mrPriceHtml+'</div>' +
     '</div>' +
     '<div class="carrier-option'+(carrier==='colissimo'?' selected':'')+'" onclick="selectCarrier(\'colissimo\')">' +
       '<div class="carrier-radio"></div>' +
-      '<div class="carrier-info"><div class="carrier-name">'+CT.carrier_col+' <small>(48h)</small></div>'+colPriceHtml+'</div>' +
+      '<div class="carrier-info"><div class="carrier-name">'+CT.carrier_col+' <small>('+SHIP.carriers['colissimo'].delay+')</small></div>'+colPriceHtml+'</div>' +
     '</div>' +
     '</div>';
 
@@ -421,10 +421,13 @@ function renderCart() {
     deliveryText += '<div class="free-delivery-bar fdb-reached"><strong>'+CT.mr_ok+'</strong><div class="fdb-track"><div class="fdb-fill" style="width:100%"></div></div></div>';
   } else {
     deliveryText = '<div class="summary-line"><span>'+CT.delivery+'<br><small style="color:var(--light);font-size:12px">'+CT.weight_pre+weight+CT.weight_suf+'</small></span><span>'+fmt(delivery)+'</span></div>';
-    if (carrier === 'mondial-relay' && subtotal < 45) {
-      var remaining = 45 - subtotal;
-      var pct = Math.round((subtotal / 45) * 100);
+    if (carrier === 'mondial-relay' && subtotal < SHIP.freeThreshold) {
+      var remaining = SHIP.freeThreshold - subtotal;
+      var pct = Math.round((subtotal / SHIP.freeThreshold) * 100);
       deliveryText += '<div class="free-delivery-bar">'+CT.mr_rem.replace('{amt}', fmt(remaining))+'<div class="fdb-track"><div class="fdb-fill" style="width:'+pct+'%"></div></div></div>';
+    } else if (carrier === 'colissimo' && subtotal >= SHIP.freeThreshold) {
+      /* La gratuité ne concerne que Mondial Relay : on le dit clairement */
+      deliveryText += '<div class="free-delivery-bar">'+_fill(_shipT().col_note, { m: SHIP.carriers['mondial-relay'].name })+'</div>';
     }
   }
 
@@ -457,7 +460,7 @@ function renderCart() {
     '<div class="summary-divider"></div>' +
     '<div class="summary-line total"><span>'+CT.total+'</span><span>'+fmt(total)+'</span></div>' +
     '<br><a href="checkout" class="btn-primary" style="width:100%;display:block;text-align:center;">'+CT.checkout+'</a>' +
-    '<div class="trust-icons"><div class="trust-icon">'+CT.secure+'</div></div></div>';
+    paymentBadgesHTML() + '</div>';
 
   section.innerHTML = '<div>' + itemsHtml + '</div>' + giftHtml + summaryHtml;
 

@@ -6,7 +6,7 @@ window.ALYA_T_DE = {
   _lang: 'de',
 
   announce: [
-    'Kostenloser Mondial Relay 72h Versand ab 45€*',
+    'Kostenloser Mondial Relay Versand an Abholpunkte ab 45 € (FR, BE, LU, DE, NL)',
     '100% Natürlich · Bio · Umweltfreundlich',
     'OEKO TEX® Standard 100 zertifiziert',
     'Über 1500 Bewertungen ★ 4,8/5'
@@ -106,8 +106,8 @@ window.ALYA_T_DE = {
     val2_text:   'Kein unnötiger Kunststoff, biologisch abbaubare Ersatzköpfe, Handschuhe ohne chemisches Produkt. Sich selbst pflegen, ohne dem Planeten zu schaden.',
     val3_title:  'OEKO TEX® Zertifiziert',
     val3_text:   'Unsere Handschuhe sind OEKO TEX® Standard 100 zertifiziert — keine giftigen Substanzen in der Produktion. Eine Garantie für Qualität und Sicherheit.',
-    val4_title:  'Kostenlose 72h Lieferung',
-    val4_text:   'Kostenlose Mondial Relay 72h Lieferung ab €45* Einkauf. Alle unsere Produkte sind auf Lager in Frankreich, bereit sofort versandt zu werden.',
+    val4_title:  'Kostenlose 48–72h Lieferung',
+    val4_text:   'Kostenlose Mondial Relay 48–72h Lieferung ab €45 Einkauf. Alle unsere Produkte sind auf Lager in Frankreich, bereit sofort versandt zu werden.',
 
     test_ey:     'Kundenbewertungen',
     test_title:  'Sie vertrauen <em>uns</em>',
@@ -186,13 +186,13 @@ window.ALYA_T_DE = {
     a12: 'Der Handschuh ist 100% natürlich und chemikalienfrei. Bitte konsultieren Sie vor der Verwendung Ihren Arzt.',
 
     q13: 'Ist der Versand kostenlos?',
-    a13: 'Ja! <strong>Mondial Relay Lieferung ist kostenlos ab 45€*</strong> (Frankreich, Belgien, Luxemburg, Deutschland & Niederlande).',
+    a13: 'Ja! <strong>Mondial Relay Lieferung ist kostenlos ab 45 €</strong> (Frankreich, Belgien, Luxemburg, Deutschland & Niederlande).',
 
     q14: 'Wann wird meine Bestellung versandt?',
     a14: 'Bestellungen, die <strong>vor 14 Uhr</strong> aufgegeben werden, werden am selben Tag versandt (Montag bis Freitag). Sie erhalten eine Bestätigungs-E-Mail mit Ihrer Sendungsnummer.',
 
     q15: 'Wie lange dauert die Lieferung?',
-    a15: '<strong>Mondial Relay:</strong> 2 bis 5 Werktage. <strong>Colissimo:</strong> 2 bis 3 Werktage.',
+    a15: 'Versand innerhalb von <strong>24–48 Werkstunden</strong>. Danach: <strong>Mondial Relay:</strong> 48–72 Werkstunden an einen Abholpunkt. <strong>Colissimo:</strong> 24–48 Werkstunden nach Hause.',
 
     q16: 'Kann ich meine Bestellung ändern oder stornieren?',
     a16: 'Sie können Ihre Bestellung <strong>vor dem Versand</strong> ändern oder stornieren, indem Sie uns schnell unter <a href="mailto:contact@alyanco.com">contact@alyanco.com</a> kontaktieren.',
@@ -204,13 +204,13 @@ window.ALYA_T_DE = {
     a18: 'Ja, absolut. Alle Zahlungen werden über <strong>Stripe</strong> abgewickelt. Transaktionen sind SSL/TLS-verschlüsselt. Ihre Bankdaten werden nie auf unseren Servern gespeichert.',
 
     q19: 'Welche Zahlungsmethoden akzeptieren Sie?',
-    a19: 'Wir akzeptieren alle <strong>Bankkarten</strong> (Visa, Mastercard, American Express) sowie <strong>Apple Pay und Google Pay</strong>. Zahlung 100% sicher über Stripe.',
+    a19: 'Wir akzeptieren <strong>Bankkarten</strong>: Visa, Mastercard, American Express und CB. <strong>Apple Pay oder Google Pay</strong> erscheinen beim Bezahlen nur, wenn Ihr Gerät und Browser sie unterstützen. Sichere Zahlung über Stripe.',
 
     cq1: 'Wie lange dauert die Lieferung?',
-    ca1: 'Standardlieferung über Mondial Relay dauert 3 bis 5 Werktage. Expresslieferung (Colissimo) dauert 2 bis 3 Werktage.',
+    ca1: 'Versand innerhalb von 24–48 Werkstunden aus Frankreich. Danach liefert Mondial Relay in 48–72 Werkstunden an einen Abholpunkt, Colissimo in 24–48 Werkstunden nach Hause.',
 
     cq2: 'Ist der Versand wirklich kostenlos?',
-    ca2: 'Ja! Mondial Relay Lieferung ist ab 45€* kostenlos (FR, BE, LU, DE & NL). Darunter gilt eine Pauschale von 3,90€.',
+    ca2: 'Ja, ab 45 € ist die Mondial Relay Lieferung an Abholpunkte kostenlos (FR, BE, LU, DE & NL). Darunter ab 4,15 € je nach Gewicht. Colissimo Hauszustellung ab 6,30 €, unabhängig vom Bestellwert nie kostenlos.',
 
     cq3: 'Kann ich ein Produkt zurückgeben?',
     ca3: 'Unsere Produkte sind Hygieneartikel. Sie können gemäß dem Verbraucherrecht nicht zurückgegeben oder erstattet werden.',
@@ -228,7 +228,7 @@ window.ALYA_T_DE = {
     ca7: 'Ein Siwak Ersatzkopf hält durchschnittlich 4 bis 6 Wochen bei täglichem Gebrauch.',
 
     cq8: 'Kann ich in Raten zahlen?',
-    ca8: 'Wir akzeptieren Bankkarten (Visa, Mastercard, Amex), Apple Pay und Google Pay. Zahlung 100% sicher über Stripe.',
+    ca8: 'Wir akzeptieren Bankkarten (Visa, Mastercard, American Express, CB). Apple Pay oder Google Pay erscheinen nur auf kompatiblen Geräten. Sichere Zahlung über Stripe.',
 
     no_results:  'Keine Ergebnisse gefunden',
     cta_eyebrow: 'Hilfe benötigt?',
@@ -311,9 +311,9 @@ window.ALYA_T_DE = {
   livraison: {
     eyebrow:    'Kundenservice',
     title:      'Ihr<br><em>Versand</em>',
-    sub:        'Kostenloser Mondial Relay 72h Versand ab 45€* Einkauf.',
+    sub:        'Kostenloser Mondial Relay 48–72h Versand ab 45 € Einkauf.',
     i1_title:   'Kostenlos ab 45€',
-    i1_text:    'Mondial Relay Lieferung ist ab 45€* kostenlos. Darunter gilt eine Pauschale.',
+    i1_text:    'Mondial Relay Lieferung ist ab 45 € kostenlos. Darunter werden Versandkosten nach Gewicht berechnet.',
     i2_title:   'Schneller Versand',
     i2_text:    'Ihre Bestellungen werden am selben Tag oder am nächsten Tag versandt. Lieferung in 48–72h über Mondial Relay.',
     i3_title:   'Paket verloren?',
@@ -324,7 +324,7 @@ window.ALYA_T_DE = {
     mr_desc:       'Lieferung an eine Abholstelle in 48–72h. Über 15.000 Abholstellen in Frankreich.',
     colissimo_desc:'Hauszustellung in 24–48h über La Poste.',
     intl_desc:     'Wir liefern in Europa und international über Mondial Relay oder Colissimo.',
-    free_note:     'Kostenloser Mondial Relay Versand ab 45€*'
+    free_note:     'Kostenloser Mondial Relay Versand ab 45 €'
   },
 
   col_siwak: {
@@ -542,7 +542,7 @@ window.ALYA_T_DE = {
       eyebrow: 'Siwak Kollektion',
       title:   'Wiederaufladbare<br><em>Siwak Zahnbürste</em>',
       desc:    'Die erste 100% natürliche wiederaufladbare Zahnbürste. Hergestellt aus Salvadora persica Holz (Siwak), von der WHO als überlegen gegenüber klassischen Zahnbürsten anerkannt. Enthält 3 biologisch abbaubare Ersatzköpfe.',
-      bullets: ['Natürlich antibakteriell', 'Aufhellend ohne aggressive Chemikalien', 'Biologisch abbaubar', 'Für die ganze Familie geeignet', 'Mondial Relay 72h Lieferung']
+      bullets: ['Natürlich antibakteriell', 'Aufhellend ohne aggressive Chemikalien', 'Biologisch abbaubar', 'Für die ganze Familie geeignet', 'Mondial Relay 48–72h Lieferung']
     },
     'gant-corps': {
       eyebrow: 'Peeling Handschuhe',
@@ -572,13 +572,13 @@ window.ALYA_T_DE = {
       eyebrow: 'Siwak Kollektion',
       title:   'Siwak<br><em>Ersatzköpfe</em>',
       desc:    'Pack mit 3 biologisch abbaubaren Siwak Ersatzköpfen für die ALYA & CO. wiederaufladbare Zahnbürste. Kein Plastik, 100% natürlich. Alle 4 bis 6 Wochen wechseln für optimale Mundhygiene.',
-      bullets: ['100% natürliches Siwak Holz', 'Kompatibel mit der ALYA & CO. Zahnbürste', 'Biologisch abbaubar — kein Plastik', 'Pack mit 3 = 3 bis 4 Monate', 'Mondial Relay 72h Lieferung']
+      bullets: ['100% natürliches Siwak Holz', 'Kompatibel mit der ALYA & CO. Zahnbürste', 'Biologisch abbaubar — kein Plastik', 'Pack mit 3 = 3 bis 4 Monate', 'Mondial Relay 48–72h Lieferung']
     },
     'dentifrice-siwak': {
       eyebrow: 'Siwak Kollektion',
       title:   'Siwak<br><em>Zahnpulver</em>',
       desc:    '100% natürliches Siwak Zahnpulver. Kein Fluorid, kein SLS, keine künstlichen Zusätze. Remineralisiert, bleicht und erfrischt den Atem auf natürliche Weise.',
-      bullets: ['100% natürliche Zutaten', 'Kein Fluorid, kein SLS', 'Remineralisierend & aufhellend', 'Frischer Atem auf natürliche Weise', 'Mondial Relay 72h Lieferung']
+      bullets: ['100% natürliche Zutaten', 'Kein Fluorid, kein SLS', 'Remineralisierend & aufhellend', 'Frischer Atem auf natürliche Weise', 'Mondial Relay 48–72h Lieferung']
     },
     'chouchou-soie': {
       eyebrow: 'Accessoires',
@@ -590,7 +590,7 @@ window.ALYA_T_DE = {
         'Reduziert Frizz und statische Elektrizität',
         'Langlebig — widerstandsfähig im Alltag',
         'Elegant — hochwertige Verarbeitung',
-        'Mondial Relay 72h Lieferung'
+        'Mondial Relay 48–72h Lieferung'
       ]
     },
     'pack-tetes-x3': {

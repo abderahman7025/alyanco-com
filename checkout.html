@@ -143,7 +143,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div class="cursor-dot" id="cursorDot"></div>
 <div class="cursor-ring" id="cursorRing"></div>
-<div class="announcement"><div class="announcement-track"><div class="announcement-item">Livraison Mondial Relay 72h OFFERTE dès 45€*</div><div class="announcement-item">100% Naturel · Bio · Éco-Responsable</div><div class="announcement-item">Paiement 100% sécurisé</div><div class="announcement-item">Livraison Mondial Relay 72h OFFERTE dès 45€*</div><div class="announcement-item">100% Naturel · Bio · Éco-Responsable</div><div class="announcement-item">Paiement 100% sécurisé</div></div></div>
+<div class="announcement"><div class="announcement-track"><div class="announcement-item">Livraison Mondial Relay offerte dès 45 € en point relais (FR, BE, LU, DE, NL)</div><div class="announcement-item">100% Naturel · Bio · Éco-Responsable</div><div class="announcement-item">Paiement 100% sécurisé</div><div class="announcement-item">Livraison Mondial Relay offerte dès 45 € en point relais (FR, BE, LU, DE, NL)</div><div class="announcement-item">100% Naturel · Bio · Éco-Responsable</div><div class="announcement-item">Paiement 100% sécurisé</div></div></div>
 
 <nav>
   <a href="index" class="nav-logo">ALYA & CO.</a>
@@ -229,6 +229,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="summary-items" id="summaryItems"></div>
     <div class="summary-divider"></div>
     <div id="summaryTotals"></div>
+    <div id="payBadges"></div>
     <div class="promo-wrap">
       <div class="promo-row">
         <input type="text" id="promoInput" class="promo-input" placeholder="Code promo" maxlength="20">
@@ -242,7 +243,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- Sendcloud Service Point Picker -->
 <script src="https://embed.sendcloud.sc/spp/1.0.0/api.min.js"></script>
 <script src="/api/prices"></script>
-<script src="cart.js?v=5"></script>
+<script src="cart.js?v=6"></script>
 <script>
 /* ── Traductions checkout ── */
 var CHT = (function(){
@@ -259,8 +260,8 @@ var CHT = (function(){
       ph_adresse:'12 rue des Fleurs', ph_cp:'75001', ph_ville:'Paris',
       opt_BE:'Belgique', opt_CH:'Suisse', opt_LU:'Luxembourg',
       opt_ES:'Espagne', opt_IT:'Italie', opt_DE:'Allemagne',
-      mr_detail:'Livraison en point relais sous 72h',
-      col_detail:'Livraison à domicile sous 48h',
+      mr_detail:'Livraison en point relais sous {d}',
+      col_detail:'Livraison à domicile sous {d}',
       free:'Offerte',
       relay_lbl:'📍 Point relais *',
       relay_empty:'Aucun point relais sélectionné',
@@ -289,8 +290,8 @@ var CHT = (function(){
       ph_adresse:'12 Rue des Fleurs', ph_cp:'75001', ph_ville:'Paris',
       opt_BE:'Belgium', opt_CH:'Switzerland', opt_LU:'Luxembourg',
       opt_ES:'Spain', opt_IT:'Italy', opt_DE:'Germany',
-      mr_detail:'Pickup point delivery within 72h',
-      col_detail:'Home delivery within 48h',
+      mr_detail:'Pickup point delivery within {d}',
+      col_detail:'Home delivery within {d}',
       free:'Free',
       relay_lbl:'📍 Pickup point *',
       relay_empty:'No pickup point selected',
@@ -319,8 +320,8 @@ var CHT = (function(){
       ph_adresse:'Rue des Fleurs 12', ph_cp:'75001', ph_ville:'Paris',
       opt_BE:'België', opt_CH:'Zwitserland', opt_LU:'Luxemburg',
       opt_ES:'Spanje', opt_IT:'Italië', opt_DE:'Duitsland',
-      mr_detail:'Levering op afhaalpunt binnen 72u',
-      col_detail:'Thuisbezorging binnen 48u',
+      mr_detail:'Levering op afhaalpunt binnen {d}',
+      col_detail:'Thuisbezorging binnen {d}',
       free:'Gratis',
       relay_lbl:'📍 Afhaalpunt *',
       relay_empty:'Geen afhaalpunt geselecteerd',
@@ -349,8 +350,8 @@ var CHT = (function(){
       ph_adresse:'Musterstraße 12', ph_cp:'10115', ph_ville:'Berlin',
       opt_BE:'Belgien', opt_CH:'Schweiz', opt_LU:'Luxemburg',
       opt_ES:'Spanien', opt_IT:'Italien', opt_DE:'Deutschland',
-      mr_detail:'Lieferung an Abholpunkt innerhalb 72h',
-      col_detail:'Hauszustellung innerhalb 48h',
+      mr_detail:'Lieferung an Abholpunkt innerhalb {d}',
+      col_detail:'Hauszustellung innerhalb {d}',
       free:'Kostenlos',
       relay_lbl:'📍 Abholpunkt *',
       relay_empty:'Kein Abholpunkt ausgewählt',
@@ -379,8 +380,8 @@ var CHT = (function(){
       ph_adresse:'Via dei Fiori 12', ph_cp:'00100', ph_ville:'Roma',
       opt_BE:'Belgio', opt_CH:'Svizzera', opt_LU:'Lussemburgo',
       opt_ES:'Spagna', opt_IT:'Italia', opt_DE:'Germania',
-      mr_detail:'Consegna in punto di ritiro entro 72h',
-      col_detail:'Consegna a domicilio entro 48h',
+      mr_detail:'Consegna in punto di ritiro entro {d}',
+      col_detail:'Consegna a domicilio entro {d}',
       free:'Gratuita',
       relay_lbl:'📍 Punto di ritiro *',
       relay_empty:'Nessun punto di ritiro selezionato',
@@ -409,8 +410,8 @@ var CHT = (function(){
       ph_adresse:'Rua das Flores 12', ph_cp:'1000-001', ph_ville:'Lisboa',
       opt_BE:'Bélgica', opt_CH:'Suíça', opt_LU:'Luxemburgo',
       opt_ES:'Espanha', opt_IT:'Itália', opt_DE:'Alemanha',
-      mr_detail:'Entrega em ponto de recolha em 72h',
-      col_detail:'Entrega ao domicílio em 48h',
+      mr_detail:'Entrega em ponto de recolha em {d}',
+      col_detail:'Entrega ao domicílio em {d}',
       free:'Grátis',
       relay_lbl:'📍 Ponto de recolha *',
       relay_empty:'Nenhum ponto de recolha selecionado',
@@ -439,8 +440,8 @@ var CHT = (function(){
       ph_adresse:'Calle de las Flores 12', ph_cp:'28001', ph_ville:'Madrid',
       opt_BE:'Bélgica', opt_CH:'Suiza', opt_LU:'Luxemburgo',
       opt_ES:'España', opt_IT:'Italia', opt_DE:'Alemania',
-      mr_detail:'Entrega en punto de recogida en 72h',
-      col_detail:'Entrega a domicilio en 48h',
+      mr_detail:'Entrega en punto de recogida en {d}',
+      col_detail:'Entrega a domicilio en {d}',
       free:'Gratis',
       relay_lbl:'📍 Punto de recogida *',
       relay_empty:'Ningún punto de recogida seleccionado',
@@ -565,12 +566,13 @@ var colPriceHtml = fmt(colCost);
 
 var shippingHtml = '';
 shippingHtml += '<label class="shipping-option'+(savedCarrier==='mondial-relay'?' selected':'')+'"><input type="radio" name="shipping" value="mondial-relay"'+(savedCarrier==='mondial-relay'?' checked':'')+'>'+
-  '<div class="shipping-option-info"><div class="shipping-option-name">Mondial Relay — 72h</div><div class="shipping-option-detail">'+CHT.mr_detail+'</div></div>'+
+  '<div class="shipping-option-info"><div class="shipping-option-name">Mondial Relay — '+SHIP.carriers['mondial-relay'].delay+'</div><div class="shipping-option-detail">'+CHT.mr_detail.replace('{d}', SHIP.carriers['mondial-relay'].delay)+'</div></div>'+
   '<div class="shipping-option-price">'+mrPriceHtml+'</div></label>';
 shippingHtml += '<label class="shipping-option'+(savedCarrier==='colissimo'?' selected':'')+'"><input type="radio" name="shipping" value="colissimo"'+(savedCarrier==='colissimo'?' checked':'')+'>'+
-  '<div class="shipping-option-info"><div class="shipping-option-name">Colissimo — 48h</div><div class="shipping-option-detail">'+CHT.col_detail+'</div></div>'+
+  '<div class="shipping-option-info"><div class="shipping-option-name">Colissimo — '+SHIP.carriers['colissimo'].delay+'</div><div class="shipping-option-detail">'+CHT.col_detail.replace('{d}', SHIP.carriers['colissimo'].delay)+'</div></div>'+
   '<div class="shipping-option-price">'+colPriceHtml+'</div></label>';
 document.getElementById('shippingOptions').innerHTML = shippingHtml;
+document.getElementById('payBadges').innerHTML = paymentBadgesHTML();
 document.querySelectorAll('.shipping-option input').forEach(function(r){ r.addEventListener('change', updateTotals); });
 
 function updateTotals() {

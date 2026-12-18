@@ -120,7 +120,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div class="cursor-dot" id="cursorDot"></div>
 <div class="cursor-ring" id="cursorRing"></div>
-<div class="announcement"><div class="announcement-track"><div class="announcement-item">Paiement 100% sécurisé SSL</div><div class="announcement-item">Livraison Mondial Relay 72h OFFERTE dès 45€*</div><div class="announcement-item">Paiement 100% sécurisé SSL</div><div class="announcement-item">Livraison Mondial Relay 72h OFFERTE dès 45€*</div></div></div>
+<div class="announcement"><div class="announcement-track"><div class="announcement-item">Paiement 100% sécurisé SSL</div><div class="announcement-item">Livraison Mondial Relay offerte dès 45 € en point relais (FR, BE, LU, DE, NL)</div><div class="announcement-item">Paiement 100% sécurisé SSL</div><div class="announcement-item">Livraison Mondial Relay offerte dès 45 € en point relais (FR, BE, LU, DE, NL)</div></div></div>
 
 <nav>
   <a href="index" class="nav-logo">ALYA & CO.</a>
@@ -194,7 +194,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <script src="/api/prices"></script>
-<script src="cart.js?v=5"></script>
+<script src="cart.js?v=6"></script>
 <script>
 /* ── Traductions paiement ── */
 var PAT = (function(){
@@ -378,7 +378,7 @@ if (delivery.prenom) {
   document.getElementById('deliveryRecap').innerHTML =
     '<strong>' + PAT.delivery_for + '</strong> ' + delivery.prenom + ' ' + delivery.nom + '<br>' +
     delivery.adresse + ', ' + delivery.cp + ' ' + delivery.ville + '<br>' +
-    '<span style="color:var(--gold)">' + (delivery.shipping === 'colissimo' ? 'Colissimo 48h' : 'Mondial Relay 72h') + '</span>' +
+    '<span style="color:var(--gold)">' + (delivery.shipping === 'colissimo' ? 'Colissimo ' + SHIP.carriers['colissimo'].delay : 'Mondial Relay ' + SHIP.carriers['mondial-relay'].delay) + '</span>' +
     relayLine;
 }
 

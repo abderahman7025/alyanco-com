@@ -1,4 +1,5 @@
 import { getPrices } from './_prices.js';
+import { shippingCost, PRODUCT_WEIGHTS } from './_shipping.js';
 // api/_security.js — Utilitaires de sécurité partagés ALYA & CO.
 
 const ALLOWED_ORIGIN = 'https://alyanco.com';
@@ -194,28 +195,7 @@ export function loadPromoCodes() {
   return CODES;
 }
 
-// ── Grilles de frais de livraison (identique à cart.js) ──────────
-const MR_TARIFS = [
-  [150,4.15],[250,4.15],[500,4.49],[1000,5.99],
-  [2000,7.99],[5000,15.99],[10000,15.99],[20000,25.99],[30000,25.99]
-];
-const COL_TARIFS = [
-  [250,6.30],[500,7.59],[750,9.29],[1000,9.59],[2000,11.19],
-  [5000,17.39],[10000,25.29],[15000,31.99],[20000,35.99],[25000,37.99],[30000,39.59]
-];
-const PRODUCT_WEIGHTS = {
-  'brosse-siwak':60,'tetes-recharges':10,'dentifrice-siwak':75,'pack-siwak-complet':320,
-  'gant-corps':63,'gant-visage':18,'pack-1an-full-body':81,'chouchou-soie':15,
-  'pack-tetes-x3':30,'pack-dentifrice-3m':225,'sac-cadeau':30
-};
-
-function shippingCost(carrier, weightG) {
-  const tarifs = carrier === 'colissimo' ? COL_TARIFS : MR_TARIFS;
-  for (const [maxW, price] of tarifs) {
-    if (weightG <= maxW) return price;
-  }
-  return tarifs[tarifs.length - 1][1];
-}
+// ── Frais de livraison : source unique dans api/_shipping.js ──────
 
 // ── Calculer le total attendu côté serveur ────────────────────────
 // Même calcul que paiement.html :
@@ -240,8 +220,7 @@ export async function computeExpectedTotal(items, carrier, promoRate) {
 
   const rate = Math.min(Math.max(parseFloat(promoRate) || 0, 0), 0.5);
 
-  const isMondialRelay = carrier !== 'colissimo';
-  const shipping = (isMondialRelay && subtotal >= 45) ? 0 : shippingCost(carrier, totalWeightG);
+  const shipping = shippingCost(carrier, totalWeightG, subtotal);
   const discount = Math.round(subtotal * rate * 100) / 100;
   const total = Math.round((subtotal - discount + shipping) * 100) / 100;
   return { subtotal, discount, shipping, total, valid: true };

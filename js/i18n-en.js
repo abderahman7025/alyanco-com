@@ -7,7 +7,7 @@ window.ALYA_T_EN = {
 
   /* ── ANNOUNCEMENT BAR ── */
   announce: [
-    'Free Mondial Relay 72h delivery from €45*',
+    'Free Mondial Relay pickup-point delivery from €45 (FR, BE, LU, DE, NL)',
     '100% Natural · Organic · Eco-friendly',
     'Certified OEKO TEX® Standard 100',
     'Over 1500 reviews ★ 4.8/5'
@@ -116,8 +116,8 @@ window.ALYA_T_EN = {
     val2_text:   'Zero unnecessary plastic, biodegradable replacement heads, chemical-free gloves. Take care of yourself without harming the planet.',
     val3_title:  'OEKO TEX® Certified',
     val3_text:   'Our gloves are OEKO TEX® Standard 100 certified — no toxic substances in production. A guarantee of quality and safety.',
-    val4_title:  'Free 72h Delivery',
-    val4_text:   'Free Mondial Relay 72h delivery from €45* purchase. All our products are in stock in France, ready to be dispatched immediately.',
+    val4_title:  'Free 48–72h Delivery',
+    val4_text:   'Free Mondial Relay 48–72h delivery from €45 purchase. All our products are in stock in France, ready to be dispatched immediately.',
 
     /* Testimonials */
     test_ey:     'Customer reviews',
@@ -202,13 +202,13 @@ window.ALYA_T_EN = {
 
     /* Livraison Q&A */
     q13: 'Is delivery free?',
-    a13: 'Yes! <strong>Mondial Relay delivery is free for any order from €45*</strong> (France, Belgium, Luxembourg, Germany & Netherlands). Below this threshold, delivery charges apply depending on the delivery method chosen at checkout. Check our <a href="livraison">shipping page</a> for detailed rates.',
+    a13: 'Yes! <strong>Mondial Relay delivery is free for any order from €45</strong> (France, Belgium, Luxembourg, Germany & Netherlands). Below this threshold, delivery charges apply depending on the delivery method chosen at checkout. Check our <a href="livraison">shipping page</a> for detailed rates.',
 
     q14: 'When is my order shipped?',
     a14: 'Orders placed <strong>before 2pm</strong> are shipped the same day (Monday to Friday). Orders placed after 2pm or at weekends are shipped the next business day. You will receive a confirmation email with your tracking number as soon as it ships.',
 
     q15: 'What is the delivery time?',
-    a15: '<strong>Mondial Relay:</strong> 2 to 5 business days after dispatch. <strong>Colissimo:</strong> 2 to 3 business days. Times are indicative and may vary depending on the period (holidays, high demand). In case of unusual delay, contact us at <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
+    a15: 'Orders are dispatched within <strong>24–48 business hours</strong>. Then: <strong>Mondial Relay:</strong> 48–72 business hours to a pickup point. <strong>Colissimo:</strong> 24–48 business hours to your home. Times are indicative and may vary in busy periods. In case of unusual delay, contact us at <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
 
     q16: 'Can I modify or cancel my order?',
     a16: 'You can modify or cancel your order <strong>before it is shipped</strong>, by contacting us quickly at <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>. After that point, the order has already been shipped and can no longer be cancelled. <strong>Note:</strong> if the shipping label has already been generated when you request, the label costs will be deducted from the refund.',
@@ -221,14 +221,14 @@ window.ALYA_T_EN = {
     a18: 'Yes, absolutely. All payments are processed via <strong>Stripe</strong>, one of the world\'s most trusted online payment providers. Transactions are SSL/TLS encrypted. Your banking details are never stored on our servers.',
 
     q19: 'What payment methods do you accept?',
-    a19: 'We accept all <strong>bank cards</strong> (Visa, Mastercard, American Express), as well as <strong>Apple Pay and Google Pay</strong> on compatible devices for one-tap payment. Payment is processed 100% securely via Stripe.',
+    a19: 'We accept <strong>bank cards</strong>: Visa, Mastercard, American Express and CB. At the payment step, <strong>Apple Pay or Google Pay</strong> only appear if your device and browser support them. Payment is processed securely by Stripe.',
 
     /* Contact page FAQ */
     cq1: 'What are the delivery times?',
-    ca1: 'Standard delivery via Mondial Relay takes 3 to 5 business days. Express home delivery (Colissimo) takes 2 to 3 business days. All orders are dispatched from mainland France. A confirmation email with your tracking number will be sent upon dispatch.',
+    ca1: 'Orders are dispatched within 24–48 business hours from mainland France. Mondial Relay then delivers to a pickup point in 48–72 business hours; Colissimo delivers to your home in 24–48 business hours. A tracking email is sent as soon as your parcel ships.',
 
     cq2: 'Is delivery really free?',
-    ca2: 'Yes! Mondial Relay delivery is free from €45* (France, Belgium, Luxembourg, Germany & Netherlands). Below this threshold, a flat shipping fee of €3.90 applies. Home delivery via Colissimo is available for €5.90 regardless of your order amount.',
+    ca2: 'Yes, from €45 Mondial Relay pickup-point delivery is free (France, Belgium, Luxembourg, Germany & Netherlands). Below €45, Mondial Relay starts at €4.15 depending on weight. Colissimo home delivery starts at €6.30 and is never free, whatever the order amount.',
 
     cq3: 'Can I return a product?',
     ca3: 'Our products are personal hygiene items. In accordance with article L.221-28 of the French Consumer Code, they cannot be returned or refunded.',
@@ -246,7 +246,7 @@ window.ALYA_T_EN = {
     ca7: 'A Siwak replacement head lasts an average of 4 to 6 weeks with daily use (twice a day). Dentists recommend changing your brush every 6 to 8 weeks. The pack of 3 replacement heads therefore covers you for about 3 to 4 months.',
 
     cq8: 'Can I pay in instalments?',
-    ca8: 'We accept bank cards (Visa, Mastercard, American Express), Apple Pay and Google Pay. Payment is 100% secure via Stripe.',
+    ca8: 'We accept bank cards (Visa, Mastercard, American Express, CB). Apple Pay or Google Pay appear at the payment step only on compatible devices. Payment is secured by Stripe.',
 
     no_results:  'No results found',
     cta_eyebrow: 'Need help?',
@@ -332,9 +332,9 @@ window.ALYA_T_EN = {
   livraison: {
     eyebrow:    'Customer service',
     title:      'Your<br><em>Shipping</em>',
-    sub:        'Free Mondial Relay 72h delivery from €45* purchase. We support you at every step of your order.',
+    sub:        'Free Mondial Relay 48–72h delivery from €45 purchase. We support you at every step of your order.',
     i1_title:   'Free from €45',
-    i1_text:    'Mondial Relay delivery is free from €45*. Below this threshold, a flat fee applies.',
+    i1_text:    'Mondial Relay delivery is free from €45. Below this threshold, shipping is charged by weight.',
     i2_title:   'Fast shipping',
     i2_text:    'Your orders are dispatched the same day or the following day. Delivery in 48–72h via Mondial Relay across France.',
     i3_title:   'Lost parcel?',
@@ -345,7 +345,7 @@ window.ALYA_T_EN = {
     mr_desc:       'Delivery to a pickup point in 48–72h. Over 15,000 pickup points across mainland France. Real-time tracking included.',
     colissimo_desc:'Home delivery in 24–48h via La Poste. Delivery to letterbox or with signature depending on size. Tracking included.',
     intl_desc:     'We ship across Europe and internationally via two options depending on your destination: Mondial Relay to a pickup point (more economical) or Colissimo home delivery.',
-    free_note:     'Free Mondial Relay delivery from €45*'
+    free_note:     'Free Mondial Relay delivery from €45'
   },
 
   /* ── COLLECTION SIWAK ── */
@@ -576,7 +576,7 @@ window.ALYA_T_EN = {
         'Whitening without harsh chemical agents',
         'Biodegradable — zero plastic waste',
         'Suitable for the whole family',
-        'Mondial Relay 72h delivery'
+        'Mondial Relay 48–72h delivery'
       ]
     },
     'tetes-recharges': {
@@ -588,7 +588,7 @@ window.ALYA_T_EN = {
         'Compatible with the ALYA & CO. brush',
         'Biodegradable — zero plastic',
         'Pack of 3 = 3 to 4 months supply',
-        'Mondial Relay 72h delivery'
+        'Mondial Relay 48–72h delivery'
       ]
     },
     'dentifrice-siwak': {
@@ -600,7 +600,7 @@ window.ALYA_T_EN = {
         'No fluoride, no SLS',
         'Remineralising & whitening',
         'Fresh breath naturally',
-        'Mondial Relay 72h delivery'
+        'Mondial Relay 48–72h delivery'
       ]
     },
     'gant-corps': {
@@ -661,7 +661,7 @@ window.ALYA_T_EN = {
         'Reduces frizz and static electricity',
         'Durable — resistant to daily wear',
         'Elegant — premium finish',
-        'Mondial Relay 72h delivery'
+        'Mondial Relay 48–72h delivery'
       ]
     },
     'pack-tetes-x3': {
