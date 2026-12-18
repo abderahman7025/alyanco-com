@@ -548,25 +548,25 @@ window.ALYA_T_IT = {
       eyebrow: 'Guanti Esfolianti',
       title:   'Guanto Esfoliante Corpo<br><em>Raso</em>',
       desc:    'Guanto esfoliante corpo in 100% raso naturale. Certificato OEKO TEX® Standard 100. Elimina delicatamente le cellule morte, libera i pori.',
-      bullets: ['Raso puro — morbido per i tuoi capelli', 'OEKO TEX® Standard 100', 'Adatto a tutti i tipi di pelle', 'Nessun prodotto chimico necessario', 'Dura 6-12 mesi']
+      bullets: ['Pura seta di gelso — la più morbida al mondo', 'Certificato OEKO TEX® Standard 100', '100% delle cellule morte eliminate dal 1° utilizzo', 'Ipoallergenico — tutti i tipi di pelle, anche sensibile', 'Senza prodotti chimici — solo acqua calda', 'Consegna Mondial Relay in 48–72h (punto di ritiro)']
     },
     'gant-visage': {
       eyebrow: 'Guanti Esfolianti',
       title:   'Guanto Esfoliante Viso<br><em>Raso</em>',
       desc:    'Guanto esfoliante viso in raso ultra-fine. Certificato OEKO TEX® Standard 100. Appositamente progettato per la pelle delicata del viso.',
-      bullets: ['Seta di gelso ultra-fine', 'OEKO TEX® Standard 100', 'Speciale per il viso', 'Adatto a pelle sensibile', 'Nessun prodotto chimico']
+      bullets: ['Seta di gelso ultra morbida — speciale viso', 'Ipoallergenico — pelli sensibili e acneiche', 'Certificato OEKO TEX® Standard 100', 'Efficace contro acne e punti neri', 'Senza prodotti chimici — solo acqua tiepida', 'Consegna Mondial Relay in 48–72h (punto di ritiro)']
     },
     'pack-1an-full-body': {
       eyebrow: 'I Nostri Pack',
       title:   'Pack 1 Anno<br><em>Full Body</em>',
       desc:    'La soluzione completa per una pelle perfettamente morbida tutto l\'anno. Include 1 guanto corpo + 1 guanto viso in pura raso, entrambi certificati OEKO TEX®.',
-      bullets: ['Guanto corpo + guanto viso', '100% raso', 'Certificato OEKO TEX®', '', 'Ideale come regalo']
+      bullets: ['', 'Corpo + viso — routine di bellezza completa', 'Entrambi certificati OEKO TEX® Standard 100', 'Risultati visibili dal 1° utilizzo', 'Consegna Mondial Relay in 48–72h (punto di ritiro)']
     },
     'pack-siwak-complet': {
       eyebrow: 'I Nostri Pack',
       title:   'Pack Siwak<br><em>Completo</em>',
       desc:    'Il pack Siwak completo: spazzolino ricaricabile + 3 testine + dentifricio in polvere. Tutto per la tua igiene orale naturale.',
-      bullets: ['Spazzolino Siwak ricaricabile', '3 testine biodegradabili', 'Dentifricio naturale in polvere', '', 'Il kit di avvio ideale']
+      bullets: ['', 'Tutto incluso — ideale per iniziare con il Siwak', 'Regalo naturale ed ecoresponsabile perfetto', 'Consegna Mondial Relay in 48–72h (punto di ritiro)']
     },
     'tetes-recharges': {
       eyebrow: 'Collezione Siwak',

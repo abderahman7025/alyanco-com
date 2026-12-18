@@ -18,7 +18,7 @@ const MR_DE    = [[500,6.80],[1000,7.20],[2000,8.10],[3000,9.00],[5000,10.80],[7
 const MR_NL    = [[500,5.55],[1000,6.05],[2000,7.05],[3000,7.95],[5000,11.30],[7000,13.30],[10000,14.40]];
 const MR_ES_PT = [[500,10.40],[1000,10.40],[2000,12.00],[3000,12.00],[5000,13.70],[7000,16.10],[10000,21.60]];
 const MR_IT    = [[500,12.50],[1000,12.50],[2000,12.50],[3000,16.10],[5000,16.10],[7000,22.20],[10000,22.20]];
-const COL_ZONE_A = [[500,14.99],[1000,19.39],[2000,22.19],[5000,28.59],[10000,46.99]]; // UE + Suisse
+const COL_ZONE_A = [[500,14.99],[1000,19.39],[2000,22.19],[5000,28.59],[10000,46.99]]; // zone A (UE)
 
 export const SHIPPING = {
   // Livraison offerte : Mondial Relay uniquement, à partir de ce sous-total (avant code promo),
@@ -43,8 +43,10 @@ export const SHIPPING = {
     DE: { name: 'Allemagne',  'mondial-relay': MR_DE,    'colissimo': COL_ZONE_A },
     NL: { name: 'Pays-Bas',   'mondial-relay': MR_NL,    'colissimo': COL_ZONE_A },
     ES: { name: 'Espagne',    'mondial-relay': MR_ES_PT, 'colissimo': COL_ZONE_A },
-    IT: { name: 'Italie',     'mondial-relay': MR_IT,    'colissimo': COL_ZONE_A },
-    CH: { name: 'Suisse',     'mondial-relay': null,     'colissimo': COL_ZONE_A }
+    IT: { name: 'Italie',     'mondial-relay': MR_IT,    'colissimo': COL_ZONE_A }
+    // Suisse (CH) retirée temporairement : douane et TVA à régler. Pour la rouvrir :
+    // CH: { name: 'Suisse', 'mondial-relay': null, 'colissimo': COL_ZONE_A }
+    // (+ remettre l'option dans le menu Pays de checkout.html)
   },
 
   // Moyens de paiement affichés avant l'étape paiement.

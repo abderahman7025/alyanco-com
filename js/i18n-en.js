@@ -607,49 +607,25 @@ window.ALYA_T_EN = {
       eyebrow: 'Exfoliating Gloves',
       title:   'Body Exfoliating Glove<br><em>Mulberry Silk</em>',
       desc:    'Body exfoliating glove in 100% natural mulberry silk. Certified OEKO TEX® Standard 100. Gently eliminates dead cells, unclogs pores, prevents ingrown hairs. Visible results from the first use.',
-      bullets: [
-        'Pure satin — gentle for your hair',
-        'Protects against breakage and tangles',
-        'Suitable for all skin types, including sensitive',
-        'No chemical products needed',
-        'Lasts 6 to 12 months'
-      ]
+      bullets: ['Pure mulberry silk — the softest in the world', 'OEKO TEX® Standard 100 certified', '100% of dead cells removed from the 1st use', 'Hypoallergenic — all skin types, including sensitive', 'No chemicals — just warm water', 'Mondial Relay 48–72h delivery (pickup point)']
     },
     'gant-visage': {
       eyebrow: 'Exfoliating Gloves',
       title:   'Face Exfoliating Glove<br><em>Mulberry Silk</em>',
       desc:    'Face exfoliating glove in ultra-fine natural mulberry silk. Certified OEKO TEX® Standard 100. Specifically designed for the delicate skin of the face. Deeply cleanses without irritation.',
-      bullets: [
-        '100% natural ultra-fine mulberry silk',
-        'Protects against breakage and tangles',
-        'Specially for the face',
-        'Suitable for sensitive and reactive skin',
-        'No chemical products needed'
-      ]
+      bullets: ['Ultra-soft mulberry silk — made for the face', 'Hypoallergenic — sensitive and acne-prone skin', 'OEKO TEX® Standard 100 certified', 'Effective against acne and blackheads', 'No chemicals — lukewarm water only', 'Mondial Relay 48–72h delivery (pickup point)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Our Packs',
       title:   '1-Year<br><em>Full Body Pack</em>',
       desc:    'The complete solution for perfectly smooth skin all year round. Includes 1 body exfoliating glove + 1 face exfoliating glove in pure mulberry silk, both certified OEKO TEX® Standard 100.',
-      bullets: [
-        'Body glove + face glove included',
-        'Pure satin — gentle for your hair',
-        'Protects against breakage and tangles',
-        '',
-        'Ideal for gifting'
-      ]
+      bullets: ['', 'Body + face — a complete beauty routine', 'Both gloves OEKO TEX® Standard 100 certified', 'Visible results from the 1st use', 'Mondial Relay 48–72h delivery (pickup point)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Our Packs',
       title:   'Complete<br><em>Siwak Pack</em>',
       desc:    'The complete Siwak pack: rechargeable brush + 3 replacement heads + toothpowder. Everything you need to start your natural oral hygiene routine.',
-      bullets: [
-        'Rechargeable Siwak brush included',
-        '3 biodegradable replacement heads',
-        'Natural Siwak toothpowder',
-        '',
-        'The ideal starter kit'
-      ]
+      bullets: ['', 'All included — ideal to start with Siwak', 'A perfect natural, eco-friendly gift', 'Mondial Relay 48–72h delivery (pickup point)']
     },
     'chouchou-soie': {
       eyebrow: 'Accessories',

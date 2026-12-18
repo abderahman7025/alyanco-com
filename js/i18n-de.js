@@ -548,25 +548,25 @@ window.ALYA_T_DE = {
       eyebrow: 'Peeling Handschuhe',
       title:   'Körper-Peeling-Handschuh<br><em>Satin</em>',
       desc:    'Körper-Peeling-Handschuh aus 100% natürlicher Satin. OEKO TEX® Standard 100 zertifiziert. Entfernt sanft abgestorbene Hautzellen, reinigt Poren.',
-      bullets: ['Reines Satin — sanft für Ihr Haar', 'OEKO TEX® Standard 100', 'Für alle Hauttypen geeignet', 'Ohne Chemikalien', '6 bis 12 Monate haltbar']
+      bullets: ['Reine Maulbeerseide — die weichste der Welt', 'Zertifiziert nach OEKO TEX® Standard 100', '100 % der abgestorbenen Hautzellen ab der 1. Anwendung entfernt', 'Hypoallergen — alle Hauttypen, auch empfindliche', 'Ohne Chemikalien — nur warmes Wasser', 'Mondial Relay Lieferung in 48–72h (Abholpunkt)']
     },
     'gant-visage': {
       eyebrow: 'Peeling Handschuhe',
       title:   'Gesichts-Peeling-Handschuh<br><em>Satin</em>',
       desc:    'Gesichts-Peeling-Handschuh aus ultra-feiner natürlicher Satin. OEKO TEX® Standard 100 zertifiziert. Speziell für die zarte Gesichtshaut.',
-      bullets: ['Ultra-feine Satin', 'OEKO TEX® Standard 100', 'Speziell für das Gesicht', 'Für empfindliche Haut geeignet', 'Ohne Chemikalien']
+      bullets: ['Ultraweiche Maulbeerseide — speziell für das Gesicht', 'Hypoallergen — empfindliche und zu Akne neigende Haut', 'Zertifiziert nach OEKO TEX® Standard 100', 'Wirksam gegen Akne und Mitesser', 'Ohne Chemikalien — nur lauwarmes Wasser', 'Mondial Relay Lieferung in 48–72h (Abholpunkt)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Unsere Sets',
       title:   '1-Jahr<br><em>Full Body Set</em>',
       desc:    'Die komplette Lösung für perfekt glatte Haut das ganze Jahr. Enthält 1 Körperhandschuh + 1 Gesichtshandschuh aus reiner Satin, beide OEKO TEX® zertifiziert.',
-      bullets: ['Körper + Gesichtshandschuh', '100% Satin', 'OEKO TEX® zertifiziert', '', 'Ideal als Geschenk']
+      bullets: ['', 'Körper + Gesicht — komplette Schönheitsroutine', 'Beide zertifiziert nach OEKO TEX® Standard 100', 'Sichtbare Ergebnisse ab der 1. Anwendung', 'Mondial Relay Lieferung in 48–72h (Abholpunkt)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Unsere Sets',
       title:   'Vollständiges<br><em>Siwak Set</em>',
       desc:    'Das vollständige Siwak Set: wiederaufladbare Zahnbürste + 3 Ersatzköpfe + Zahnpulver. Alles für Ihre natürliche Mundhygiene.',
-      bullets: ['Wiederaufladbare Siwak Zahnbürste', '3 biologisch abbaubare Ersatzköpfe', 'Natürliches Zahnpulver', '', 'Das ideale Starter-Set']
+      bullets: ['', 'Alles inklusive — ideal für den Einstieg mit Siwak', 'Perfektes natürliches und nachhaltiges Geschenk', 'Mondial Relay Lieferung in 48–72h (Abholpunkt)']
     },
     'tetes-recharges': {
       eyebrow: 'Siwak Kollektion',

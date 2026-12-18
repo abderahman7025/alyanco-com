@@ -548,25 +548,25 @@ window.ALYA_T_PT = {
       eyebrow: 'Luvas Esfoliantes',
       title:   'Luva Esfoliante Corporal<br><em>Cetim</em>',
       desc:    'Luva esfoliante corporal em 100% cetim natural. Certificada OEKO TEX® Standard 100. Elimina suavemente as células mortas, descongestiona os poros.',
-      bullets: ['Cetim puro — suave para o teu cabelo', 'OEKO TEX® Standard 100', 'Adequada para todos os tipos de pele', 'Sem produtos químicos necessários', 'Dura 6 a 12 meses']
+      bullets: ['Seda de amoreira pura — a mais suave do mundo', 'Certificada OEKO TEX® Standard 100', '100% das células mortas eliminadas desde a 1.ª utilização', 'Hipoalergénica — todos os tipos de pele, incluindo sensível', 'Sem químicos — apenas água quente', 'Entrega Mondial Relay em 48–72h (ponto de recolha)']
     },
     'gant-visage': {
       eyebrow: 'Luvas Esfoliantes',
       title:   'Luva Esfoliante Facial<br><em>Cetim</em>',
       desc:    'Luva esfoliante facial em cetim ultra-fina. Certificada OEKO TEX® Standard 100. Especialmente concebida para a pele delicada do rosto.',
-      bullets: ['Seda de amoreira ultra-fina', 'OEKO TEX® Standard 100', 'Especial para o rosto', 'Adequada para pele sensível', 'Sem produtos químicos']
+      bullets: ['Seda de amoreira ultrassuave — especial rosto', 'Hipoalergénica — peles sensíveis e com acne', 'Certificada OEKO TEX® Standard 100', 'Eficaz contra acne e pontos negros', 'Sem químicos — apenas água morna', 'Entrega Mondial Relay em 48–72h (ponto de recolha)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Os Nossos Packs',
       title:   'Pack 1 Ano<br><em>Full Body</em>',
       desc:    'A solução completa para uma pele perfeitamente suave o ano todo. Inclui 1 luva corporal + 1 luva facial em cetim pura, ambas certificadas OEKO TEX®.',
-      bullets: ['Luva corporal + luva facial', '100% cetim', 'Certificadas OEKO TEX®', '', 'Ideal como presente']
+      bullets: ['', 'Corpo + rosto — rotina de beleza completa', 'As 2 certificadas OEKO TEX® Standard 100', 'Resultados visíveis desde a 1.ª utilização', 'Entrega Mondial Relay em 48–72h (ponto de recolha)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Os Nossos Packs',
       title:   'Pack Siwak<br><em>Completo</em>',
       desc:    'O pack Siwak completo: escova recarregável + 3 cabeças + pasta em pó. Tudo para a tua higiene oral natural.',
-      bullets: ['Escova Siwak recarregável', '3 cabeças biodegradáveis', 'Pasta de dentes natural em pó', '', 'O kit inicial ideal']
+      bullets: ['', 'Tudo incluído — ideal para começar com o Siwak', 'Presente natural e eco-responsável perfeito', 'Entrega Mondial Relay em 48–72h (ponto de recolha)']
     },
     'tetes-recharges': {
       eyebrow: 'Coleção Siwak',

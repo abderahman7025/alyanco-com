@@ -548,25 +548,25 @@ window.ALYA_T_NL = {
       eyebrow: 'Exfolierende Handschoenen',
       title:   'Exfolierende Lichaamshandschoen<br><em>Satijn</em>',
       desc:    'Exfolierende lichaamshandschoen van 100% natuurlijke satijn. Gecertificeerd OEKO TEX® Standard 100. Verwijdert dode huidcellen, ontstopt poriën. Zichtbare resultaten vanaf de eerste gebruik.',
-      bullets: ['Puur satijn — zacht voor uw haar', 'OEKO TEX® Standard 100', 'Geschikt voor alle huidtypes', 'Geen chemische producten nodig', '6 tot 12 maanden meegaat']
+      bullets: ['Pure moerbeizijde — de zachtste ter wereld', 'OEKO TEX® Standard 100 gecertificeerd', '100% dode huidcellen verwijderd vanaf het 1e gebruik', 'Hypoallergeen — alle huidtypes, ook gevoelige huid', 'Zonder chemicaliën — alleen warm water', 'Mondial Relay levering in 48–72u (afhaalpunt)']
     },
     'gant-visage': {
       eyebrow: 'Exfolierende Handschoenen',
       title:   'Exfolierende Gezichtshandschoen<br><em>Satijn</em>',
       desc:    'Exfolierende gezichtshandschoen van ultrafijne natuurlijke satijn. Gecertificeerd OEKO TEX® Standard 100. Speciaal ontworpen voor de delicate huid van het gezicht.',
-      bullets: ['Ultrafijne satijn', 'OEKO TEX® Standard 100', 'Speciaal voor het gezicht', 'Geschikt voor gevoelige huid', 'Geen chemische producten']
+      bullets: ['Ultrazachte moerbeizijde — speciaal voor het gezicht', 'Hypoallergeen — gevoelige huid en huid met acne', 'OEKO TEX® Standard 100 gecertificeerd', 'Effectief tegen acne en mee-eters', 'Zonder chemicaliën — alleen lauw water', 'Mondial Relay levering in 48–72u (afhaalpunt)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Onze Pakketten',
       title:   '1-Jaar<br><em>Full Body Pakket</em>',
       desc:    'De complete oplossing voor perfect zachte huid het hele jaar. Inclusief 1 lichaamshandschoen + 1 gezichtshandschoen in pure satijn, beide gecertificeerd OEKO TEX®.',
-      bullets: ['Lichaams + gezichtshandschoen', '100% satijn', 'OEKO TEX® gecertificeerd', '', 'Ideaal als cadeau']
+      bullets: ['', 'Lichaam + gezicht — complete schoonheidsroutine', 'Beide OEKO TEX® Standard 100 gecertificeerd', 'Zichtbaar resultaat vanaf het 1e gebruik', 'Mondial Relay levering in 48–72u (afhaalpunt)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Onze Pakketten',
       title:   'Compleet<br><em>Siwak Pakket</em>',
       desc:    'Het complete Siwak pakket: oplaadbare borstel + 3 opzetborstels + tandpoeder. Alles voor uw natuurlijke mondhygiëne.',
-      bullets: ['Oplaadbare Siwak borstel', '3 biologisch afbreekbare opzetborstels', 'Natuurlijk tandpoeder', '', 'Het ideale startpakket']
+      bullets: ['', 'Alles inbegrepen — ideaal om met Siwak te beginnen', 'Perfect natuurlijk en duurzaam cadeau', 'Mondial Relay levering in 48–72u (afhaalpunt)']
     },
     'tetes-recharges': {
       eyebrow: 'Siwak Collectie',

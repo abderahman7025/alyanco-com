@@ -1,3 +1,26 @@
 # Fichiers du dépôt qui ne doivent PAS être publiés avec le site (Vercel).
 # Ils restent dans GitHub, mais ne sont pas envoyés en ligne.
+
+# Document interne
 tiktok-shop-fiches-produits.md
+
+# Scripts de maintenance (Python)
+/*.py
+
+# Pages de démonstration
+demo-animation.html
+demo-produit.html
+
+# Photos non utilisées par le site
+1000099437.jpg
+1000099438.jpg
+1000099439.jpg
+1000099440.jpg
+1000099441.jpg
+1000099443.jpg
+1000099445.jpg
+1000099447.jpg
+2105635031401.PNM.jpg
+
+# Configuration locale de Claude Code
+.claude

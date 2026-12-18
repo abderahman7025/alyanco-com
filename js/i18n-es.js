@@ -548,25 +548,25 @@ window.ALYA_T_ES = {
       eyebrow: 'Guantes Exfoliantes',
       title:   'Guante Exfoliante Corporal<br><em>Satén</em>',
       desc:    'Guante exfoliante corporal de 100% satén natural. Certificado OEKO TEX® Standard 100. Elimina suavemente las células muertas, descongestiona los poros.',
-      bullets: ['Satén puro — suave para tu cabello', 'OEKO TEX® Standard 100', 'Apto para todos los tipos de piel', 'Sin productos químicos', 'Dura 6 a 12 meses']
+      bullets: ['Seda de morera pura — la más suave del mundo', 'Certificado OEKO TEX® Standard 100', '100 % de células muertas eliminadas desde el 1.er uso', 'Hipoalergénico — todo tipo de piel, incluso sensible', 'Sin productos químicos — solo agua caliente', 'Entrega Mondial Relay en 48–72h (punto de recogida)']
     },
     'gant-visage': {
       eyebrow: 'Guantes Exfoliantes',
       title:   'Guante Exfoliante Facial<br><em>Satén</em>',
       desc:    'Guante exfoliante facial de satén ultrafina. Certificado OEKO TEX® Standard 100. Especialmente diseñado para la piel delicada del rostro.',
-      bullets: ['Seda de morera ultrafina', 'OEKO TEX® Standard 100', 'Especial para el rostro', 'Apto para piel sensible', 'Sin productos químicos']
+      bullets: ['Seda de morera ultrasuave — especial rostro', 'Hipoalergénico — pieles sensibles y con acné', 'Certificado OEKO TEX® Standard 100', 'Eficaz contra el acné y los puntos negros', 'Sin productos químicos — solo agua tibia', 'Entrega Mondial Relay en 48–72h (punto de recogida)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Nuestros Packs',
       title:   'Pack 1 Año<br><em>Full Body</em>',
       desc:    'La solución completa para una piel perfectamente suave todo el año. Incluye 1 guante corporal + 1 guante facial en satén pura, ambos certificados OEKO TEX®.',
-      bullets: ['Guante corporal + guante facial', '100% satén', 'Certificado OEKO TEX®', '', 'Ideal como regalo']
+      bullets: ['', 'Cuerpo + rostro — rutina de belleza completa', 'Los 2 certificados OEKO TEX® Standard 100', 'Resultados visibles desde el 1.er uso', 'Entrega Mondial Relay en 48–72h (punto de recogida)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Nuestros Packs',
       title:   'Pack Siwak<br><em>Completo</em>',
       desc:    'El pack Siwak completo: cepillo recargable + 3 cabezales + pasta en polvo. Todo para empezar tu higiene bucal natural.',
-      bullets: ['Cepillo Siwak recargable', '3 cabezales biodegradables', 'Pasta de dientes natural en polvo', '', 'El kit de inicio ideal']
+      bullets: ['', 'Todo incluido — ideal para empezar con el Siwak', 'Regalo natural y ecorresponsable perfecto', 'Entrega Mondial Relay en 48–72h (punto de recogida)']
     },
     'tetes-recharges': {
       eyebrow: 'Colección Siwak',
