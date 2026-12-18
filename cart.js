@@ -661,8 +661,25 @@ function applyPackSavings() {
 }
 window.addEventListener('load', applyPackSavings);
 
+/* Bandeau promo : « jusqu'à −x % » = plus forte remise réellement affichée
+   sur le site (prix actuel vs prix barré). Masqué s'il n'y a aucune remise. */
+function renderMaxPromo() {
+  var max = 0;
+  Object.keys(PRODUCTS).forEach(function (id) {
+    var p = PRODUCTS[id];
+    if (typeof p.oldPrice === 'number' && p.oldPrice > p.price) {
+      max = Math.max(max, Math.round((1 - p.price / p.oldPrice) * 100));
+    }
+  });
+  document.querySelectorAll('[data-max-promo]').forEach(function (el) {
+    if (max > 0) el.innerHTML = ' jusqu\'à −' + max + '&nbsp;%';
+    else el.style.display = 'none';
+  });
+}
+
 document.addEventListener('DOMContentLoaded', function () {
   updateCartBadge();
+  renderMaxPromo();
   renderProductShipping();
   /* Si la page a un sélecteur de quantité, le total estimé suit */
   var qtyEl = document.getElementById('qty');
