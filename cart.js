@@ -131,8 +131,9 @@ const PRODUCTS = {
 
 // ── Packs : économie calculée à partir des prix en vigueur ─────────────
 // Contenu réel de chaque pack (produits vendus séparément sur le site).
-// Valeur à l'unité = somme des prix actuels ; l'économie affichée (prix barré,
-// badge −x %, textes) est TOUJOURS recalculée ici. Si elle est inférieure à
+// Valeur à l'unité = somme des prix actuels (textes « par rapport à l'achat à l'unité »).
+// Prix barré et badge −x % = somme des prix barrés des produits inclus (voir plus bas).
+// Tout est TOUJOURS recalculé ici. Si elle est inférieure à
 // PACK_MIN_SAVING_PCT, aucune économie n'est affichée.
 var PACK_CONTENTS = {
   'pack-siwak-complet': [['brosse-siwak', 1], ['tetes-recharges', 1], ['dentifrice-siwak', 1]],
@@ -157,12 +158,29 @@ function packSaving(id) {
   return { value: value, saving: saving, pct: pct, show: saving > 0 && (saving / value) * 100 >= PACK_MIN_SAVING_PCT };
 }
 
-// Le prix barré d'un pack = sa valeur à l'unité réelle (ou rien si l'économie est trop faible)
-Object.keys(PACK_CONTENTS).forEach(function (id) {
-  var s = packSaving(id);
-  if (!s) return;
-  if (s.show) PRODUCTS[id].oldPrice = s.value; else delete PRODUCTS[id].oldPrice;
-});
+// Prix barré d'un pack = somme des prix barrés des produits inclus
+// (prix actuel pour un produit sans prix barré). Rien si l'écart est inférieur au seuil.
+function packRefPrice(id) {
+  var parts = PACK_CONTENTS[id];
+  var ref = 0;
+  for (var i = 0; i < parts.length; i++) {
+    var c = PRODUCTS[parts[i][0]];
+    if (!c) return null;
+    ref += (typeof c.oldPrice === 'number' ? c.oldPrice : c.price) * parts[i][1];
+  }
+  return Math.round(ref * 100) / 100;
+}
+(function () {
+  // calculé avant toute modification, à partir des prix barrés des produits seuls
+  var refs = {};
+  Object.keys(PACK_CONTENTS).forEach(function (id) { refs[id] = packRefPrice(id); });
+  Object.keys(refs).forEach(function (id) {
+    var p = PRODUCTS[id], ref = refs[id];
+    if (!p || ref === null) return;
+    if (ref > p.price && (1 - p.price / ref) * 100 >= PACK_MIN_SAVING_PCT) p.oldPrice = ref;
+    else delete p.oldPrice;
+  });
+})();
 
 // ── Livraison et paiement : source unique = api/_shipping.js ──────────
 // Les valeurs arrivent par <script src="/api/prices"> (window.ALYA_SHIPPING).
