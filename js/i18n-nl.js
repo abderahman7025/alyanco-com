@@ -6,7 +6,7 @@ window.ALYA_T_NL = {
   _lang: 'nl',
 
   announce: [
-    'Gratis Mondial Relay 72u levering vanaf €45*',
+    'Gratis Mondial Relay levering naar afhaalpunt vanaf €45 (FR, BE, LU, DE, NL)',
     '100% Natuurlijk · Bio · Milieuvriendelijk',
     'OEKO TEX® Standard 100 gecertificeerd',
     'Meer dan 1500 reviews ★ 4,8/5'
@@ -84,7 +84,7 @@ window.ALYA_T_NL = {
     gants_title: 'Exfolierende<br><em>Handschoenen</em>',
     gants_sub:   'Satijn — gewoon de beste zijde ter wereld. Natuurlijk, zacht, hypoallergeen.',
     gants_p1_name:'1-Jaar Full Body Pakket',
-    gants_p1_desc:'Lichaam + gezicht. Zachte huid het hele jaar. Bespaar vs. afzonderlijke aankoop.',
+    gants_p1_desc:'Lichaam + gezicht. Zachte huid het hele jaar. Bespaar vs.',
     gants_p2_name:'Exfolierende Lichaamshandschoen — Satijn',
     gants_p2_desc:'Zachte lichaamsexfoliatie. Hypoallergeen, alle huidtypes. Zichtbare resultaten vanaf het eerste gebruik.',
     gants_p3_name:'Exfolierende Gezichtshandschoen — Satijn',
@@ -106,8 +106,8 @@ window.ALYA_T_NL = {
     val2_text:   'Geen onnodig plastic, biologisch afbreekbare opzetborstels, handschoenen zonder chemisch product. Voor uzelf zorgen zonder de planeet te schaden.',
     val3_title:  'OEKO TEX® Gecertificeerd',
     val3_text:   'Onze handschoenen zijn OEKO TEX® Standard 100 gecertificeerd — geen giftige stoffen in de productie. Een garantie van kwaliteit en veiligheid.',
-    val4_title:  'Gratis 72u Levering',
-    val4_text:   'Gratis Mondial Relay 72u levering vanaf €45* aankoop. Al onze producten zijn op voorraad in Frankrijk, klaar om direct verzonden te worden.',
+    val4_title:  'Gratis 48–72u Levering',
+    val4_text:   'Gratis Mondial Relay 48–72u levering vanaf €45 aankoop. Al onze producten zijn op voorraad in Frankrijk, klaar om direct verzonden te worden.',
 
     test_ey:     'Klantbeoordelingen',
     test_title:  'Zij vertrouwen <em>ons</em>',
@@ -186,13 +186,13 @@ window.ALYA_T_NL = {
     a12: 'De handschoen is 100% natuurlijk en chemievrij. Hij is over het algemeen compatibel met zwangerschap. Wij raden echter aan uw arts of vroedvrouw te raadplegen voor gebruik, met name op de buik.',
 
     q13: 'Is de levering gratis?',
-    a13: 'Ja! <strong>Mondial Relay levering is gratis voor elke bestelling vanaf €45*</strong> (Frankrijk, België, Luxemburg, Duitsland & Nederland). Onder dit bedrag gelden leveringskosten.',
+    a13: 'Ja! <strong>Mondial Relay levering is gratis voor elke bestelling vanaf €45</strong> (Frankrijk, België, Luxemburg, Duitsland & Nederland). Onder dit bedrag gelden leveringskosten.',
 
     q14: 'Wanneer wordt mijn bestelling verzonden?',
-    a14: 'Bestellingen geplaatst <strong>vóór 14u</strong> worden dezelfde dag verzonden (maandag t/m vrijdag). U ontvangt een bevestigingsmail met uw trackingnummer zodra het verzonden is.',
+    a14: 'Je bestelling wordt binnen <strong>24–48 werkuren</strong> (maandag t/m vrijdag) na betaling verzonden. U ontvangt een bevestigingsmail met uw trackingnummer zodra het verzonden is.',
 
     q15: 'Wat is de levertijd?',
-    a15: '<strong>Mondial Relay:</strong> 2 tot 5 werkdagen. <strong>Colissimo:</strong> 2 tot 3 werkdagen. Tijden zijn indicatief. Bij ongewone vertraging, contacteer ons via <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
+    a15: 'We verzenden binnen <strong>24–48 werkuren</strong>. Daarna: <strong>Mondial Relay:</strong> 48–72 werkuren naar een afhaalpunt. <strong>Colissimo:</strong> 24–48 werkuren naar je huis. Bij ongewone vertraging, contacteer ons via <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
 
     q16: 'Kan ik mijn bestelling wijzigen of annuleren?',
     a16: 'U kunt uw bestelling wijzigen of annuleren <strong>vóór verzending</strong>, door ons snel te contacteren via <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
@@ -204,13 +204,13 @@ window.ALYA_T_NL = {
     a18: 'Ja, absoluut. Alle betalingen worden verwerkt via <strong>Stripe</strong>. Transacties zijn SSL/TLS versleuteld. Uw bankgegevens worden nooit op onze servers opgeslagen.',
 
     q19: 'Welke betaalmethoden accepteert u?',
-    a19: 'We accepteren alle <strong>bankkaarten</strong> (Visa, Mastercard, American Express), evenals <strong>Apple Pay en Google Pay</strong>. Betaling verloopt 100% veilig via Stripe.',
+    a19: 'We accepteren <strong>bankkaarten</strong>: Visa, Mastercard, American Express en CB. Bij het betalen verschijnen <strong>Apple Pay of Google Pay</strong> alleen als je toestel en browser ze ondersteunen. Veilig betalen via Stripe.',
 
     cq1: 'Wat zijn de levertijden?',
-    ca1: 'Standaard levering via Mondial Relay duurt 3 tot 5 werkdagen. Thuislevering (Colissimo) duurt 2 tot 3 werkdagen.',
+    ca1: 'We verzenden binnen 24–48 werkuren vanuit Frankrijk. Daarna levert Mondial Relay in 48–72 werkuren aan een afhaalpunt en Colissimo in 24–48 werkuren thuis.',
 
     cq2: 'Is levering echt gratis?',
-    ca2: 'Ja! Mondial Relay levering is gratis vanaf €45* (FR, BE, LU, DE & NL). Onder dit bedrag geldt een forfaitair tarief van €3,90.',
+    ca2: 'Ja, vanaf €45 is Mondial Relay levering naar een afhaalpunt gratis (FR, BE, LU, DE & NL). Daaronder vanaf €4,15 afhankelijk van het gewicht. Colissimo thuislevering vanaf €6,30 en nooit gratis, ongeacht het bedrag.',
 
     cq3: 'Kan ik een product retourneren?',
     ca3: 'Onze producten zijn persoonlijke hygiëneartikelen. Conform de Franse consumentenwet kunnen zij niet worden geretourneerd of terugbetaald.',
@@ -228,7 +228,7 @@ window.ALYA_T_NL = {
     ca7: 'Een Siwak opzetborstel gaat gemiddeld 4 tot 6 weken mee bij dagelijks gebruik.',
 
     cq8: 'Kan ik in termijnen betalen?',
-    ca8: 'We accepteren bankkaarten (Visa, Mastercard, Amex), Apple Pay en Google Pay. Betaling 100% veilig via Stripe.',
+    ca8: 'We accepteren bankkaarten (Visa, Mastercard, American Express, CB). Apple Pay of Google Pay verschijnen alleen op compatibele toestellen. Veilig betalen via Stripe.',
 
     no_results:  'Geen resultaten gevonden',
     cta_eyebrow: 'Hulp nodig?',
@@ -311,11 +311,11 @@ window.ALYA_T_NL = {
   livraison: {
     eyebrow:    'Klantenservice',
     title:      'Uw<br><em>Verzending</em>',
-    sub:        'Gratis Mondial Relay 72u levering vanaf €45* aankoop.',
+    sub:        'Gratis Mondial Relay 48–72u levering vanaf €45 aankoop.',
     i1_title:   'Gratis vanaf €45',
-    i1_text:    'Mondial Relay levering is gratis vanaf €45*. Onder dit bedrag geldt een forfaitair tarief.',
+    i1_text:    'Mondial Relay levering is gratis vanaf €45. Onder dit bedrag worden kosten per gewicht berekend.',
     i2_title:   'Snelle verzending',
-    i2_text:    'Uw bestellingen worden dezelfde dag of de volgende dag verzonden. Levering in 48–72u via Mondial Relay.',
+    i2_text:    'Uw bestellingen worden binnen 24–48 werkuren verzonden. Levering in 48–72u via Mondial Relay.',
     i3_title:   'Pakket verloren?',
     i3_text:    'Als een pakket niet wordt afgeleverd binnen 10 dagen, starten we een onderzoek en verzenden we opnieuw of betalen we volledig terug.',
     table_eyebrow: 'Leveringstarieven 2026',
@@ -324,7 +324,7 @@ window.ALYA_T_NL = {
     mr_desc:       'Levering aan een afhaalpunt in 48–72u. Meer dan 15.000 afhaalpunten in heel Frankrijk.',
     colissimo_desc:'Thuislevering in 24–48u via La Poste. Levering in brievenbus of met handtekening.',
     intl_desc:     'We leveren in Europa en internationaal via Mondial Relay of Colissimo.',
-    free_note:     'Gratis Mondial Relay levering vanaf €45*'
+    free_note:     'Gratis Mondial Relay levering vanaf €45'
   },
 
   col_siwak: {
@@ -335,7 +335,7 @@ window.ALYA_T_NL = {
     stat2:         'Gemiddelde beoordeling',
     stat3:         'Natuurlijk & Bio',
     p1_name: 'Compleet Siwak Pakket',
-    p1_desc: 'Borstel + 3 vervangingskoppen + tandpoeder. Start uw natuurlijke mondverzorging. Bespaar 30%.',
+    p1_desc: 'Borstel + 3 vervangingskoppen + tandpoeder. Start uw natuurlijke mondverzorging.',
     p2_name: 'Oplaadbare Siwak Tandenborstel',
     p2_desc: 'Biologisch & 100% natuurlijk, met 3 schroefbare vervangingskoppen. Antibacterieel, blekend.',
     p3_name: 'Siwak Vervangingskoppen',
@@ -363,7 +363,7 @@ window.ALYA_T_NL = {
     prod_eyebrow:  'Alle producten',
     prod_title:    'De Satijn<br><em>Collectie</em>',
     p1_name: '1-Jaar Full Body Pakket',
-    p1_desc: 'Lichaam + gezicht. Zachte huid het hele jaar. Bespaar 48% t.o.v. afzonderlijke aankoop.',
+    p1_desc: 'Lichaam + gezicht. Zachte huid het hele jaar.',
     p2_name: 'Lichaam Exfolierende Handschoen — Satijn',
     p2_desc: 'Zachte lichaamsexfoliatie. Hypoallergeen, alle huidtypes. Zichtbare resultaten vanaf eerste gebruik.',
     p3_name: 'Gezicht Exfolierende Handschoen — Satijn',
@@ -383,7 +383,7 @@ window.ALYA_T_NL = {
   nos_packs: {
     eyebrow:       'Bundels',
     title:         'Onze<br><em>Pakketten</em>',
-    sub:           'Het beste van ALYA & CO. gebundeld voor u. Bespaar tot 50% en vereenvoudig uw natuurlijke schoonheidsroutine.',
+    sub:           'Het beste van ALYA & CO. gebundeld voor u.',
     packs_ey:      'Onze bestsellers',
     packs_title:   'Kies uw<br><em>ideale pakket</em>',
     p1_name: '1-Jaar Full Body Pakket',
@@ -542,43 +542,43 @@ window.ALYA_T_NL = {
       eyebrow: 'Siwak Collectie',
       title:   'Oplaadbare<br><em>Siwak Tandenborstel</em>',
       desc:    'De eerste 100% natuurlijke oplaadbare tandenborstel. Gemaakt van Salvadora persica hout (Siwak), erkend door de WHO als superieur aan een gewone borstel. Inclusief 3 biologisch afbreekbare opzetborstels.',
-      bullets: ['Natuurlijk antibacterieel', 'Wittend zonder agressieve chemicaliën', 'Biologisch afbreekbaar', 'Geschikt voor het hele gezin', 'Mondial Relay 72u levering']
+      bullets: ['Natuurlijk antibacterieel', 'Wittend zonder agressieve chemicaliën', 'Biologisch afbreekbaar', 'Geschikt voor het hele gezin', 'Mondial Relay 48–72u levering']
     },
     'gant-corps': {
       eyebrow: 'Exfolierende Handschoenen',
       title:   'Exfolierende Lichaamshandschoen<br><em>Satijn</em>',
       desc:    'Exfolierende lichaamshandschoen van 100% natuurlijke satijn. Gecertificeerd OEKO TEX® Standard 100. Verwijdert dode huidcellen, ontstopt poriën. Zichtbare resultaten vanaf de eerste gebruik.',
-      bullets: ['Puur satijn — zacht voor uw haar', 'OEKO TEX® Standard 100', 'Geschikt voor alle huidtypes', 'Geen chemische producten nodig', '6 tot 12 maanden meegaat']
+      bullets: ['Pure moerbeizijde — de zachtste ter wereld', 'OEKO TEX® Standard 100 gecertificeerd', '100% dode huidcellen verwijderd vanaf het 1e gebruik', 'Hypoallergeen — alle huidtypes, ook gevoelige huid', 'Zonder chemicaliën — alleen warm water', 'Mondial Relay levering in 48–72u (afhaalpunt)']
     },
     'gant-visage': {
       eyebrow: 'Exfolierende Handschoenen',
       title:   'Exfolierende Gezichtshandschoen<br><em>Satijn</em>',
       desc:    'Exfolierende gezichtshandschoen van ultrafijne natuurlijke satijn. Gecertificeerd OEKO TEX® Standard 100. Speciaal ontworpen voor de delicate huid van het gezicht.',
-      bullets: ['Ultrafijne satijn', 'OEKO TEX® Standard 100', 'Speciaal voor het gezicht', 'Geschikt voor gevoelige huid', 'Geen chemische producten']
+      bullets: ['Ultrazachte moerbeizijde — speciaal voor het gezicht', 'Hypoallergeen — gevoelige huid en huid met acne', 'OEKO TEX® Standard 100 gecertificeerd', 'Effectief tegen acne en mee-eters', 'Zonder chemicaliën — alleen lauw water', 'Mondial Relay levering in 48–72u (afhaalpunt)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Onze Pakketten',
       title:   '1-Jaar<br><em>Full Body Pakket</em>',
       desc:    'De complete oplossing voor perfect zachte huid het hele jaar. Inclusief 1 lichaamshandschoen + 1 gezichtshandschoen in pure satijn, beide gecertificeerd OEKO TEX®.',
-      bullets: ['Lichaams + gezichtshandschoen', '100% satijn', 'OEKO TEX® gecertificeerd', '48% besparing', 'Ideaal als cadeau']
+      bullets: ['', 'Lichaam + gezicht — complete schoonheidsroutine', 'Beide OEKO TEX® Standard 100 gecertificeerd', 'Zichtbaar resultaat vanaf het 1e gebruik', 'Mondial Relay levering in 48–72u (afhaalpunt)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Onze Pakketten',
       title:   'Compleet<br><em>Siwak Pakket</em>',
-      desc:    'Het complete Siwak pakket: oplaadbare borstel + 3 opzetborstels + tandpoeder. Alles voor uw natuurlijke mondhygiëne. 30% besparing.',
-      bullets: ['Oplaadbare Siwak borstel', '3 biologisch afbreekbare opzetborstels', 'Natuurlijk tandpoeder', '30% besparing', 'Het ideale startpakket']
+      desc:    'Het complete Siwak pakket: oplaadbare borstel + 3 opzetborstels + tandpoeder. Alles voor uw natuurlijke mondhygiëne.',
+      bullets: ['', 'Alles inbegrepen — ideaal om met Siwak te beginnen', 'Perfect natuurlijk en duurzaam cadeau', 'Mondial Relay levering in 48–72u (afhaalpunt)']
     },
     'tetes-recharges': {
       eyebrow: 'Siwak Collectie',
       title:   'Siwak<br><em>Opzetborstels</em>',
       desc:    'Set van 3 biologisch afbreekbare Siwak opzetborstels voor de ALYA & CO. oplaadbare borstel. Geen plastic, 100% natuurlijk. Vervang elke 4 tot 6 weken voor optimale mondhygiëne.',
-      bullets: ['100% natuurlijk Siwak hout', 'Compatibel met de ALYA & CO. borstel', 'Biologisch afbreekbaar — geen plastic', 'Set van 3 = 3 tot 4 maanden', 'Mondial Relay 72u levering']
+      bullets: ['100% natuurlijk Siwak hout', 'Compatibel met de ALYA & CO. borstel', 'Biologisch afbreekbaar — geen plastic', 'Set van 3 = 3 tot 4 maanden', 'Mondial Relay 48–72u levering']
     },
     'dentifrice-siwak': {
       eyebrow: 'Siwak Collectie',
       title:   'Siwak<br><em>Tandpoeder</em>',
       desc:    '100% natuurlijk Siwak tandpoeder. Geen fluoride, geen SLS, geen kunstmatige toevoegingen. Remineraliseert, bleekvit en verfrist de adem op natuurlijke wijze.',
-      bullets: ['100% natuurlijke ingrediënten', 'Geen fluoride, geen SLS', 'Remineraliserend & wittend', 'Verse adem op natuurlijke wijze', 'Mondial Relay 72u levering']
+      bullets: ['100% natuurlijke ingrediënten', 'Geen fluoride, geen SLS', 'Remineraliserend & wittend', 'Verse adem op natuurlijke wijze', 'Mondial Relay 48–72u levering']
     },
     'chouchou-soie': {
       eyebrow: 'Accessoires',
@@ -590,7 +590,7 @@ window.ALYA_T_NL = {
         'Vermindert kroes en statische elektriciteit',
         'Duurzaam — bestand tegen dagelijks gebruik',
         'Elegant — verzorgde premium afwerking',
-        'Mondial Relay 72h levering'
+        'Mondial Relay 48–72h levering'
       ]
     },
     'pack-tetes-x3': {
@@ -603,7 +603,7 @@ window.ALYA_T_NL = {
       eyebrow: 'Siwak Collectie',
       title:   'Tandpoeder<br><em>3 Maanden Pakket</em>',
       desc:    '3 maanden voorraad natuurlijk Siwak tandpoeder. Voordelige en milieuvriendelijke navuloplossing. Geen chemicaliën, geen kunstmatige toevoegingen.',
-      bullets: ['3 maanden voorraad', '100% natuurlijke ingrediënten', 'Geen fluoride, geen SLS', 'Milieuvriendelijke verpakking', 'Besparing ten opzichte van enkelvoudige aankoop']
+      bullets: ['3 maanden voorraad', '100% natuurlijke ingrediënten', 'Geen fluoride, geen SLS', 'Milieuvriendelijke verpakking', 'Mondial Relay levering in 48–72u']
     }
   },
 
@@ -640,7 +640,7 @@ window.ALYA_T_NL = {
     related: [
       ['Gezichts Exfolierende Handschoen — Moerbeizijde', 'Ultra-zacht, hypoallergeen. OEKO TEX® gecertificeerd.'],
       ['Lichaam Exfolierende Handschoen — Moerbeizijde', '216 beoordelingen ★★★★★. De sterhandschoen van ALYA & CO.'],
-      ['1-Jaar Full Body Pakket', 'Lichaam + gezicht. Bespaar 48% vs. afzonderlijke aankoop.']
+      ['1-Jaar Full Body Pakket', 'Lichaam + gezicht.']
     ],
     nl_eyebrow: 'Sluit je aan bij de familie',
     nl_title:   'Zorg voor uzelf,<br><em>op natuurlijke wijze.</em>',
@@ -686,7 +686,7 @@ window.ALYA_T_NL = {
       related: [
         ['Siwak vervangende opzetkopjes', 'Set van 3 biologisch afbreekbare kopjes. Compatibel met de ALYA & CO.-borstel.'],
         ['Siwak tandpoeder', 'Bio, zonder fluor, zonder sulfaten. Natuurlijke whitening in 2 weken.'],
-        ['Compleet Siwak-pakket', 'Borstel + kopjes + tandpoeder. Bespaar 30 % vs afzonderlijke aankoop.']
+        ['Compleet Siwak-pakket', 'Borstel + kopjes + tandpoeder.']
       ],
       nl_eyebrow: 'Word lid van de familie',
       nl_title:   'Zorg voor uzelf,<br><em>natuurlijk.</em>',
@@ -697,7 +697,7 @@ window.ALYA_T_NL = {
       reviews_title:   'Zij namen de<br><em>natuurlijke routine over</em>',
       upsell_badge: 'Beste keuze', upsell_title: 'Compleet Siwak Pakket',
       upsell_desc: 'Tandenborstel + 3 opzetborstels + Tandpoeder',
-      upsell_saving: 'Bespaar €9 vs. afzonderlijke aankoop', upsell_btn: 'Kies het Compleet Pakket',
+      upsell_saving: '', upsell_btn: 'Kies het Compleet Pakket',
       ba_before: 'Voor', ba_after: 'Na',
       ba_section_eyebrow: 'Bewezen resultaten',
       ba_section_title: 'Uw glimlach, <em>getransformeerd</em>',
@@ -743,7 +743,7 @@ window.ALYA_T_NL = {
       related: [
         ['Oplaadbare Siwak-tandenborstel', 'De compatibele borstel voor deze kopjes. 3 kopjes inbegrepen.'],
         ['Siwak tandpoeder', 'Bio, zonder fluor, zonder sulfaten. Natuurlijke whitening in 2 weken.'],
-        ['Compleet Siwak-pakket', 'Borstel + kopjes + tandpoeder. Bespaar 30 %.']
+        ['Compleet Siwak-pakket', 'Borstel + kopjes + tandpoeder.']
       ],
       nl_eyebrow: 'Word lid van de familie',
       nl_title:   'Zorg voor uzelf,<br><em>natuurlijk.</em>',
@@ -797,7 +797,7 @@ window.ALYA_T_NL = {
       related: [
         ['Oplaadbare Siwak-tandenborstel', 'De perfecte borstel om te gebruiken met dit biologische tandpoeder.'],
         ['Siwak vervangende opzetkopjes', 'Set van 3 biologisch afbreekbare kopjes. Compatibel met de ALYA & CO.-borstel.'],
-        ['Compleet Siwak-pakket', 'Borstel + kopjes + dit tandpoeder. Bespaar 30 %.']
+        ['Compleet Siwak-pakket', 'Borstel + kopjes + dit tandpoeder.']
       ],
       nl_eyebrow: 'Word lid van de familie',
       nl_title:   'Zorg voor uzelf,<br><em>natuurlijk.</em>',
@@ -852,7 +852,7 @@ window.ALYA_T_NL = {
       related_title:   'Compleet uw <em>routine</em>',
       related: [
         ['Exfolierende gezichtshandschoen — Moeraszijde', 'Ultra-zacht. Effectief tegen acne en mee-eters.'],
-        ['1-Jaars Full Body Pakket', 'Lichaam + gezicht. Bespaar 50 % vs afzonderlijke aankoop.'],
+        ['1-Jaars Full Body Pakket', 'Lichaam + gezicht.'],
         ['Zijden haarelastiek — Perfecte grip', 'Moeraszijde. Beschermt uw haar, geen breuk of klitten.']
       ],
       nl_eyebrow: 'Word lid van de familie',
@@ -864,7 +864,7 @@ window.ALYA_T_NL = {
       reviews_title:   'Een huid<br><em>getransformeerd</em>',
       upsell_badge: 'Beste keuze', upsell_title: '1-Jaar Full Body Pakket',
       upsell_desc: 'Lichaamshandschoen + Gezichtshandschoen — complete routine',
-      upsell_saving: 'Bespaar 48% vs. afzonderlijke aankoop', upsell_btn: 'Kies het 1-Jaar Pakket',
+      upsell_saving: '', upsell_btn: 'Kies het 1-Jaar Pakket',
       ba_before: 'Voor', ba_after: 'Na',
       ba_section_eyebrow: 'Bewezen resultaten',
       ba_section_title: 'Uw huid, <em>getransformeerd</em>',
@@ -911,7 +911,7 @@ window.ALYA_T_NL = {
       related_title:   'Compleet uw <em>routine</em>',
       related: [
         ['Exfolierende lichaamshandschoen — Moeraszijde', '216 beoordelingen ★★★★★. Resultaten zichtbaar vanaf eerste gebruik.'],
-        ['1-Jaars Full Body Pakket', 'Lichaam + gezicht in één pakket. Bespaar 50 %.'],
+        ['1-Jaars Full Body Pakket', 'Lichaam + gezicht in één pakket.'],
         ['Zijden haarelastiek — Perfecte grip', 'Moeraszijde. Beschermt uw haar, geen breuk.']
       ],
       nl_eyebrow: 'Word lid van de familie',
@@ -948,7 +948,7 @@ window.ALYA_T_NL = {
         ['Lichaamshandschoen', '100 % natuurlijke moeraszijde'],
         ['Gezichtshandschoen', '100 % natuurlijke moeraszijde'],
         ['Certificering',     'OEKO TEX® Standard 100'],
-        ['Besparing',         '48 % vs afzonderlijke aankoop'],
+        ['Besparing',         ''],
         ['Gebruik',           'Lichaam en gezicht'],
         ['Huidtype',          'Alle, inclusief gevoelig'],
         ['Effectiviteit',     'Dode huidcellen, mee-eters, verstopte poriën, ingroeiende haren, acne, enz.'],
@@ -970,7 +970,7 @@ window.ALYA_T_NL = {
       related: [
         ['Exfolierende lichaamshandschoen — Moeraszijde', '216 beoordelingen ★★★★★. De sterhandschoen van ALYA & CO.'],
         ['Exfolierende gezichtshandschoen — Moeraszijde', 'Ultra-zacht voor het gezicht. Natuurlijk anti-acne.'],
-        ['Compleet Siwak-pakket', 'Borstel + kopjes + tandpoeder. Bespaar 30 %.']
+        ['Compleet Siwak-pakket', 'Borstel + kopjes + tandpoeder.']
       ],
       nl_eyebrow: 'Word lid van de familie',
       nl_title:   'Zorg voor uzelf,<br><em>natuurlijk.</em>',
@@ -982,14 +982,14 @@ window.ALYA_T_NL = {
       ba_intro: 'Schuif om het verschil te zien',
       pack_contents_title: 'Inhoud van het pakket',
       pack_items: [
-        ['1 × Exfolierende Lichaamshandschoen — Moerbeizijde', 'Waarde: 21,59€ (normale prijs 35,99€)'],
-        ['1 × Exfolierende Gezichtshandschoen — Moerbeizijde', 'Waarde: 13,19€ (normale prijs 21,99€)']
+        ['1 × Exfolierende Lichaamshandschoen — Moerbeizijde', ''],
+        ['1 × Exfolierende Gezichtshandschoen — Moerbeizijde', '']
       ],
       ba_intro: 'Schuif om het verschil te zien',
       pack_contents_title: 'Inhoud van het pakket',
       pack_items: [
-        ['1 x Exfolierende Lichaamshandschoen - Moerbeizijde', 'Waarde: 21,59EUR (normale prijs 35,99EUR)'],
-        ['1 x Exfolierende Gezichtshandschoen - Moerbeizijde', 'Waarde: 13,19EUR (normale prijs 21,99EUR)']
+        ['1 x Exfolierende Lichaamshandschoen - Moerbeizijde', ''],
+        ['1 x Exfolierende Gezichtshandschoen - Moerbeizijde', '']
       ],
       ba_before: 'Voor', ba_after: 'Na',
       ba_section_eyebrow: 'Bewezen resultaten',
@@ -1018,7 +1018,7 @@ window.ALYA_T_NL = {
         ['Tandenborstel',    '1 Siwak-handvat + 3 inbegrepen kopjes'],
         ['Extra kopjes',     '3 biologisch afbreekbare vervangende kopjes'],
         ['Tandpoeder',       '50 g biologisch Siwak-poeder'],
-        ['Besparing',        '30 % vs afzonderlijke aankoop'],
+        ['Besparing',        ''],
         ['Geschatte duur',   'Meer dan 12 maanden'],
         ['Verpakking',       'Klaar om te geven']
       ],
@@ -1036,7 +1036,7 @@ window.ALYA_T_NL = {
       related: [
         ['Exfolierende lichaamshandschoen — Moeraszijde', 'OEKO TEX® gecertificeerd. Resultaten zichtbaar vanaf eerste gebruik.'],
         ['Exfolierende gezichtshandschoen — Moeraszijde', 'Ultra-zacht voor het gezicht. Effectief tegen acne en mee-eters.'],
-        ['1-Jaars Full Body Pakket', 'Lichaam + gezicht. Bespaar 50 % vs afzonderlijke aankoop.']
+        ['1-Jaars Full Body Pakket', 'Lichaam + gezicht.']
       ],
       nl_eyebrow: 'Word lid van de familie',
       nl_title:   'Zorg voor uzelf,<br><em>natuurlijk.</em>',
@@ -1058,9 +1058,9 @@ window.ALYA_T_NL = {
       ],
       pack_contents_title: 'Inhoud van het pakket',
       pack_items: [
-        ['1 × Oplaadbare Siwak Tandenborstel', 'Waarde: 12,99€'],
-        ['3 × Aanvullende Siwak Opzetborstels', 'Waarde: 6,99€'],
-        ['1 × Siwak Tandpoeder', 'Waarde: 5,99€']
+        ['1 × Oplaadbare Siwak Tandenborstel', ''],
+        ['3 × Aanvullende Siwak Opzetborstels', ''],
+        ['1 × Siwak Tandpoeder', '']
       ],
       ba_before: 'Voor', ba_after: 'Na',
       ba_section_eyebrow: 'Bewezen resultaten',
@@ -1075,9 +1075,9 @@ window.ALYA_T_NL = {
       ],
       pack_contents_title: 'Inhoud van het pakket',
       pack_items: [
-        ['1 x Oplaadbare Siwak Tandenborstel', 'Waarde: 12,99EUR'],
-        ['3 x Aanvullende Siwak Opzetborstels', 'Waarde: 6,99EUR'],
-        ['1 x Siwak Tandpoeder', 'Waarde: 5,99EUR']
+        ['1 x Oplaadbare Siwak Tandenborstel', ''],
+        ['3 x Aanvullende Siwak Opzetborstels', ''],
+        ['1 x Siwak Tandpoeder', '']
       ]
     },
     'pack-tetes-x3': {
@@ -1097,7 +1097,7 @@ window.ALYA_T_NL = {
         ['Bevestiging',      'Aanschroefen — compatibel ALYA & CO.'],
         ['Certificering',    '100 % natuurlijk · Bio'],
         ['Geschatte duur',   'Meer dan 18 maanden'],
-        ['Besparing',        '33 % vs enkelvoudige aankoop']
+        ['Besparing',        '']
       ],
       faq_eyebrow: 'Uw vragen',
       faq_title:   'Veelgestelde <em>vragen</em>',
@@ -1113,7 +1113,7 @@ window.ALYA_T_NL = {
       related: [
         ['Oplaadbare Siwak-tandenborstel', 'Het iconische herbruikbare handvat. Compatibel met al onze kopjes.'],
         ['Siwak tandpoeder', 'Bio, zonder fluor, zonder sulfaten. Natuurlijke whitening zichtbaar na 2 weken.'],
-        ['Compleet Siwak-pakket', 'Borstel + 3 kopjes + tandpoeder. Het ideale starterskit. −30 %.']
+        ['Compleet Siwak-pakket', 'Borstel + 3 kopjes + tandpoeder. Het ideale starterskit.']
       ],
       nl_eyebrow: 'Word lid van de familie',
       nl_title:   'Zorg voor uzelf,<br><em>natuurlijk.</em>',
@@ -1124,12 +1124,12 @@ window.ALYA_T_NL = {
       reviews_title:   'Altijd<br><em>goed bevoorraad</em>',
       pack_contents_title: 'Inhoud van het pakket',
       pack_items: [
-        ['3 × dozen met 6 bio Siwak opzetborstels', '= 18 koppen · Waarde: 26,99€'],
+        ['3 × dozen met 6 bio Siwak opzetborstels', '= 18 koppen'],
         ['100% natuurlijk · Biologisch afbreekbaar · Schroefbaar', 'Compatibel met ALYA & CO. Siwak tandenborstel']
       ],
       pack_contents_title: 'Inhoud van het pakket',
       pack_items: [
-        ['3 x dozen met 6 bio Siwak opzetborstels', '= 18 koppen - Waarde: 26,99EUR'],
+        ['3 x dozen met 6 bio Siwak opzetborstels', '= 18 koppen'],
         ['100% natuurlijk - Biologisch afbreekbaar - Schroefbaar', 'Compatibel met ALYA & CO. Siwak tandenborstel']
       ]
     },
@@ -1141,7 +1141,7 @@ window.ALYA_T_NL = {
       desc_paragraphs: [
         'Het Siwak Tandpoeder 3-maandenpakket geeft u een complete voorraad zodat u nooit zonder uw favoriete tandpoeder komt te zitten. Geformuleerd uit Arak-hout (Salvadora persica), werkt het op natuurlijke wijze in op tandwitheid, bacteriën en tandvleessgezondheid.',
         'Zonder de controversiële ingrediënten van conventionele tandpasta\'s: geen fluoride, geen SLS, geen parabenen, geen triclosan. Alleen de kracht van de natuur in een fijn poeder voor dagelijks gebruik.',
-        'Met een voorraad voor 3 maanden profiteert u van een voordelig tarief van −33 % ten opzichte van enkelvoudige aankoop. Een economisch en ecologisch gebaar.'
+        'Een economisch en ecologisch gebaar.'
       ],
       specs_title: 'Kenmerken',
       specs: [
@@ -1150,7 +1150,7 @@ window.ALYA_T_NL = {
         ['Formule',         'Biologisch Arak-houtpoeder'],
         ['Zonder',          'Fluoride · SLS · Parabenen'],
         ['Resultaat',       'Whitening zichtbaar na 2 weken'],
-        ['Besparing',       '33 % vs enkelvoudige aankoop']
+        ['Besparing',       '']
       ],
       faq_eyebrow: 'Uw vragen',
       faq_title:   'Veelgestelde <em>vragen</em>',
@@ -1166,7 +1166,7 @@ window.ALYA_T_NL = {
       related: [
         ['Oplaadbare Siwak-tandenborstel', 'Het iconische herbruikbare handvat. Compatibel met al onze kopjes.'],
         ['Siwak vervangende opzetkopjes Bio', 'Biologisch afbreekbaar, 100 % natuurlijk. Opschroeven op de oplaadbare borstel.'],
-        ['Compleet Siwak-pakket', 'Borstel + 3 kopjes + tandpoeder. Het ideale starterskit. −30 %.']
+        ['Compleet Siwak-pakket', 'Borstel + 3 kopjes + tandpoeder. Het ideale starterskit.']
       ],
       nl_eyebrow: 'Word lid van de familie',
       nl_title:   'Zorg voor uzelf,<br><em>natuurlijk.</em>',
@@ -1177,12 +1177,12 @@ window.ALYA_T_NL = {
       reviews_title:   'Drie maanden<br><em>van natuurlijke glimlachen</em>',
       pack_contents_title: 'Inhoud van het pakket',
       pack_items: [
-        ['3 × potten bio Siwak tandpoeder', '= 3 maanden gebruik · Waarde: 23,99€'],
+        ['3 × potten bio Siwak tandpoeder', '= 3 maanden gebruik'],
         ['Zonder fluoride · Zonder SLS · Zonder parabenen', '100% natuurlijk · Bio · Zichtbaar wittend in 2 weken']
       ],
       pack_contents_title: 'Inhoud van het pakket',
       pack_items: [
-        ['3 x potten bio Siwak tandpoeder', '= 3 maanden gebruik - Waarde: 23,99EUR'],
+        ['3 x potten bio Siwak tandpoeder', '= 3 maanden gebruik'],
         ['Zonder fluoride - Zonder SLS - Zonder parabenen', '100% natuurlijk - Bio - Zichtbaar wittend in 2 weken']
       ]
     }

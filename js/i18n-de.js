@@ -6,7 +6,7 @@ window.ALYA_T_DE = {
   _lang: 'de',
 
   announce: [
-    'Kostenloser Mondial Relay 72h Versand ab 45€*',
+    'Kostenloser Mondial Relay Versand an Abholpunkte ab 45 € (FR, BE, LU, DE, NL)',
     '100% Natürlich · Bio · Umweltfreundlich',
     'OEKO TEX® Standard 100 zertifiziert',
     'Über 1500 Bewertungen ★ 4,8/5'
@@ -84,7 +84,7 @@ window.ALYA_T_DE = {
     gants_title: 'Peeling<br><em>Handschuhe</em>',
     gants_sub:   'Satin — schlicht die beste Seide der Welt. Natürlich, sanft, hypoallergen.',
     gants_p1_name:'1-Jahr Full Body Set',
-    gants_p1_desc:'Körper + Gesicht. Sanfte Haut das ganze Jahr. Sparen vs. Einzelkauf.',
+    gants_p1_desc:'Körper + Gesicht. Sanfte Haut das ganze Jahr. Sparen vs.',
     gants_p2_name:'Körper-Peeling-Handschuh — Satin',
     gants_p2_desc:'Sanftes Körperpeeling. Hypoallergen, alle Hauttypen. Sichtbare Ergebnisse ab erstem Gebrauch.',
     gants_p3_name:'Gesichts-Peeling-Handschuh — Satin',
@@ -106,8 +106,8 @@ window.ALYA_T_DE = {
     val2_text:   'Kein unnötiger Kunststoff, biologisch abbaubare Ersatzköpfe, Handschuhe ohne chemisches Produkt. Sich selbst pflegen, ohne dem Planeten zu schaden.',
     val3_title:  'OEKO TEX® Zertifiziert',
     val3_text:   'Unsere Handschuhe sind OEKO TEX® Standard 100 zertifiziert — keine giftigen Substanzen in der Produktion. Eine Garantie für Qualität und Sicherheit.',
-    val4_title:  'Kostenlose 72h Lieferung',
-    val4_text:   'Kostenlose Mondial Relay 72h Lieferung ab €45* Einkauf. Alle unsere Produkte sind auf Lager in Frankreich, bereit sofort versandt zu werden.',
+    val4_title:  'Kostenlose 48–72h Lieferung',
+    val4_text:   'Kostenlose Mondial Relay 48–72h Lieferung ab €45 Einkauf. Alle unsere Produkte sind auf Lager in Frankreich, bereit sofort versandt zu werden.',
 
     test_ey:     'Kundenbewertungen',
     test_title:  'Sie vertrauen <em>uns</em>',
@@ -186,13 +186,13 @@ window.ALYA_T_DE = {
     a12: 'Der Handschuh ist 100% natürlich und chemikalienfrei. Bitte konsultieren Sie vor der Verwendung Ihren Arzt.',
 
     q13: 'Ist der Versand kostenlos?',
-    a13: 'Ja! <strong>Mondial Relay Lieferung ist kostenlos ab 45€*</strong> (Frankreich, Belgien, Luxemburg, Deutschland & Niederlande).',
+    a13: 'Ja! <strong>Mondial Relay Lieferung ist kostenlos ab 45 €</strong> (Frankreich, Belgien, Luxemburg, Deutschland & Niederlande).',
 
     q14: 'Wann wird meine Bestellung versandt?',
-    a14: 'Bestellungen, die <strong>vor 14 Uhr</strong> aufgegeben werden, werden am selben Tag versandt (Montag bis Freitag). Sie erhalten eine Bestätigungs-E-Mail mit Ihrer Sendungsnummer.',
+    a14: 'Ihre Bestellung wird innerhalb von <strong>24–48 Werkstunden</strong> (Montag bis Freitag) nach Zahlungseingang versandt. Sie erhalten eine Bestätigungs-E-Mail mit Ihrer Sendungsnummer.',
 
     q15: 'Wie lange dauert die Lieferung?',
-    a15: '<strong>Mondial Relay:</strong> 2 bis 5 Werktage. <strong>Colissimo:</strong> 2 bis 3 Werktage.',
+    a15: 'Versand innerhalb von <strong>24–48 Werkstunden</strong>. Danach: <strong>Mondial Relay:</strong> 48–72 Werkstunden an einen Abholpunkt. <strong>Colissimo:</strong> 24–48 Werkstunden nach Hause.',
 
     q16: 'Kann ich meine Bestellung ändern oder stornieren?',
     a16: 'Sie können Ihre Bestellung <strong>vor dem Versand</strong> ändern oder stornieren, indem Sie uns schnell unter <a href="mailto:contact@alyanco.com">contact@alyanco.com</a> kontaktieren.',
@@ -204,13 +204,13 @@ window.ALYA_T_DE = {
     a18: 'Ja, absolut. Alle Zahlungen werden über <strong>Stripe</strong> abgewickelt. Transaktionen sind SSL/TLS-verschlüsselt. Ihre Bankdaten werden nie auf unseren Servern gespeichert.',
 
     q19: 'Welche Zahlungsmethoden akzeptieren Sie?',
-    a19: 'Wir akzeptieren alle <strong>Bankkarten</strong> (Visa, Mastercard, American Express) sowie <strong>Apple Pay und Google Pay</strong>. Zahlung 100% sicher über Stripe.',
+    a19: 'Wir akzeptieren <strong>Bankkarten</strong>: Visa, Mastercard, American Express und CB. <strong>Apple Pay oder Google Pay</strong> erscheinen beim Bezahlen nur, wenn Ihr Gerät und Browser sie unterstützen. Sichere Zahlung über Stripe.',
 
     cq1: 'Wie lange dauert die Lieferung?',
-    ca1: 'Standardlieferung über Mondial Relay dauert 3 bis 5 Werktage. Expresslieferung (Colissimo) dauert 2 bis 3 Werktage.',
+    ca1: 'Versand innerhalb von 24–48 Werkstunden aus Frankreich. Danach liefert Mondial Relay in 48–72 Werkstunden an einen Abholpunkt, Colissimo in 24–48 Werkstunden nach Hause.',
 
     cq2: 'Ist der Versand wirklich kostenlos?',
-    ca2: 'Ja! Mondial Relay Lieferung ist ab 45€* kostenlos (FR, BE, LU, DE & NL). Darunter gilt eine Pauschale von 3,90€.',
+    ca2: 'Ja, ab 45 € ist die Mondial Relay Lieferung an Abholpunkte kostenlos (FR, BE, LU, DE & NL). Darunter ab 4,15 € je nach Gewicht. Colissimo Hauszustellung ab 6,30 €, unabhängig vom Bestellwert nie kostenlos.',
 
     cq3: 'Kann ich ein Produkt zurückgeben?',
     ca3: 'Unsere Produkte sind Hygieneartikel. Sie können gemäß dem Verbraucherrecht nicht zurückgegeben oder erstattet werden.',
@@ -228,7 +228,7 @@ window.ALYA_T_DE = {
     ca7: 'Ein Siwak Ersatzkopf hält durchschnittlich 4 bis 6 Wochen bei täglichem Gebrauch.',
 
     cq8: 'Kann ich in Raten zahlen?',
-    ca8: 'Wir akzeptieren Bankkarten (Visa, Mastercard, Amex), Apple Pay und Google Pay. Zahlung 100% sicher über Stripe.',
+    ca8: 'Wir akzeptieren Bankkarten (Visa, Mastercard, American Express, CB). Apple Pay oder Google Pay erscheinen nur auf kompatiblen Geräten. Sichere Zahlung über Stripe.',
 
     no_results:  'Keine Ergebnisse gefunden',
     cta_eyebrow: 'Hilfe benötigt?',
@@ -311,11 +311,11 @@ window.ALYA_T_DE = {
   livraison: {
     eyebrow:    'Kundenservice',
     title:      'Ihr<br><em>Versand</em>',
-    sub:        'Kostenloser Mondial Relay 72h Versand ab 45€* Einkauf.',
+    sub:        'Kostenloser Mondial Relay 48–72h Versand ab 45 € Einkauf.',
     i1_title:   'Kostenlos ab 45€',
-    i1_text:    'Mondial Relay Lieferung ist ab 45€* kostenlos. Darunter gilt eine Pauschale.',
+    i1_text:    'Mondial Relay Lieferung ist ab 45 € kostenlos. Darunter werden Versandkosten nach Gewicht berechnet.',
     i2_title:   'Schneller Versand',
-    i2_text:    'Ihre Bestellungen werden am selben Tag oder am nächsten Tag versandt. Lieferung in 48–72h über Mondial Relay.',
+    i2_text:    'Ihre Bestellungen werden innerhalb von 24–48 Werkstunden versandt. Lieferung in 48–72h über Mondial Relay.',
     i3_title:   'Paket verloren?',
     i3_text:    'Wenn ein Paket nicht innerhalb von 10 Tagen geliefert wird, leiten wir eine Untersuchung ein und versenden neu oder erstatten vollständig.',
     table_eyebrow: 'Versandtarife 2026',
@@ -324,7 +324,7 @@ window.ALYA_T_DE = {
     mr_desc:       'Lieferung an eine Abholstelle in 48–72h. Über 15.000 Abholstellen in Frankreich.',
     colissimo_desc:'Hauszustellung in 24–48h über La Poste.',
     intl_desc:     'Wir liefern in Europa und international über Mondial Relay oder Colissimo.',
-    free_note:     'Kostenloser Mondial Relay Versand ab 45€*'
+    free_note:     'Kostenloser Mondial Relay Versand ab 45 €'
   },
 
   col_siwak: {
@@ -335,7 +335,7 @@ window.ALYA_T_DE = {
     stat2:         'Durchschnittsnote',
     stat3:         'Natürlich & Bio',
     p1_name: 'Komplettes Siwak-Set',
-    p1_desc: 'Bürste + 3 Ersatzköpfe + Zahnpulver. Starten Sie mit natürlicher Mundhygiene. Sparen Sie 30%.',
+    p1_desc: 'Bürste + 3 Ersatzköpfe + Zahnpulver. Starten Sie mit natürlicher Mundhygiene.',
     p2_name: 'Wiederaufladbare Siwak-Zahnbürste',
     p2_desc: 'Bio & 100% natürlich, mit 3 Schraubersatzköpfen. Antibakteriell, aufhellend.',
     p3_name: 'Siwak-Ersatzköpfe',
@@ -363,7 +363,7 @@ window.ALYA_T_DE = {
     prod_eyebrow:  'Alle Produkte',
     prod_title:    'Die Satin<br><em>Kollektion</em>',
     p1_name: '1-Jahr Full Body Set',
-    p1_desc: 'Körper + Gesicht. Weiche Haut das ganze Jahr. Spare 48% gegenüber Einzelkauf.',
+    p1_desc: 'Körper + Gesicht. Weiche Haut das ganze Jahr.',
     p2_name: 'Körper-Peeling-Handschuh — Satin',
     p2_desc: 'Sanftes Körperpeeling. Hypoallergen, alle Hauttypen. Sichtbare Ergebnisse ab dem ersten Gebrauch.',
     p3_name: 'Gesichts-Peeling-Handschuh — Satin',
@@ -383,7 +383,7 @@ window.ALYA_T_DE = {
   nos_packs: {
     eyebrow:       'Bundle-Angebote',
     title:         'Unsere<br><em>Sets</em>',
-    sub:           'Das Beste von ALYA & CO. gebündelt für Sie. Sparen Sie bis zu 50% und vereinfachen Sie Ihre natürliche Schönheitsroutine.',
+    sub:           'Das Beste von ALYA & CO. gebündelt für Sie.',
     packs_ey:      'Unsere Bestseller',
     packs_title:   'Wählen Sie Ihr<br><em>ideales Set</em>',
     p1_name: '1-Jahr Full Body Set',
@@ -542,43 +542,43 @@ window.ALYA_T_DE = {
       eyebrow: 'Siwak Kollektion',
       title:   'Wiederaufladbare<br><em>Siwak Zahnbürste</em>',
       desc:    'Die erste 100% natürliche wiederaufladbare Zahnbürste. Hergestellt aus Salvadora persica Holz (Siwak), von der WHO als überlegen gegenüber klassischen Zahnbürsten anerkannt. Enthält 3 biologisch abbaubare Ersatzköpfe.',
-      bullets: ['Natürlich antibakteriell', 'Aufhellend ohne aggressive Chemikalien', 'Biologisch abbaubar', 'Für die ganze Familie geeignet', 'Mondial Relay 72h Lieferung']
+      bullets: ['Natürlich antibakteriell', 'Aufhellend ohne aggressive Chemikalien', 'Biologisch abbaubar', 'Für die ganze Familie geeignet', 'Mondial Relay 48–72h Lieferung']
     },
     'gant-corps': {
       eyebrow: 'Peeling Handschuhe',
       title:   'Körper-Peeling-Handschuh<br><em>Satin</em>',
       desc:    'Körper-Peeling-Handschuh aus 100% natürlicher Satin. OEKO TEX® Standard 100 zertifiziert. Entfernt sanft abgestorbene Hautzellen, reinigt Poren.',
-      bullets: ['Reines Satin — sanft für Ihr Haar', 'OEKO TEX® Standard 100', 'Für alle Hauttypen geeignet', 'Ohne Chemikalien', '6 bis 12 Monate haltbar']
+      bullets: ['Reine Maulbeerseide — die weichste der Welt', 'Zertifiziert nach OEKO TEX® Standard 100', '100 % der abgestorbenen Hautzellen ab der 1. Anwendung entfernt', 'Hypoallergen — alle Hauttypen, auch empfindliche', 'Ohne Chemikalien — nur warmes Wasser', 'Mondial Relay Lieferung in 48–72h (Abholpunkt)']
     },
     'gant-visage': {
       eyebrow: 'Peeling Handschuhe',
       title:   'Gesichts-Peeling-Handschuh<br><em>Satin</em>',
       desc:    'Gesichts-Peeling-Handschuh aus ultra-feiner natürlicher Satin. OEKO TEX® Standard 100 zertifiziert. Speziell für die zarte Gesichtshaut.',
-      bullets: ['Ultra-feine Satin', 'OEKO TEX® Standard 100', 'Speziell für das Gesicht', 'Für empfindliche Haut geeignet', 'Ohne Chemikalien']
+      bullets: ['Ultraweiche Maulbeerseide — speziell für das Gesicht', 'Hypoallergen — empfindliche und zu Akne neigende Haut', 'Zertifiziert nach OEKO TEX® Standard 100', 'Wirksam gegen Akne und Mitesser', 'Ohne Chemikalien — nur lauwarmes Wasser', 'Mondial Relay Lieferung in 48–72h (Abholpunkt)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Unsere Sets',
       title:   '1-Jahr<br><em>Full Body Set</em>',
       desc:    'Die komplette Lösung für perfekt glatte Haut das ganze Jahr. Enthält 1 Körperhandschuh + 1 Gesichtshandschuh aus reiner Satin, beide OEKO TEX® zertifiziert.',
-      bullets: ['Körper + Gesichtshandschuh', '100% Satin', 'OEKO TEX® zertifiziert', '48% Ersparnis', 'Ideal als Geschenk']
+      bullets: ['', 'Körper + Gesicht — komplette Schönheitsroutine', 'Beide zertifiziert nach OEKO TEX® Standard 100', 'Sichtbare Ergebnisse ab der 1. Anwendung', 'Mondial Relay Lieferung in 48–72h (Abholpunkt)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Unsere Sets',
       title:   'Vollständiges<br><em>Siwak Set</em>',
-      desc:    'Das vollständige Siwak Set: wiederaufladbare Zahnbürste + 3 Ersatzköpfe + Zahnpulver. Alles für Ihre natürliche Mundhygiene. 30% Ersparnis.',
-      bullets: ['Wiederaufladbare Siwak Zahnbürste', '3 biologisch abbaubare Ersatzköpfe', 'Natürliches Zahnpulver', '30% Ersparnis', 'Das ideale Starter-Set']
+      desc:    'Das vollständige Siwak Set: wiederaufladbare Zahnbürste + 3 Ersatzköpfe + Zahnpulver. Alles für Ihre natürliche Mundhygiene.',
+      bullets: ['', 'Alles inklusive — ideal für den Einstieg mit Siwak', 'Perfektes natürliches und nachhaltiges Geschenk', 'Mondial Relay Lieferung in 48–72h (Abholpunkt)']
     },
     'tetes-recharges': {
       eyebrow: 'Siwak Kollektion',
       title:   'Siwak<br><em>Ersatzköpfe</em>',
       desc:    'Pack mit 3 biologisch abbaubaren Siwak Ersatzköpfen für die ALYA & CO. wiederaufladbare Zahnbürste. Kein Plastik, 100% natürlich. Alle 4 bis 6 Wochen wechseln für optimale Mundhygiene.',
-      bullets: ['100% natürliches Siwak Holz', 'Kompatibel mit der ALYA & CO. Zahnbürste', 'Biologisch abbaubar — kein Plastik', 'Pack mit 3 = 3 bis 4 Monate', 'Mondial Relay 72h Lieferung']
+      bullets: ['100% natürliches Siwak Holz', 'Kompatibel mit der ALYA & CO. Zahnbürste', 'Biologisch abbaubar — kein Plastik', 'Pack mit 3 = 3 bis 4 Monate', 'Mondial Relay 48–72h Lieferung']
     },
     'dentifrice-siwak': {
       eyebrow: 'Siwak Kollektion',
       title:   'Siwak<br><em>Zahnpulver</em>',
       desc:    '100% natürliches Siwak Zahnpulver. Kein Fluorid, kein SLS, keine künstlichen Zusätze. Remineralisiert, bleicht und erfrischt den Atem auf natürliche Weise.',
-      bullets: ['100% natürliche Zutaten', 'Kein Fluorid, kein SLS', 'Remineralisierend & aufhellend', 'Frischer Atem auf natürliche Weise', 'Mondial Relay 72h Lieferung']
+      bullets: ['100% natürliche Zutaten', 'Kein Fluorid, kein SLS', 'Remineralisierend & aufhellend', 'Frischer Atem auf natürliche Weise', 'Mondial Relay 48–72h Lieferung']
     },
     'chouchou-soie': {
       eyebrow: 'Accessoires',
@@ -590,7 +590,7 @@ window.ALYA_T_DE = {
         'Reduziert Frizz und statische Elektrizität',
         'Langlebig — widerstandsfähig im Alltag',
         'Elegant — hochwertige Verarbeitung',
-        'Mondial Relay 72h Lieferung'
+        'Mondial Relay 48–72h Lieferung'
       ]
     },
     'pack-tetes-x3': {
@@ -603,7 +603,7 @@ window.ALYA_T_DE = {
       eyebrow: 'Siwak Kollektion',
       title:   'Zahnpulver<br><em>3-Monats-Pack</em>',
       desc:    '3 Monate Vorrat an natürlichem Siwak Zahnpulver. Wirtschaftliche und umweltfreundliche Nachfülllösung. Keine Chemikalien, keine künstlichen Zusätze.',
-      bullets: ['3 Monate Vorrat', '100% natürliche Zutaten', 'Kein Fluorid, kein SLS', 'Umweltfreundliche Verpackung', 'Ersparnis gegenüber Einzelkauf']
+      bullets: ['3 Monate Vorrat', '100% natürliche Zutaten', 'Kein Fluorid, kein SLS', 'Umweltfreundliche Verpackung', 'Mondial Relay Lieferung in 48–72h']
     }
   },
 
@@ -640,7 +640,7 @@ window.ALYA_T_DE = {
     related: [
       ['Gesichts-Peeling-Handschuh — Maulbeerseide', 'Ultra-sanft, hypoallergen. OEKO TEX® zertifiziert.'],
       ['Körper-Peeling-Handschuh — Maulbeerseide', '216 Bewertungen ★★★★★. Der Star-Handschuh von ALYA & CO.'],
-      ['1-Jahr Full Body Pack', 'Körper + Gesicht. Sparen Sie 48% vs. Einzelkauf.']
+      ['1-Jahr Full Body Pack', 'Körper + Gesicht.']
     ],
     nl_eyebrow: 'Der Familie beitreten',
     nl_title:   'Sorgen Sie für sich,<br><em>auf natürliche Weise.</em>',
@@ -686,7 +686,7 @@ window.ALYA_T_DE = {
       related: [
         ['Siwak-Ersatzköpfe', 'Pack mit 3 biologisch abbaubaren Köpfen. Kompatibel mit der ALYA & CO. Bürste.'],
         ['Siwak-Zahnpulver', 'Bio, fluorid- und sulfatfrei. Natürliche Aufhellung ab 2 Wochen.'],
-        ['Komplettes Siwak-Pack', 'Bürste + Köpfe + Zahnpulver. 30 % Ersparnis vs. Einzelkauf.']
+        ['Komplettes Siwak-Pack', 'Bürste + Köpfe + Zahnpulver.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
       nl_title:   'Pflegen Sie sich,<br><em>natürlich.</em>',
@@ -697,7 +697,7 @@ window.ALYA_T_DE = {
       reviews_title:   'Sie haben die natürliche<br><em>Routine übernommen</em>',
       upsell_badge: 'Bestes Angebot', upsell_title: 'Siwak Komplettpaket',
       upsell_desc: 'Zahnbürste + 3 Ersatzköpfe + Zahnpulver',
-      upsell_saving: 'Sparen Sie 9€ vs. Einzelkauf', upsell_btn: 'Komplettpaket wählen',
+      upsell_saving: '', upsell_btn: 'Komplettpaket wählen',
       ba_before: 'Vorher', ba_after: 'Nachher',
       ba_section_eyebrow: 'Bewiesene Ergebnisse',
       ba_section_title: 'Ihr Lächeln, <em>verwandelt</em>',
@@ -743,7 +743,7 @@ window.ALYA_T_DE = {
       related: [
         ['Aufladbare Siwak-Zahnbürste', 'Die kompatible Bürste für diese Köpfe. 3 Köpfe inklusive.'],
         ['Siwak-Zahnpulver', 'Bio, fluorid- und sulfatfrei. Natürliche Aufhellung ab 2 Wochen.'],
-        ['Komplettes Siwak-Pack', 'Bürste + Köpfe + Zahnpulver. 30 % sparen.']
+        ['Komplettes Siwak-Pack', 'Bürste + Köpfe + Zahnpulver.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
       nl_title:   'Pflegen Sie sich,<br><em>natürlich.</em>',
@@ -797,7 +797,7 @@ window.ALYA_T_DE = {
       related: [
         ['Aufladbare Siwak-Zahnbürste', 'Die perfekte Bürste für dieses Bio-Zahnpulver.'],
         ['Siwak-Ersatzköpfe', 'Pack mit 3 biologisch abbaubaren Köpfen. Kompatibel mit der ALYA & CO. Bürste.'],
-        ['Komplettes Siwak-Pack', 'Bürste + Köpfe + dieses Zahnpulver. 30 % sparen.']
+        ['Komplettes Siwak-Pack', 'Bürste + Köpfe + dieses Zahnpulver.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
       nl_title:   'Pflegen Sie sich,<br><em>natürlich.</em>',
@@ -852,7 +852,7 @@ window.ALYA_T_DE = {
       related_title:   'Vervollständigen Sie Ihre <em>Routine</em>',
       related: [
         ['Gesichts-Peeling-Handschuh — Maulbeerseide', 'Ultra-sanft. Wirksam gegen Akne und Mitesser.'],
-        ['1-Jahres Full Body Pack', 'Körper + Gesicht. 50 % sparen vs. Einzelkauf.'],
+        ['1-Jahres Full Body Pack', 'Körper + Gesicht.'],
         ['Seidenhaarband — Perfekter Halt', 'Maulbeerseide. Schützt Ihr Haar, kein Brechen oder Verknoten.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
@@ -864,7 +864,7 @@ window.ALYA_T_DE = {
       reviews_title:   'Eine Haut<br><em>verwandelt</em>',
       upsell_badge: 'Bestes Angebot', upsell_title: '1-Jahr Full Body Paket',
       upsell_desc: 'Körperhandschuh + Gesichtshandschuh — komplette Routine',
-      upsell_saving: '48% sparen vs. Einzelkauf', upsell_btn: '1-Jahr Paket wählen',
+      upsell_saving: '', upsell_btn: '1-Jahr Paket wählen',
       ba_before: 'Vorher', ba_after: 'Nachher',
       ba_section_eyebrow: 'Bewiesene Ergebnisse',
       ba_section_title: 'Ihre Haut, <em>verwandelt</em>',
@@ -911,7 +911,7 @@ window.ALYA_T_DE = {
       related_title:   'Vervollständigen Sie Ihre <em>Routine</em>',
       related: [
         ['Körper-Peeling-Handschuh — Maulbeerseide', '216 Bewertungen ★★★★★. Ergebnisse ab der ersten Anwendung.'],
-        ['1-Jahres Full Body Pack', 'Körper + Gesicht in einem Pack. 50 % sparen.'],
+        ['1-Jahres Full Body Pack', 'Körper + Gesicht in einem Pack.'],
         ['Seidenhaarband — Perfekter Halt', 'Maulbeerseide. Schützt Ihr Haar, kein Brechen.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
@@ -948,7 +948,7 @@ window.ALYA_T_DE = {
         ['Körperhandschuh',  '100 % natürliche Maulbeerseide'],
         ['Gesichtshandschuh','100 % natürliche Maulbeerseide'],
         ['Zertifizierung',   'OEKO TEX® Standard 100'],
-        ['Ersparnis',        '48 % vs. Einzelkauf'],
+        ['Ersparnis',        ''],
         ['Anwendung',        'Körper & Gesicht'],
         ['Hauttyp',          'Alle, einschließlich sensitiv'],
         ['Wirksamkeit',      'Abgestorbene Zellen, Mitesser, verstopfte Poren, eingewachsene Haare, Akne usw.'],
@@ -970,7 +970,7 @@ window.ALYA_T_DE = {
       related: [
         ['Körper-Peeling-Handschuh — Maulbeerseide', '216 Bewertungen ★★★★★. Der Star-Handschuh von ALYA & CO.'],
         ['Gesichts-Peeling-Handschuh — Maulbeerseide', 'Ultra-sanft für das Gesicht. Natürlich gegen Akne.'],
-        ['Komplettes Siwak-Pack', 'Bürste + Köpfe + Zahnpulver. 30 % sparen.']
+        ['Komplettes Siwak-Pack', 'Bürste + Köpfe + Zahnpulver.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
       nl_title:   'Pflegen Sie sich,<br><em>natürlich.</em>',
@@ -982,8 +982,8 @@ window.ALYA_T_DE = {
       ba_intro: 'Schieben zum Vergleich',
       pack_contents_title: 'Inhalt des Pakets',
       pack_items: [
-        ['1 × Körper-Peeling-Handschuh — Maulbeerseide', 'Wert: 21,59€ (Normalpreis 35,99€)'],
-        ['1 × Gesichts-Peeling-Handschuh — Maulbeerseide', 'Wert: 13,19€ (Normalpreis 21,99€)']
+        ['1 × Körper-Peeling-Handschuh — Maulbeerseide', ''],
+        ['1 × Gesichts-Peeling-Handschuh — Maulbeerseide', '']
       ],
       ba_before: 'Vorher', ba_after: 'Nachher',
       ba_section_eyebrow: 'Bewiesene Ergebnisse',
@@ -1012,7 +1012,7 @@ window.ALYA_T_DE = {
         ['Bürste',           '1 Siwak-Griff + 3 inkl. Köpfe'],
         ['Zusatzköpfe',      '3 biologisch abbaubare Ersatzköpfe'],
         ['Zahnpulver',       '50 g Bio-Siwak-Pulver'],
-        ['Ersparnis',        '30 % vs. Einzelkauf'],
+        ['Ersparnis',        ''],
         ['Geschätzte Dauer', 'Über 12 Monate'],
         ['Verpackung',       'Bereit zum Verschenken']
       ],
@@ -1030,7 +1030,7 @@ window.ALYA_T_DE = {
       related: [
         ['Körper-Peeling-Handschuh — Maulbeerseide', 'OEKO TEX® zertifiziert. Ergebnisse ab der ersten Anwendung sichtbar.'],
         ['Gesichts-Peeling-Handschuh — Maulbeerseide', 'Ultra-sanft für das Gesicht. Wirksam gegen Akne und Mitesser.'],
-        ['1-Jahres Full Body Pack', 'Körper + Gesicht. 50 % sparen vs. Einzelkauf.']
+        ['1-Jahres Full Body Pack', 'Körper + Gesicht.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
       nl_title:   'Pflegen Sie sich,<br><em>natürlich.</em>',
@@ -1052,9 +1052,9 @@ window.ALYA_T_DE = {
       ],
       pack_contents_title: 'Inhalt des Pakets',
       pack_items: [
-        ['1 × Wiederaufladbarer Siwak Zahnbürste', 'Wert: 12,99€'],
-        ['3 × Zusätzliche Siwak Ersatzköpfe', 'Wert: 6,99€'],
-        ['1 × Siwak Zahnpulver', 'Wert: 5,99€']
+        ['1 × Wiederaufladbarer Siwak Zahnbürste', ''],
+        ['3 × Zusätzliche Siwak Ersatzköpfe', ''],
+        ['1 × Siwak Zahnpulver', '']
       ]
     },
     'pack-tetes-x3': {
@@ -1074,7 +1074,7 @@ window.ALYA_T_DE = {
         ['Befestigung',      'Schraubbar — kompatibel mit ALYA & CO.'],
         ['Zertifizierung',   '100 % natürlich · Bio'],
         ['Geschätzte Dauer', 'Über 18 Monate'],
-        ['Ersparnis',        '33 % vs. Einzelkauf']
+        ['Ersparnis',        '']
       ],
       faq_eyebrow: 'Ihre Fragen',
       faq_title:   'Häufig gestellte <em>Fragen</em>',
@@ -1090,7 +1090,7 @@ window.ALYA_T_DE = {
       related: [
         ['Aufladbare Siwak-Zahnbürste', 'Der ikonische, wiederverwendbare Griff. Kompatibel mit allen unseren Köpfen.'],
         ['Siwak-Zahnpulver', 'Bio, fluorid- und sulfatfrei. Natürliche Aufhellung ab 2 Wochen.'],
-        ['Komplettes Siwak-Pack', 'Bürste + 3 Köpfe + Zahnpulver. Das ideale Starter-Kit. −30 %.']
+        ['Komplettes Siwak-Pack', 'Bürste + 3 Köpfe + Zahnpulver. Das ideale Starter-Kit.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
       nl_title:   'Pflegen Sie sich,<br><em>natürlich.</em>',
@@ -1101,7 +1101,7 @@ window.ALYA_T_DE = {
       reviews_title:   'Immer<br><em>gut bevorratet</em>',
       pack_contents_title: 'Inhalt des Pakets',
       pack_items: [
-        ['3 × Packungen à 6 bio Siwak Ersatzköpfe', '= 18 Köpfe · Wert: 26,99€'],
+        ['3 × Packungen à 6 bio Siwak Ersatzköpfe', '= 18 Köpfe'],
         ['100% natürlich · Biologisch abbaubar · Schraubbar', 'Kompatibel mit ALYA & CO. Siwak Zahnbürste']
       ]
     },
@@ -1113,7 +1113,7 @@ window.ALYA_T_DE = {
       desc_paragraphs: [
         'Das Siwak-Zahnpulver 3-Monats-Pack bietet Ihnen einen vollständigen Vorrat, damit Ihnen Ihr Lieblingsprodukt nie ausgeht. Formuliert aus Arak-Holz (Salvadora persica), wirkt es natürlich auf Zahnweißheit, Bakterien und Zahnfleischgesundheit.',
         'Ohne die umstrittenen Inhaltsstoffe herkömmlicher Zahnpasten: kein Fluorid, kein SLS, keine Parabene, kein Triclosan. Nur die Kraft der Natur in einem feinen Pulver.',
-        'Als 3-Monats-Vorrat profitieren Sie von einem Preisvorteil von −33 % gegenüber dem Einzelkauf. Eine wirtschaftliche und ökologische Geste.'
+        'Eine wirtschaftliche und ökologische Geste.'
       ],
       specs_title: 'Eigenschaften',
       specs: [
@@ -1122,7 +1122,7 @@ window.ALYA_T_DE = {
         ['Formel',          'Bio-Arak-Holzpulver'],
         ['Ohne',            'Fluorid · SLS · Parabene'],
         ['Ergebnis',        'Aufhellung ab 2 Wochen sichtbar'],
-        ['Ersparnis',       '33 % vs. Einzelkauf']
+        ['Ersparnis',       '']
       ],
       faq_eyebrow: 'Ihre Fragen',
       faq_title:   'Häufig gestellte <em>Fragen</em>',
@@ -1138,7 +1138,7 @@ window.ALYA_T_DE = {
       related: [
         ['Aufladbare Siwak-Zahnbürste', 'Der ikonische, wiederverwendbare Griff. Kompatibel mit allen unseren Köpfen.'],
         ['Siwak-Ersatzköpfe Bio', 'Biologisch abbaubar, 100 % natürlich. Auf die aufladbare Bürste schrauben.'],
-        ['Komplettes Siwak-Pack', 'Bürste + 3 Köpfe + Zahnpulver. Das ideale Starter-Kit. −30 %.']
+        ['Komplettes Siwak-Pack', 'Bürste + 3 Köpfe + Zahnpulver. Das ideale Starter-Kit.']
       ],
       nl_eyebrow: 'Werden Sie Teil der Familie',
       nl_title:   'Pflegen Sie sich,<br><em>natürlich.</em>',
@@ -1149,7 +1149,7 @@ window.ALYA_T_DE = {
       reviews_title:   'Drei Monate<br><em>natürliches Lächeln</em>',
       pack_contents_title: 'Inhalt des Pakets',
       pack_items: [
-        ['3 × Gläser bio Siwak Zahnpulver', '= 3 Monate Vorrat · Wert: 23,99€'],
+        ['3 × Gläser bio Siwak Zahnpulver', '= 3 Monate Vorrat'],
         ['Ohne Fluorid · Ohne SLS · Ohne Parabene', '100% natürlich · Bio · Aufhellung ab 2 Wochen sichtbar']
       ]
     }

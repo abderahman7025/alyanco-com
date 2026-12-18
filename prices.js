@@ -129,10 +129,11 @@ function _inject(container, p, opts) {
 /* ── Injection au chargement ─────────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', function () {
 
-  /* 1. Cartes produits dans des liens <a href="…/produits/slug"> */
-  document.querySelectorAll('a[href*="produits/"]').forEach(function (link) {
+  /* 1. Cartes produits : liens <a href="…/produits/slug">, et liens relatifs
+        <a href="slug"> des cartes « vous aimerez aussi » sur les fiches produits */
+  document.querySelectorAll('a[href*="produits/"], a.product-card[href]').forEach(function (link) {
     var href = link.getAttribute('href') || '';
-    var slug = href.replace(/.*produits[\/\\]/, '').replace(/[?#].*/, '').replace(/\.html$/, '');
+    var slug = href.replace(/.*produits[\/\\]/, '').replace(/^\.?\//, '').replace(/[?#].*/, '').replace(/\.html$/, '');
     var p = PRICES[slug];
     if (!p) return;
     _inject(link, p, { oldClass: 'price-old', promoClass: 'price-promo' });

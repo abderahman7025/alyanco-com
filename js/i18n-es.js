@@ -6,7 +6,7 @@ window.ALYA_T_ES = {
   _lang: 'es',
 
   announce: [
-    'Envío Mondial Relay 72h gratis desde 45€*',
+    'Envío Mondial Relay gratis a punto de recogida desde 45 € (FR, BE, LU, DE, NL)',
     '100% Natural · Orgánico · Ecorresponsable',
     'Certificado OEKO TEX® Standard 100',
     'Más de 1500 opiniones ★ 4,8/5'
@@ -84,7 +84,7 @@ window.ALYA_T_ES = {
     gants_title: 'Guantes<br><em>Exfoliantes</em>',
     gants_sub:   'Seda de morera — simplemente la mejor seda del mundo. Natural, suave, hipoalergénica.',
     gants_p1_name:'Pack 1 Año Full Body',
-    gants_p1_desc:'Cuerpo + cara. Piel suave todo el año. Ahorra vs. compra separada.',
+    gants_p1_desc:'Cuerpo + cara. Piel suave todo el año. Ahorra vs.',
     gants_p2_name:'Guante Exfoliante Corporal — Satén',
     gants_p2_desc:'Exfoliación suave para el cuerpo. Hipoalergénico, todo tipo de piel. Resultados visibles desde el primer uso.',
     gants_p3_name:'Guante Exfoliante Facial — Satén',
@@ -106,8 +106,8 @@ window.ALYA_T_ES = {
     val2_text:   'Cero plástico innecesario, cabezales biodegradables, guantes sin producto químico. Cuidarte sin dañar el planeta.',
     val3_title:  'Certificado OEKO TEX®',
     val3_text:   'Nuestros guantes están certificados OEKO TEX® Standard 100 — ninguna sustancia tóxica en la producción. Una garantía de calidad y seguridad.',
-    val4_title:  'Envío 72h Gratuito',
-    val4_text:   'Envío Mondial Relay 72h gratuito desde €45* de compra. Todos nuestros productos están en stock en Francia, listos para ser enviados de inmediato.',
+    val4_title:  'Envío 48–72h Gratuito',
+    val4_text:   'Envío Mondial Relay 48–72h gratuito desde €45 de compra. Todos nuestros productos están en stock en Francia, listos para ser enviados de inmediato.',
 
     test_ey:     'Opiniones de clientes',
     test_title:  'Ellos confían <em>en nosotros</em>',
@@ -186,13 +186,13 @@ window.ALYA_T_ES = {
     a12: 'El guante es 100% natural y sin productos químicos. Generalmente compatible con el embarazo. Consulta a tu médico antes del uso.',
 
     q13: '¿Es gratuito el envío?',
-    a13: '¡Sí! <strong>El envío Mondial Relay es gratuito para cualquier pedido desde 45€*</strong> (Francia, Bélgica, Luxemburgo, Alemania y Países Bajos).',
+    a13: '¡Sí! <strong>El envío Mondial Relay es gratuito para cualquier pedido desde 45 €</strong> (Francia, Bélgica, Luxemburgo, Alemania y Países Bajos).',
 
     q14: '¿Cuándo se envía mi pedido?',
-    a14: 'Los pedidos realizados <strong>antes de las 14h</strong> se envían el mismo día (lunes a viernes). Recibirás un email de confirmación con tu número de seguimiento.',
+    a14: 'Tu pedido se envía en <strong>24–48 h hábiles</strong> (de lunes a viernes) tras confirmarse el pago. Recibirás un email de confirmación con tu número de seguimiento.',
 
     q15: '¿Cuál es el plazo de entrega?',
-    a15: '<strong>Mondial Relay:</strong> 2 a 5 días hábiles. <strong>Colissimo:</strong> 2 a 3 días hábiles.',
+    a15: 'Enviamos en <strong>24–48 h hábiles</strong>. Después: <strong>Mondial Relay:</strong> 48–72 h hábiles en punto de recogida. <strong>Colissimo:</strong> 24–48 h hábiles a domicilio.',
 
     q16: '¿Puedo modificar o cancelar mi pedido?',
     a16: 'Puedes modificar o cancelar tu pedido <strong>antes de que se envíe</strong>, contactándonos rápidamente en <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
@@ -204,13 +204,13 @@ window.ALYA_T_ES = {
     a18: 'Sí, completamente. Todos los pagos se procesan a través de <strong>Stripe</strong>. Las transacciones están cifradas en SSL/TLS. Tus datos bancarios nunca se almacenan en nuestros servidores.',
 
     q19: '¿Qué métodos de pago aceptáis?',
-    a19: 'Aceptamos todas las <strong>tarjetas bancarias</strong> (Visa, Mastercard, American Express), así como <strong>Apple Pay y Google Pay</strong>. El pago se procesa 100% de forma segura a través de Stripe.',
+    a19: 'Aceptamos <strong>tarjetas bancarias</strong>: Visa, Mastercard, American Express y CB. En el pago, <strong>Apple Pay o Google Pay</strong> solo aparecen si tu dispositivo y navegador los admiten. Pago seguro con Stripe.',
 
     cq1: '¿Cuáles son los plazos de entrega?',
-    ca1: 'La entrega estándar vía Mondial Relay tarda 3 a 5 días hábiles. La entrega express a domicilio (Colissimo) tarda 2 a 3 días hábiles.',
+    ca1: 'Enviamos en 24–48 h hábiles desde Francia. Después, Mondial Relay entrega en punto de recogida en 48–72 h hábiles y Colissimo a domicilio en 24–48 h hábiles.',
 
     cq2: '¿Es realmente gratuito el envío?',
-    ca2: '¡Sí! El envío Mondial Relay es gratuito desde 45€* (FR, BE, LU, DE & NL). Por debajo de este umbral, se aplica una tarifa fija de 3,90€.',
+    ca2: 'Sí, desde 45 € el envío Mondial Relay a punto de recogida es gratis (FR, BE, LU, DE y NL). Por debajo, desde 4,15 € según el peso. La entrega a domicilio Colissimo empieza en 6,30 € y nunca es gratuita, sea cual sea el importe.',
 
     cq3: '¿Puedo devolver un producto?',
     ca3: 'Nuestros productos son artículos de higiene personal. No pueden devolverse ni reembolsarse.',
@@ -228,7 +228,7 @@ window.ALYA_T_ES = {
     ca7: 'Un cabezal de repuesto Siwak dura en promedio 4 a 6 semanas con uso diario.',
 
     cq8: '¿Puedo pagar a plazos?',
-    ca8: 'Aceptamos tarjetas bancarias (Visa, Mastercard, Amex), Apple Pay y Google Pay. Pago 100% seguro vía Stripe.',
+    ca8: 'Aceptamos tarjetas bancarias (Visa, Mastercard, American Express, CB). Apple Pay o Google Pay solo aparecen en dispositivos compatibles. Pago seguro con Stripe.',
 
     no_results:  'Sin resultados',
     cta_eyebrow: '¿Necesitas ayuda?',
@@ -311,11 +311,11 @@ window.ALYA_T_ES = {
   livraison: {
     eyebrow:    'Atención al cliente',
     title:      'Tu<br><em>Envío</em>',
-    sub:        'Envío Mondial Relay 72h gratis desde 45€* de compra.',
+    sub:        'Envío Mondial Relay 48–72h gratis desde 45 € de compra.',
     i1_title:   'Gratis desde 45€',
-    i1_text:    'El envío Mondial Relay es gratuito desde 45€*. Por debajo, se aplica una tarifa fija.',
+    i1_text:    'El envío Mondial Relay es gratuito desde 45 €. Por debajo, se cobran gastos según el peso.',
     i2_title:   'Envío rápido',
-    i2_text:    'Tus pedidos se envían el mismo día o al día siguiente. Entrega en 48–72h vía Mondial Relay.',
+    i2_text:    'Tus pedidos se envían en 24–48 h hábiles. Entrega en 48–72h vía Mondial Relay.',
     i3_title:   '¿Paquete perdido?',
     i3_text:    'Si un paquete no se entrega en 10 días, iniciamos una investigación y reenvío o reembolso completo.',
     table_eyebrow: 'Tarifas de envío 2026',
@@ -324,7 +324,7 @@ window.ALYA_T_ES = {
     mr_desc:       'Entrega en punto de recogida en 48–72h. Más de 15.000 puntos de recogida en Francia.',
     colissimo_desc:'Entrega a domicilio en 24–48h vía La Poste.',
     intl_desc:     'Enviamos a Europa e internacionalmente vía Mondial Relay o Colissimo.',
-    free_note:     'Envío Mondial Relay GRATIS desde 45€*'
+    free_note:     'Envío Mondial Relay GRATIS desde 45 €'
   },
 
   col_siwak: {
@@ -335,7 +335,7 @@ window.ALYA_T_ES = {
     stat2:         'Valoración media',
     stat3:         'Natural & Orgánico',
     p1_name: 'Pack Siwak Completo',
-    p1_desc: 'Cepillo + 3 cabezales de recarga + dentífrico. Comienza tu higiene bucal natural. Ahorra 30%.',
+    p1_desc: 'Cepillo + 3 cabezales de recarga + dentífrico. Comienza tu higiene bucal natural.',
     p2_name: 'Cepillo de Dientes Siwak Recargable',
     p2_desc: 'Orgánico & 100% natural, con 3 cabezales roscados de recambio. Antibacteriano, blanqueador.',
     p3_name: 'Cabezales de Recarga Siwak',
@@ -363,7 +363,7 @@ window.ALYA_T_ES = {
     prod_eyebrow:  'Todos los productos',
     prod_title:    'La colección<br><em>Satén</em>',
     p1_name: 'Pack 1 Año Full Body',
-    p1_desc: 'Cuerpo + cara. Piel suave todo el año. Ahorra 48% frente a compra separada.',
+    p1_desc: 'Cuerpo + cara. Piel suave todo el año.',
     p2_name: 'Guante Exfoliante Cuerpo — Satén',
     p2_desc: 'Exfoliación suave para el cuerpo. Hipoalergénico, todos los tipos de piel. Resultados visibles desde el primer uso.',
     p3_name: 'Guante Exfoliante Cara — Satén',
@@ -383,7 +383,7 @@ window.ALYA_T_ES = {
   nos_packs: {
     eyebrow:       'Ofertas combinadas',
     title:         'Nuestros<br><em>Packs</em>',
-    sub:           'Lo mejor de ALYA & CO. agrupado para ti. Ahorra hasta un 50% y simplifica tu rutina de belleza natural.',
+    sub:           'Lo mejor de ALYA & CO. agrupado para ti.',
     packs_ey:      'Nuestros bestsellers',
     packs_title:   'Elige tu<br><em>pack ideal</em>',
     p1_name: 'Pack 1 Año Full Body',
@@ -542,43 +542,43 @@ window.ALYA_T_ES = {
       eyebrow: 'Colección Siwak',
       title:   'Cepillo de dientes<br><em>Siwak Recargable</em>',
       desc:    'El primer cepillo de dientes recargable 100% natural. Fabricado con madera de Salvadora persica (Siwak), reconocido por la OMS como superior a un cepillo clásico. Incluye 3 cabezales biodegradables.',
-      bullets: ['Antibacteriano natural', 'Blanqueador sin agentes químicos', 'Biodegradable', 'Apto para toda la familia', 'Envío Mondial Relay 72h']
+      bullets: ['Antibacteriano natural', 'Blanqueador sin agentes químicos', 'Biodegradable', 'Apto para toda la familia', 'Envío Mondial Relay 48–72h']
     },
     'gant-corps': {
       eyebrow: 'Guantes Exfoliantes',
       title:   'Guante Exfoliante Corporal<br><em>Satén</em>',
       desc:    'Guante exfoliante corporal de 100% satén natural. Certificado OEKO TEX® Standard 100. Elimina suavemente las células muertas, descongestiona los poros.',
-      bullets: ['Satén puro — suave para tu cabello', 'OEKO TEX® Standard 100', 'Apto para todos los tipos de piel', 'Sin productos químicos', 'Dura 6 a 12 meses']
+      bullets: ['Seda de morera pura — la más suave del mundo', 'Certificado OEKO TEX® Standard 100', '100 % de células muertas eliminadas desde el 1.er uso', 'Hipoalergénico — todo tipo de piel, incluso sensible', 'Sin productos químicos — solo agua caliente', 'Entrega Mondial Relay en 48–72h (punto de recogida)']
     },
     'gant-visage': {
       eyebrow: 'Guantes Exfoliantes',
       title:   'Guante Exfoliante Facial<br><em>Satén</em>',
       desc:    'Guante exfoliante facial de satén ultrafina. Certificado OEKO TEX® Standard 100. Especialmente diseñado para la piel delicada del rostro.',
-      bullets: ['Seda de morera ultrafina', 'OEKO TEX® Standard 100', 'Especial para el rostro', 'Apto para piel sensible', 'Sin productos químicos']
+      bullets: ['Seda de morera ultrasuave — especial rostro', 'Hipoalergénico — pieles sensibles y con acné', 'Certificado OEKO TEX® Standard 100', 'Eficaz contra el acné y los puntos negros', 'Sin productos químicos — solo agua tibia', 'Entrega Mondial Relay en 48–72h (punto de recogida)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Nuestros Packs',
       title:   'Pack 1 Año<br><em>Full Body</em>',
       desc:    'La solución completa para una piel perfectamente suave todo el año. Incluye 1 guante corporal + 1 guante facial en satén pura, ambos certificados OEKO TEX®.',
-      bullets: ['Guante corporal + guante facial', '100% satén', 'Certificado OEKO TEX®', '48% de ahorro', 'Ideal como regalo']
+      bullets: ['', 'Cuerpo + rostro — rutina de belleza completa', 'Los 2 certificados OEKO TEX® Standard 100', 'Resultados visibles desde el 1.er uso', 'Entrega Mondial Relay en 48–72h (punto de recogida)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Nuestros Packs',
       title:   'Pack Siwak<br><em>Completo</em>',
-      desc:    'El pack Siwak completo: cepillo recargable + 3 cabezales + pasta en polvo. Todo para empezar tu higiene bucal natural. 30% de ahorro.',
-      bullets: ['Cepillo Siwak recargable', '3 cabezales biodegradables', 'Pasta de dientes natural en polvo', '30% de ahorro', 'El kit de inicio ideal']
+      desc:    'El pack Siwak completo: cepillo recargable + 3 cabezales + pasta en polvo. Todo para empezar tu higiene bucal natural.',
+      bullets: ['', 'Todo incluido — ideal para empezar con el Siwak', 'Regalo natural y ecorresponsable perfecto', 'Entrega Mondial Relay en 48–72h (punto de recogida)']
     },
     'tetes-recharges': {
       eyebrow: 'Colección Siwak',
       title:   'Cabezales de<br><em>Recambio Siwak</em>',
       desc:    'Pack de 3 cabezales biodegradables Siwak para el cepillo recargable ALYA & CO. Sin plástico, 100% natural. Cambia cada 4 a 6 semanas para una higiene bucal óptima.',
-      bullets: ['Madera de Siwak 100% natural', 'Compatible con el cepillo ALYA & CO.', 'Biodegradable — sin plástico', 'Pack de 3 = 3 a 4 meses', 'Envío Mondial Relay 72h']
+      bullets: ['Madera de Siwak 100% natural', 'Compatible con el cepillo ALYA & CO.', 'Biodegradable — sin plástico', 'Pack de 3 = 3 a 4 meses', 'Envío Mondial Relay 48–72h']
     },
     'dentifrice-siwak': {
       eyebrow: 'Colección Siwak',
       title:   'Dentífrico Siwak<br><em>en Polvo</em>',
       desc:    'Dentífrico en polvo de Siwak 100% natural. Sin flúor, sin SLS, sin aditivos artificiales. Remineraliza, blanquea y refresca el aliento de forma natural.',
-      bullets: ['100% ingredientes naturales', 'Sin flúor, sin SLS', 'Remineralizante y blanqueador', 'Aliento fresco naturalmente', 'Envío Mondial Relay 72h']
+      bullets: ['100% ingredientes naturales', 'Sin flúor, sin SLS', 'Remineralizante y blanqueador', 'Aliento fresco naturalmente', 'Envío Mondial Relay 48–72h']
     },
     'chouchou-soie': {
       eyebrow: 'Accesorios',
@@ -590,7 +590,7 @@ window.ALYA_T_ES = {
         'Reduce el encrespamiento y la electricidad estática',
         'Duradero — resistente al uso diario',
         'Elegante — acabado premium cuidado',
-        'Entrega Mondial Relay 72h'
+        'Entrega Mondial Relay 48–72h'
       ]
     },
     'pack-tetes-x3': {
@@ -603,7 +603,7 @@ window.ALYA_T_ES = {
       eyebrow: 'Colección Siwak',
       title:   'Dentífrico<br><em>Pack 3 Meses</em>',
       desc:    'Suministro para 3 meses de dentífrico natural Siwak. Solución de recarga económica y eco-responsable. Sin químicos, sin aditivos artificiales.',
-      bullets: ['Suministro para 3 meses', '100% ingredientes naturales', 'Sin flúor, sin SLS', 'Envase eco-responsable', 'Ahorro respecto a compra individual']
+      bullets: ['Suministro para 3 meses', '100% ingredientes naturales', 'Sin flúor, sin SLS', 'Envase eco-responsable', 'Entrega Mondial Relay en 48–72h']
     }
   },
 
@@ -640,7 +640,7 @@ window.ALYA_T_ES = {
     related: [
       ['Guante Exfoliante Facial — Seda de Morera', 'Ultra-suave, hipoalergénico. Certificado OEKO TEX®.'],
       ['Guante Exfoliante Corporal — Seda de Morera', '216 opiniones ★★★★★. El guante estrella de ALYA & CO.'],
-      ['Pack 1 Año Full Body', 'Cuerpo + rostro. Ahorra 48% vs. compra separada.']
+      ['Pack 1 Año Full Body', 'Cuerpo + rostro.']
     ],
     nl_eyebrow: 'Únete a la familia',
     nl_title:   'Cuídate,<br><em>de forma natural.</em>',
@@ -686,7 +686,7 @@ window.ALYA_T_ES = {
       related: [
         ['Cabezales de repuesto Siwak', 'Pack de 3 cabezales biodegradables. Compatibles con el cepillo ALYA & CO.'],
         ['Dentífrico Siwak en polvo', 'Bio, sin flúor, sin sulfatos. Blanqueamiento natural en 2 semanas.'],
-        ['Pack Siwak Completo', 'Cepillo + cabezales + dentífrico. Ahorre 30 % vs compra separada.']
+        ['Pack Siwak Completo', 'Cepillo + cabezales + dentífrico.']
       ],
       nl_eyebrow: 'Únase a la familia',
       nl_title:   'Cuídese,<br><em>naturalmente.</em>',
@@ -697,7 +697,7 @@ window.ALYA_T_ES = {
       reviews_title:   'Han adoptado<br><em>la rutina natural</em>',
       upsell_badge: 'Mejor elección', upsell_title: 'Pack Siwak Completo',
       upsell_desc: 'Cepillo + 3 cabezales + Dentífrico en polvo',
-      upsell_saving: 'Ahorra 9€ vs. compra separada', upsell_btn: 'Elegir el Pack Completo',
+      upsell_saving: '', upsell_btn: 'Elegir el Pack Completo',
       ba_before: 'Antes', ba_after: 'Después',
       ba_section_eyebrow: 'Resultados probados',
       ba_section_title: 'Tu sonrisa, <em>transformada</em>',
@@ -743,7 +743,7 @@ window.ALYA_T_ES = {
       related: [
         ['Cepillo de dientes Siwak recargable', 'El cepillo compatible con estos cabezales. 3 cabezales incluidos.'],
         ['Dentífrico Siwak en polvo', 'Bio, sin flúor, sin sulfatos. Blanqueamiento natural en 2 semanas.'],
-        ['Pack Siwak Completo', 'Cepillo + cabezales + dentífrico. Ahorre 30 %.']
+        ['Pack Siwak Completo', 'Cepillo + cabezales + dentífrico.']
       ],
       nl_eyebrow: 'Únase a la familia',
       nl_title:   'Cuídese,<br><em>naturalmente.</em>',
@@ -797,7 +797,7 @@ window.ALYA_T_ES = {
       related: [
         ['Cepillo de dientes Siwak recargable', 'El cepillo perfecto para usar con este dentífrico bio.'],
         ['Cabezales de repuesto Siwak', 'Pack de 3 cabezales biodegradables. Compatibles con el cepillo ALYA & CO.'],
-        ['Pack Siwak Completo', 'Cepillo + cabezales + este dentífrico. Ahorre 30 %.']
+        ['Pack Siwak Completo', 'Cepillo + cabezales + este dentífrico.']
       ],
       nl_eyebrow: 'Únase a la familia',
       nl_title:   'Cuídese,<br><em>naturalmente.</em>',
@@ -852,7 +852,7 @@ window.ALYA_T_ES = {
       related_title:   'Complete su <em>rutina</em>',
       related: [
         ['Guante exfoliante facial — Seda de morera', 'Ultra suave. Eficaz contra el acné y los puntos negros.'],
-        ['Pack 1 año Full Body', 'Cuerpo + cara. Ahorre 50 % vs compra separada.'],
+        ['Pack 1 año Full Body', 'Cuerpo + cara.'],
         ['Coletero de seda — Sujeción perfecta', 'Seda de morera. Protege su cabello, sin rotura ni enredos.']
       ],
       nl_eyebrow: 'Únase a la familia',
@@ -864,7 +864,7 @@ window.ALYA_T_ES = {
       reviews_title:   'Una piel<br><em>transformada</em>',
       upsell_badge: 'Mejor elección', upsell_title: 'Pack 1 Año Full Body',
       upsell_desc: 'Guante corporal + Guante facial — rutina completa',
-      upsell_saving: 'Ahorra 48% vs. compra separada', upsell_btn: 'Elegir el Pack 1 Año',
+      upsell_saving: '', upsell_btn: 'Elegir el Pack 1 Año',
       ba_before: 'Antes', ba_after: 'Después',
       ba_section_eyebrow: 'Resultados probados',
       ba_section_title: 'Tu piel, <em>transformada</em>',
@@ -911,7 +911,7 @@ window.ALYA_T_ES = {
       related_title:   'Complete su <em>rutina</em>',
       related: [
         ['Guante exfoliante corporal — Seda de morera', '216 valoraciones ★★★★★. Resultados visibles desde el primer uso.'],
-        ['Pack 1 año Full Body', 'Cuerpo + cara en un solo pack. Ahorre 50 %.'],
+        ['Pack 1 año Full Body', 'Cuerpo + cara en un solo pack.'],
         ['Coletero de seda — Sujeción perfecta', 'Seda de morera. Protege su cabello, sin rotura.']
       ],
       nl_eyebrow: 'Únase a la familia',
@@ -948,7 +948,7 @@ window.ALYA_T_ES = {
         ['Guante corporal',  '100 % seda de morera natural'],
         ['Guante facial',    '100 % seda de morera natural'],
         ['Certificación',    'OEKO TEX® Standard 100'],
-        ['Ahorro',           '48 % vs compra separada'],
+        ['Ahorro',           ''],
         ['Uso',              'Cuerpo y rostro'],
         ['Tipo de piel',     'Todos, incluida la sensible'],
         ['Eficacia',         'Células muertas, puntos negros, poros obstruidos, pelos enquistados, acné, etc.'],
@@ -970,7 +970,7 @@ window.ALYA_T_ES = {
       related: [
         ['Guante exfoliante corporal — Seda de morera', '216 valoraciones ★★★★★. El guante estrella de ALYA & CO.'],
         ['Guante exfoliante facial — Seda de morera', 'Ultra suave para el rostro. Natural antiancné.'],
-        ['Pack Siwak Completo', 'Cepillo + cabezales + dentífrico. Ahorre 30 %.']
+        ['Pack Siwak Completo', 'Cepillo + cabezales + dentífrico.']
       ],
       nl_eyebrow: 'Únase a la familia',
       nl_title:   'Cuídese,<br><em>naturalmente.</em>',
@@ -982,8 +982,8 @@ window.ALYA_T_ES = {
       ba_intro: 'Desliza para revelar la diferencia',
       pack_contents_title: 'Contenido del pack',
       pack_items: [
-        ['1 × Guante Exfoliante Corporal — Seda de Morera', 'Valor: 21,59€ (precio normal 35,99€)'],
-        ['1 × Guante Exfoliante Facial — Seda de Morera', 'Valor: 13,19€ (precio normal 21,99€)']
+        ['1 × Guante Exfoliante Corporal — Seda de Morera', ''],
+        ['1 × Guante Exfoliante Facial — Seda de Morera', '']
       ],
       ba_before: 'Antes', ba_after: 'Después',
       ba_section_eyebrow: 'Resultados probados',
@@ -1012,7 +1012,7 @@ window.ALYA_T_ES = {
         ['Cepillo',          '1 mango Siwak + 3 cabezales incluidos'],
         ['Cabezales extra',  '3 cabezales de repuesto biodegradables'],
         ['Dentífrico',       '50 g de polvo Siwak bio'],
-        ['Ahorro',           '30 % vs compra separada'],
+        ['Ahorro',           ''],
         ['Duración estimada','Más de 12 meses'],
         ['Envase',           'Listo para regalar']
       ],
@@ -1030,7 +1030,7 @@ window.ALYA_T_ES = {
       related: [
         ['Guante exfoliante corporal — Seda de morera', 'Certificado OEKO TEX®. Resultados visibles desde el primer uso.'],
         ['Guante exfoliante facial — Seda de morera', 'Ultra suave para el rostro. Eficaz contra el acné y los puntos negros.'],
-        ['Pack 1 año Full Body', 'Cuerpo + cara. Ahorre 50 % vs compra separada.']
+        ['Pack 1 año Full Body', 'Cuerpo + cara.']
       ],
       nl_eyebrow: 'Únase a la familia',
       nl_title:   'Cuídese,<br><em>naturalmente.</em>',
@@ -1052,9 +1052,9 @@ window.ALYA_T_ES = {
       ],
       pack_contents_title: 'Contenido del pack',
       pack_items: [
-        ['1 × Cepillo de dientes Siwak Recargable', 'Valor: 12,99€'],
-        ['3 × Cabezales de recambio Siwak adicionales', 'Valor: 6,99€'],
-        ['1 × Dentífrico Siwak en Polvo', 'Valor: 5,99€']
+        ['1 × Cepillo de dientes Siwak Recargable', ''],
+        ['3 × Cabezales de recambio Siwak adicionales', ''],
+        ['1 × Dentífrico Siwak en Polvo', '']
       ]
     },
     'pack-tetes-x3': {
@@ -1074,7 +1074,7 @@ window.ALYA_T_ES = {
         ['Fijación',         'Atornillable — compatible ALYA & CO.'],
         ['Certificación',    '100 % natural · Bio'],
         ['Duración estimada','Más de 18 meses'],
-        ['Ahorro',           '33 % vs compra unitaria']
+        ['Ahorro',           '']
       ],
       faq_eyebrow: 'Sus preguntas',
       faq_title:   'Preguntas <em>frecuentes</em>',
@@ -1090,7 +1090,7 @@ window.ALYA_T_ES = {
       related: [
         ['Cepillo de dientes Siwak recargable', 'El mango icónico reutilizable. Compatible con todos nuestros cabezales.'],
         ['Dentífrico Siwak en polvo', 'Bio, sin flúor, sin sulfatos. Blanqueamiento natural visible en 2 semanas.'],
-        ['Pack Siwak Completo', 'Cepillo + 3 cabezales + dentífrico. El kit ideal para empezar. −30 %.']
+        ['Pack Siwak Completo', 'Cepillo + 3 cabezales + dentífrico. El kit ideal para empezar.']
       ],
       nl_eyebrow: 'Únase a la familia',
       nl_title:   'Cuídese,<br><em>naturalmente.</em>',
@@ -1101,7 +1101,7 @@ window.ALYA_T_ES = {
       reviews_title:   'Siempre<br><em>bien aprovisionados</em>',
       pack_contents_title: 'Contenido del pack',
       pack_items: [
-        ['3 × cajas de 6 cabezales Siwak bio', '= 18 cabezales · Valor: 26,99€'],
+        ['3 × cajas de 6 cabezales Siwak bio', '= 18 cabezales'],
         ['100% natural · Biodegradable · De rosca', 'Compatible con el cepillo Siwak recargable ALYA & CO.']
       ]
     },
@@ -1113,7 +1113,7 @@ window.ALYA_T_ES = {
       desc_paragraphs: [
         'El Pack Dentífrico Siwak en Polvo 3 meses le proporciona una reserva completa para no quedarse nunca sin su dentífrico favorito. Formulado en madera de Arak (Salvadora persica), actúa naturalmente sobre el blanqueamiento dental, las bacterias y la salud de las encías.',
         'Sin los ingredientes controvertidos de las pastas convencionales: sin flúor, sin SLS, sin parabenos, sin triclosan. Solo el poder de la naturaleza en un polvo fino para uso diario.',
-        'Con reservas para 3 meses, se beneficia de una tarifa ventajosa de −33 % respecto a la compra unitaria. Un gesto económico y ecológico.'
+        'Un gesto económico y ecológico.'
       ],
       specs_title: 'Características',
       specs: [
@@ -1122,7 +1122,7 @@ window.ALYA_T_ES = {
         ['Fórmula',          'Polvo de madera de Arak bio'],
         ['Sin',              'Flúor · SLS · Parabenos'],
         ['Resultado',        'Blanqueamiento visible en 2 semanas'],
-        ['Ahorro',           '33 % vs compra unitaria']
+        ['Ahorro',           '']
       ],
       faq_eyebrow: 'Sus preguntas',
       faq_title:   'Preguntas <em>frecuentes</em>',
@@ -1138,7 +1138,7 @@ window.ALYA_T_ES = {
       related: [
         ['Cepillo de dientes Siwak recargable', 'El mango icónico reutilizable. Compatible con todos nuestros cabezales.'],
         ['Cabezales de repuesto Siwak Bio', 'Biodegradables, 100 % natural. Para atornillar en el cepillo recargable.'],
-        ['Pack Siwak Completo', 'Cepillo + 3 cabezales + dentífrico. El kit ideal para empezar. −30 %.']
+        ['Pack Siwak Completo', 'Cepillo + 3 cabezales + dentífrico. El kit ideal para empezar.']
       ],
       nl_eyebrow: 'Únase a la familia',
       nl_title:   'Cuídese,<br><em>naturalmente.</em>',
@@ -1149,7 +1149,7 @@ window.ALYA_T_ES = {
       reviews_title:   'Tres meses<br><em>de sonrisas naturales</em>',
       pack_contents_title: 'Contenido del pack',
       pack_items: [
-        ['3 × botes de dentífrico Siwak en polvo bio', '= 3 meses de uso · Valor: 23,99€'],
+        ['3 × botes de dentífrico Siwak en polvo bio', '= 3 meses de uso'],
         ['Sin flúor · Sin SLS · Sin parabenos', '100% natural · Bio · Blanqueamiento visible en 2 semanas']
       ]
     }

@@ -120,7 +120,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <div class="cursor-dot" id="cursorDot"></div>
 <div class="cursor-ring" id="cursorRing"></div>
-<div class="announcement"><div class="announcement-track"><div class="announcement-item">Paiement 100% sécurisé SSL</div><div class="announcement-item">Livraison Mondial Relay 72h OFFERTE dès 45€*</div><div class="announcement-item">Paiement 100% sécurisé SSL</div><div class="announcement-item">Livraison Mondial Relay 72h OFFERTE dès 45€*</div></div></div>
+<div class="announcement"><div class="announcement-track"><div class="announcement-item">Paiement 100% sécurisé SSL</div><div class="announcement-item">Livraison Mondial Relay offerte dès 45 € en point relais (FR, BE, LU, DE, NL)</div><div class="announcement-item">Paiement 100% sécurisé SSL</div><div class="announcement-item">Livraison Mondial Relay offerte dès 45 € en point relais (FR, BE, LU, DE, NL)</div></div></div>
 
 <nav>
   <a href="index" class="nav-logo">ALYA & CO.</a>
@@ -194,7 +194,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <script src="/api/prices"></script>
-<script src="cart.js?v=5"></script>
+<script src="cart.js?v=7"></script>
 <script>
 /* ── Traductions paiement ── */
 var PAT = (function(){
@@ -378,7 +378,7 @@ if (delivery.prenom) {
   document.getElementById('deliveryRecap').innerHTML =
     '<strong>' + PAT.delivery_for + '</strong> ' + delivery.prenom + ' ' + delivery.nom + '<br>' +
     delivery.adresse + ', ' + delivery.cp + ' ' + delivery.ville + '<br>' +
-    '<span style="color:var(--gold)">' + (delivery.shipping === 'colissimo' ? 'Colissimo 48h' : 'Mondial Relay 72h') + '</span>' +
+    '<span style="color:var(--gold)">' + (delivery.shipping === 'colissimo' ? 'Colissimo ' + carrierDelay('colissimo', delivery.pays) : 'Mondial Relay ' + carrierDelay('mondial-relay', delivery.pays)) + '</span>' +
     relayLine;
 }
 
@@ -505,27 +505,9 @@ async function initStripe() {
 
     // Gestion du paiement wallet
     paymentRequest.on('paymentmethod', async function(ev) {
-      // S'assurer qu'on a un clientSecret
-      if (!clientSecret) {
-        try {
-          var r = await fetch('/api/create-payment-intent', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              amount: total,
-              orderNumber: 'pending',
-              delivery: delivery,
-              totalWeight: getCartTotalWeight(),
-              items: items,
-              carrier: delivery.shipping || 'mondial-relay',
-              promoCode: _promo ? _promo.code : null
-            })
-          });
-          var d = await r.json();
-          clientSecret = d.clientSecret;
-        } catch(e) { ev.complete('fail'); return; }
-      }
-
+      // Créer le paiement maintenant (une seule fois)
+      try { await ensurePaymentIntent(); }
+      catch(e) { ev.complete('fail'); document.getElementById('card-errors').textContent = e.message; return; }
       var { paymentIntent, error: confirmError } = await stripe.confirmCardPayment(
         clientSecret,
         { payment_method: ev.paymentMethod.id },
@@ -556,32 +538,45 @@ async function initStripe() {
   }
 }
 
-async function createPaymentIntent() {
-  try {
-    var res = await fetch('/api/create-payment-intent', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        amount: total,
-        orderNumber: 'pending',
-        delivery: delivery,
-        totalWeight: getCartTotalWeight(),
-        items: items,
-        carrier: delivery.shipping || 'mondial-relay',
-        promoCode: _promo ? _promo.code : null
-      })
+/* Le paiement Stripe (PaymentIntent) n'est créé qu'au clic sur « Payer »
+   (ou sur Apple Pay / Google Pay), jamais à l'ouverture de la page :
+   sinon chaque visite laissait un paiement « Incomplet » dans Stripe.
+   Une seule création à la fois : un double clic réutilise la même demande.
+   Après une carte refusée, le même paiement est réutilisé pour réessayer. */
+var _intentPromise = null;
+function ensurePaymentIntent() {
+  if (clientSecret) return Promise.resolve(clientSecret);
+  if (_intentPromise) return _intentPromise;
+  _intentPromise = fetch('/api/create-payment-intent', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      amount: total,
+      orderNumber: 'pending',
+      delivery: delivery,
+      totalWeight: getCartTotalWeight(),
+      items: items,
+      carrier: delivery.shipping || 'mondial-relay',
+      country: delivery.pays || 'FR',
+      promoCode: _promo ? _promo.code : null
+    })
+  }).then(function (res) {
+    return res.json().then(function (data) {
+      if (!res.ok || !data.clientSecret) throw new Error(data.error || PAT.err_nosecret);
+      clientSecret = data.clientSecret;
+      return clientSecret;
     });
-    var data = await res.json();
-    if (data.clientSecret) clientSecret = data.clientSecret;
-  } catch(err) {
-    console.error('PaymentIntent creation failed:', err);
-  }
+  }).catch(function (err) {
+    _intentPromise = null; // on pourra réessayer
+    throw err;
+  });
+  return _intentPromise;
 }
 
-// Init on load
+// Init on load : Stripe.js seulement (aucun paiement créé ici)
 initStripe();
-createPaymentIntent();
 
+var _paying = false;
 async function handlePayment(e) {
   e.preventDefault();
   var btn = document.getElementById('payBtn');
@@ -590,15 +585,20 @@ async function handlePayment(e) {
     document.getElementById('card-errors').textContent = PAT.err_noinit;
     return;
   }
-  if (!clientSecret) {
-    document.getElementById('card-errors').textContent = PAT.err_nosecret;
-    return;
-  }
-
+  if (_paying) return; // double clic : on ignore
+  _paying = true;
   btn.textContent = PAT.pay_processing;
   btn.disabled = true;
   document.getElementById('card-errors').textContent = '';
-
+  try {
+    await ensurePaymentIntent();
+  } catch(err) {
+    document.getElementById('card-errors').textContent = err.message;
+    btn.textContent = PAT.pay_btn + ' ' + fmt(total);
+    btn.disabled = false;
+    _paying = false;
+    return;
+  }
   var cardName = (document.getElementById('cardName').value || delivery.prenom + ' ' + delivery.nom).trim();
 
   try {
@@ -622,6 +622,7 @@ async function handlePayment(e) {
       document.getElementById('card-errors').textContent = result.error.message;
       btn.textContent = PAT.pay_btn + ' ' + fmt(total);
       btn.disabled = false;
+      _paying = false;
     } else if (result.paymentIntent) {
       var status = result.paymentIntent.status;
       if (status === 'succeeded' || status === 'processing') {
@@ -633,6 +634,7 @@ async function handlePayment(e) {
           document.getElementById('card-errors').textContent = result2.error.message;
           btn.textContent = PAT.pay_btn + ' ' + fmt(total);
           btn.disabled = false;
+          _paying = false;
         } else {
           handleSuccess('ALC-' + Date.now().toString().slice(-6), result2.paymentIntent.id);
         }
@@ -647,6 +649,7 @@ async function handlePayment(e) {
     document.getElementById('card-errors').textContent = PAT.err_generic;
     btn.textContent = PAT.pay_btn + ' ' + fmt(total);
     btn.disabled = false;
+    _paying = false;
   }
 }
 </script>

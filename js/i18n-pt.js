@@ -6,7 +6,7 @@ window.ALYA_T_PT = {
   _lang: 'pt',
 
   announce: [
-    'Envio Mondial Relay 72h gratuito a partir de 45€*',
+    'Envio Mondial Relay grátis para ponto de recolha a partir de 45 € (FR, BE, LU, DE, NL)',
     '100% Natural · Orgânico · Ecológico',
     'Certificado OEKO TEX® Standard 100',
     'Mais de 1500 avaliações ★ 4,8/5'
@@ -84,7 +84,7 @@ window.ALYA_T_PT = {
     gants_title: 'Luvas<br><em>Esfoliantes</em>',
     gants_sub:   'Seda de amoreira — simplesmente a melhor seda do mundo. Natural, suave, hipoalergénica.',
     gants_p1_name:'Pack 1 Ano Full Body',
-    gants_p1_desc:'Corpo + rosto. Pele suave o ano todo. Poupa vs. compra separada.',
+    gants_p1_desc:'Corpo + rosto. Pele suave o ano todo. Poupa vs.',
     gants_p2_name:'Luva Esfoliante Corporal — Cetim',
     gants_p2_desc:'Esfoliação suave para o corpo. Hipoalergénica, todos os tipos de pele. Resultados visíveis desde o primeiro uso.',
     gants_p3_name:'Luva Esfoliante Facial — Cetim',
@@ -106,8 +106,8 @@ window.ALYA_T_PT = {
     val2_text:   'Zero plástico desnecessário, cabeças biodegradáveis, luvas sem produto químico. Cuidar de si sem prejudicar o planeta.',
     val3_title:  'Certificado OEKO TEX®',
     val3_text:   'As nossas luvas são certificadas OEKO TEX® Standard 100 — nenhuma substância tóxica na produção. Uma garantia de qualidade e segurança.',
-    val4_title:  'Envio 72h Gratuito',
-    val4_text:   'Envio Mondial Relay 72h gratuito a partir de €45* de compra. Todos os nossos produtos estão em stock em França, prontos para serem enviados imediatamente.',
+    val4_title:  'Envio 48–72h Gratuito',
+    val4_text:   'Envio Mondial Relay 48–72h gratuito a partir de €45 de compra. Todos os nossos produtos estão em stock em França, prontos para serem enviados imediatamente.',
 
     test_ey:     'Avaliações de clientes',
     test_title:  'Eles confiam <em>em nós</em>',
@@ -186,13 +186,13 @@ window.ALYA_T_PT = {
     a12: 'A luva é 100% natural e sem produtos químicos. Consulta o teu médico antes de usar.',
 
     q13: 'O envio é gratuito?',
-    a13: 'Sim! <strong>O envio Mondial Relay é gratuito para qualquer encomenda a partir de 45€*</strong> (França, Bélgica, Luxemburgo, Alemanha & Países Baixos).',
+    a13: 'Sim! <strong>O envio Mondial Relay é gratuito para qualquer encomenda a partir de 45 €</strong> (França, Bélgica, Luxemburgo, Alemanha & Países Baixos).',
 
     q14: 'Quando é enviada a minha encomenda?',
-    a14: 'As encomendas feitas <strong>antes das 14h</strong> são enviadas no mesmo dia (segunda a sexta). Receberás um email de confirmação com o número de rastreio.',
+    a14: 'A sua encomenda é enviada em <strong>24–48 h úteis</strong> (segunda a sexta) após a confirmação do pagamento. Receberás um email de confirmação com o número de rastreio.',
 
     q15: 'Qual é o prazo de entrega?',
-    a15: '<strong>Mondial Relay:</strong> 2 a 5 dias úteis. <strong>Colissimo:</strong> 2 a 3 dias úteis.',
+    a15: 'Enviamos em <strong>24–48 h úteis</strong>. Depois: <strong>Mondial Relay:</strong> 48–72 h úteis em ponto de recolha. <strong>Colissimo:</strong> 24–48 h úteis ao domicílio.',
 
     q16: 'Posso modificar ou cancelar a minha encomenda?',
     a16: 'Podes modificar ou cancelar a encomenda <strong>antes do envio</strong>, contactando-nos rapidamente em <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
@@ -204,13 +204,13 @@ window.ALYA_T_PT = {
     a18: 'Sim, absolutamente. Todos os pagamentos são processados através do <strong>Stripe</strong>. As transações são encriptadas em SSL/TLS. Os teus dados bancários nunca são armazenados nos nossos servidores.',
 
     q19: 'Que métodos de pagamento aceitam?',
-    a19: 'Aceitamos todos os <strong>cartões bancários</strong> (Visa, Mastercard, American Express), bem como <strong>Apple Pay e Google Pay</strong>. O pagamento é processado 100% em segurança através do Stripe.',
+    a19: 'Aceitamos <strong>cartões bancários</strong>: Visa, Mastercard, American Express e CB. No pagamento, <strong>Apple Pay ou Google Pay</strong> só aparecem se o seu dispositivo e navegador os suportarem. Pagamento seguro com Stripe.',
 
     cq1: 'Quais são os prazos de entrega?',
-    ca1: 'A entrega padrão via Mondial Relay demora 3 a 5 dias úteis. A entrega expresso ao domicílio (Colissimo) demora 2 a 3 dias úteis.',
+    ca1: 'Enviamos em 24–48 h úteis a partir de França. Depois, a Mondial Relay entrega em ponto de recolha em 48–72 h úteis e a Colissimo ao domicílio em 24–48 h úteis.',
 
     cq2: 'O envio é realmente gratuito?',
-    ca2: 'Sim! O envio Mondial Relay é gratuito a partir de 45€* (FR, BE, LU, DE & NL). Abaixo deste valor, aplica-se uma taxa fixa de 3,90€.',
+    ca2: 'Sim, a partir de 45 € o envio Mondial Relay para ponto de recolha é grátis (FR, BE, LU, DE e NL). Abaixo, a partir de 4,15 € consoante o peso. A entrega ao domicílio Colissimo começa em 6,30 € e nunca é grátis, seja qual for o valor.',
 
     cq3: 'Posso devolver um produto?',
     ca3: 'Os nossos produtos são artigos de higiene pessoal. Não podem ser devolvidos nem reembolsados.',
@@ -228,7 +228,7 @@ window.ALYA_T_PT = {
     ca7: 'Uma cabeça de recarga Siwak dura em média 4 a 6 semanas com uso diário.',
 
     cq8: 'Posso pagar em prestações?',
-    ca8: 'Aceitamos cartões bancários (Visa, Mastercard, Amex), Apple Pay e Google Pay. Pagamento 100% seguro via Stripe.',
+    ca8: 'Aceitamos cartões bancários (Visa, Mastercard, American Express, CB). Apple Pay ou Google Pay só aparecem em dispositivos compatíveis. Pagamento seguro com Stripe.',
 
     no_results:  'Sem resultados',
     cta_eyebrow: 'Precisas de ajuda?',
@@ -311,11 +311,11 @@ window.ALYA_T_PT = {
   livraison: {
     eyebrow:    'Serviço ao cliente',
     title:      'O teu<br><em>Envio</em>',
-    sub:        'Envio Mondial Relay 72h gratuito a partir de 45€* de compra.',
+    sub:        'Envio Mondial Relay 48–72h gratuito a partir de 45 € de compra.',
     i1_title:   'Gratuito a partir de 45€',
-    i1_text:    'O envio Mondial Relay é gratuito a partir de 45€*. Abaixo deste valor, aplica-se uma taxa fixa.',
+    i1_text:    'O envio Mondial Relay é gratuito a partir de 45 €. Abaixo deste valor, aplicam-se custos consoante o peso.',
     i2_title:   'Envio rápido',
-    i2_text:    'As tuas encomendas são enviadas no mesmo dia ou no dia seguinte. Entrega em 48–72h via Mondial Relay.',
+    i2_text:    'As tuas encomendas são enviadas em 24–48 h úteis. Entrega em 48–72h via Mondial Relay.',
     i3_title:   'Pacote perdido?',
     i3_text:    'Se um pacote não for entregue em 10 dias, iniciamos uma investigação e reenvio ou reembolso total.',
     table_eyebrow: 'Tarifas de envio 2026',
@@ -324,7 +324,7 @@ window.ALYA_T_PT = {
     mr_desc:       'Entrega em ponto de recolha em 48–72h. Mais de 15.000 pontos de recolha em França.',
     colissimo_desc:'Entrega ao domicílio em 24–48h via La Poste.',
     intl_desc:     'Enviamos para a Europa e internacionalmente via Mondial Relay ou Colissimo.',
-    free_note:     'Envio Mondial Relay GRATUITO a partir de 45€*'
+    free_note:     'Envio Mondial Relay GRATUITO a partir de 45 €'
   },
 
   col_siwak: {
@@ -335,7 +335,7 @@ window.ALYA_T_PT = {
     stat2:         'Avaliação média',
     stat3:         'Natural & Bio',
     p1_name: 'Pack Siwak Completo',
-    p1_desc: 'Escova + 3 cabeças de recarga + dentifício. Inicie a higiene oral natural. Poupe 30%.',
+    p1_desc: 'Escova + 3 cabeças de recarga + dentifício. Inicie a higiene oral natural.',
     p2_name: 'Escova de Dentes Siwak Recarregável',
     p2_desc: 'Biológica & 100% natural, com 3 cabeças roscadas de substituição. Antibacteriana, branqueadora.',
     p3_name: 'Cabeças de Recarga Siwak',
@@ -363,7 +363,7 @@ window.ALYA_T_PT = {
     prod_eyebrow:  'Todos os produtos',
     prod_title:    'A coleção<br><em>Cetim</em>',
     p1_name: 'Pack 1 Ano Full Body',
-    p1_desc: 'Corpo + rosto. Pele suave durante todo o ano. Poupe 48% vs compra separada.',
+    p1_desc: 'Corpo + rosto. Pele suave durante todo o ano.',
     p2_name: 'Luva Esfoliante Corpo — Cetim',
     p2_desc: 'Esfoliação suave para o corpo. Hipoalergénica, todos os tipos de pele. Resultados visíveis desde a primeira utilização.',
     p3_name: 'Luva Esfoliante Rosto — Cetim',
@@ -383,7 +383,7 @@ window.ALYA_T_PT = {
   nos_packs: {
     eyebrow:       'Ofertas combinadas',
     title:         'Os Nossos<br><em>Packs</em>',
-    sub:           'O melhor da ALYA & CO. em pack para ti. Poupa até 50% e simplifica a tua rotina de beleza natural.',
+    sub:           'O melhor da ALYA & CO. em pack para ti.',
     packs_ey:      'Os nossos bestsellers',
     packs_title:   'Escolhe o teu<br><em>pack ideal</em>',
     p1_name: 'Pack 1 Ano Full Body',
@@ -542,43 +542,43 @@ window.ALYA_T_PT = {
       eyebrow: 'Coleção Siwak',
       title:   'Escova de dentes<br><em>Siwak Recarregável</em>',
       desc:    'A primeira escova de dentes recarregável 100% natural. Fabricada em madeira de Salvadora persica (Siwak), reconhecida pela OMS como superior a uma escova clássica. Inclui 3 cabeças biodegradáveis.',
-      bullets: ['Naturalmente antibacteriana', 'Branqueadora sem agentes químicos', 'Biodegradável', 'Adequada para toda a família', 'Envio Mondial Relay 72h']
+      bullets: ['Naturalmente antibacteriana', 'Branqueadora sem agentes químicos', 'Biodegradável', 'Adequada para toda a família', 'Envio Mondial Relay 48–72h']
     },
     'gant-corps': {
       eyebrow: 'Luvas Esfoliantes',
       title:   'Luva Esfoliante Corporal<br><em>Cetim</em>',
       desc:    'Luva esfoliante corporal em 100% cetim natural. Certificada OEKO TEX® Standard 100. Elimina suavemente as células mortas, descongestiona os poros.',
-      bullets: ['Cetim puro — suave para o teu cabelo', 'OEKO TEX® Standard 100', 'Adequada para todos os tipos de pele', 'Sem produtos químicos necessários', 'Dura 6 a 12 meses']
+      bullets: ['Seda de amoreira pura — a mais suave do mundo', 'Certificada OEKO TEX® Standard 100', '100% das células mortas eliminadas desde a 1.ª utilização', 'Hipoalergénica — todos os tipos de pele, incluindo sensível', 'Sem químicos — apenas água quente', 'Entrega Mondial Relay em 48–72h (ponto de recolha)']
     },
     'gant-visage': {
       eyebrow: 'Luvas Esfoliantes',
       title:   'Luva Esfoliante Facial<br><em>Cetim</em>',
       desc:    'Luva esfoliante facial em cetim ultra-fina. Certificada OEKO TEX® Standard 100. Especialmente concebida para a pele delicada do rosto.',
-      bullets: ['Seda de amoreira ultra-fina', 'OEKO TEX® Standard 100', 'Especial para o rosto', 'Adequada para pele sensível', 'Sem produtos químicos']
+      bullets: ['Seda de amoreira ultrassuave — especial rosto', 'Hipoalergénica — peles sensíveis e com acne', 'Certificada OEKO TEX® Standard 100', 'Eficaz contra acne e pontos negros', 'Sem químicos — apenas água morna', 'Entrega Mondial Relay em 48–72h (ponto de recolha)']
     },
     'pack-1an-full-body': {
       eyebrow: 'Os Nossos Packs',
       title:   'Pack 1 Ano<br><em>Full Body</em>',
       desc:    'A solução completa para uma pele perfeitamente suave o ano todo. Inclui 1 luva corporal + 1 luva facial em cetim pura, ambas certificadas OEKO TEX®.',
-      bullets: ['Luva corporal + luva facial', '100% cetim', 'Certificadas OEKO TEX®', '48% de poupança', 'Ideal como presente']
+      bullets: ['', 'Corpo + rosto — rotina de beleza completa', 'As 2 certificadas OEKO TEX® Standard 100', 'Resultados visíveis desde a 1.ª utilização', 'Entrega Mondial Relay em 48–72h (ponto de recolha)']
     },
     'pack-siwak-complet': {
       eyebrow: 'Os Nossos Packs',
       title:   'Pack Siwak<br><em>Completo</em>',
-      desc:    'O pack Siwak completo: escova recarregável + 3 cabeças + pasta em pó. Tudo para a tua higiene oral natural. 30% de poupança.',
-      bullets: ['Escova Siwak recarregável', '3 cabeças biodegradáveis', 'Pasta de dentes natural em pó', '30% de poupança', 'O kit inicial ideal']
+      desc:    'O pack Siwak completo: escova recarregável + 3 cabeças + pasta em pó. Tudo para a tua higiene oral natural.',
+      bullets: ['', 'Tudo incluído — ideal para começar com o Siwak', 'Presente natural e eco-responsável perfeito', 'Entrega Mondial Relay em 48–72h (ponto de recolha)']
     },
     'tetes-recharges': {
       eyebrow: 'Coleção Siwak',
       title:   'Cabeças de<br><em>Substituição Siwak</em>',
       desc:    'Pack de 3 cabeças biodegradáveis Siwak para a escova recarregável ALYA & CO. Zero plástico, 100% natural. Substitui a cada 4 a 6 semanas para uma higiene oral ótima.',
-      bullets: ['Madeira de Siwak 100% natural', 'Compatível com a escova ALYA & CO.', 'Biodegradável — zero plástico', 'Pack de 3 = 3 a 4 meses', 'Envio Mondial Relay 72h']
+      bullets: ['Madeira de Siwak 100% natural', 'Compatível com a escova ALYA & CO.', 'Biodegradável — zero plástico', 'Pack de 3 = 3 a 4 meses', 'Envio Mondial Relay 48–72h']
     },
     'dentifrice-siwak': {
       eyebrow: 'Coleção Siwak',
       title:   'Pasta de Dentes Siwak<br><em>em Pó</em>',
       desc:    'Pasta de dentes em pó de Siwak 100% natural. Sem flúor, sem SLS, sem aditivos artificiais. Remineraliza, branqueia e refresca o hálito de forma natural.',
-      bullets: ['100% ingredientes naturais', 'Sem flúor, sem SLS', 'Remineralizante e branqueador', 'Hálito fresco naturalmente', 'Envio Mondial Relay 72h']
+      bullets: ['100% ingredientes naturais', 'Sem flúor, sem SLS', 'Remineralizante e branqueador', 'Hálito fresco naturalmente', 'Envio Mondial Relay 48–72h']
     },
     'chouchou-soie': {
       eyebrow: 'Acessórios',
@@ -590,7 +590,7 @@ window.ALYA_T_PT = {
         'Reduz o frizz e a eletricidade estática',
         'Durável — resistente ao uso diário',
         'Elegante — acabamento premium cuidado',
-        'Entrega Mondial Relay 72h'
+        'Entrega Mondial Relay 48–72h'
       ]
     },
     'pack-tetes-x3': {
@@ -603,7 +603,7 @@ window.ALYA_T_PT = {
       eyebrow: 'Coleção Siwak',
       title:   'Pasta de Dentes<br><em>Pack 3 Meses</em>',
       desc:    'Fornecimento para 3 meses de pasta de dentes natural Siwak. Solução de recarga económica e eco-responsável. Sem químicos, sem aditivos artificiais.',
-      bullets: ['Fornecimento para 3 meses', '100% ingredientes naturais', 'Sem flúor, sem SLS', 'Embalagem eco-responsável', 'Poupança face à compra individual']
+      bullets: ['Fornecimento para 3 meses', '100% ingredientes naturais', 'Sem flúor, sem SLS', 'Embalagem eco-responsável', 'Entrega Mondial Relay em 48–72h']
     }
   },
 
@@ -640,7 +640,7 @@ window.ALYA_T_PT = {
     related: [
       ['Luva Esfoliante Facial — Seda de Amoreira', 'Ultra-suave, hipoalergénica. Certificada OEKO TEX®.'],
       ['Luva Esfoliante Corporal — Seda de Amoreira', '216 avaliações ★★★★★. A luva estrela da ALYA & CO.'],
-      ['Pack 1 Ano Full Body', 'Corpo + rosto. Poupa 48% vs. compra separada.']
+      ['Pack 1 Ano Full Body', 'Corpo + rosto.']
     ],
     nl_eyebrow: 'Junta-te à família',
     nl_title:   'Cuida de ti,<br><em>de forma natural.</em>',
@@ -686,7 +686,7 @@ window.ALYA_T_PT = {
       related: [
         ['Cabeças de substituição Siwak', 'Pack de 3 cabeças biodegradáveis. Compatíveis com a escova ALYA & CO.'],
         ['Dentífrico Siwak em pó', 'Bio, sem flúor, sem sulfatos. Branqueamento natural em 2 semanas.'],
-        ['Pack Siwak Completo', 'Escova + cabeças + dentífrico. Poupe 30 % vs compra separada.']
+        ['Pack Siwak Completo', 'Escova + cabeças + dentífrico.']
       ],
       nl_eyebrow: 'Junte-se à família',
       nl_title:   'Cuide de si,<br><em>naturalmente.</em>',
@@ -697,7 +697,7 @@ window.ALYA_T_PT = {
       reviews_title:   'Adotaram a rotina<br><em>natural</em>',
       upsell_badge: 'Melhor escolha', upsell_title: 'Pack Siwak Completo',
       upsell_desc: 'Escova + 3 cabeças + Pasta de dentes em pó',
-      upsell_saving: 'Poupa 9€ vs. compra separada', upsell_btn: 'Escolher o Pack Completo',
+      upsell_saving: '', upsell_btn: 'Escolher o Pack Completo',
       ba_before: 'Antes', ba_after: 'Depois',
       ba_section_eyebrow: 'Resultados comprovados',
       ba_section_title: 'O teu sorriso, <em>transformado</em>',
@@ -743,7 +743,7 @@ window.ALYA_T_PT = {
       related: [
         ['Escova de dentes Siwak recarregável', 'A escova compatível com estas cabeças. 3 cabeças incluídas.'],
         ['Dentífrico Siwak em pó', 'Bio, sem flúor, sem sulfatos. Branqueamento natural em 2 semanas.'],
-        ['Pack Siwak Completo', 'Escova + cabeças + dentífrico. Poupe 30 %.']
+        ['Pack Siwak Completo', 'Escova + cabeças + dentífrico.']
       ],
       nl_eyebrow: 'Junte-se à família',
       nl_title:   'Cuide de si,<br><em>naturalmente.</em>',
@@ -797,7 +797,7 @@ window.ALYA_T_PT = {
       related: [
         ['Escova de dentes Siwak recarregável', 'A escova perfeita para usar com este dentífrico bio.'],
         ['Cabeças de substituição Siwak', 'Pack de 3 cabeças biodegradáveis. Compatíveis com a escova ALYA & CO.'],
-        ['Pack Siwak Completo', 'Escova + cabeças + este dentífrico. Poupe 30 %.']
+        ['Pack Siwak Completo', 'Escova + cabeças + este dentífrico.']
       ],
       nl_eyebrow: 'Junte-se à família',
       nl_title:   'Cuide de si,<br><em>naturalmente.</em>',
@@ -852,7 +852,7 @@ window.ALYA_T_PT = {
       related_title:   'Complete a sua <em>rotina</em>',
       related: [
         ['Luva esfoliante facial — Seda de amoreira', 'Ultra-suave. Eficaz contra acne e pontos negros.'],
-        ['Pack 1 ano Full Body', 'Corpo + rosto. Poupe 50 % vs compra separada.'],
+        ['Pack 1 ano Full Body', 'Corpo + rosto.'],
         ['Elástico de seda — Fixação perfeita', 'Seda de amoreira. Protege o seu cabelo, sem quebra nem nós.']
       ],
       nl_eyebrow: 'Junte-se à família',
@@ -864,7 +864,7 @@ window.ALYA_T_PT = {
       reviews_title:   'Uma pele<br><em>transformada</em>',
       upsell_badge: 'Melhor escolha', upsell_title: 'Pack 1 Ano Full Body',
       upsell_desc: 'Luva corporal + Luva facial — rotina completa',
-      upsell_saving: 'Poupa 48% vs. compra separada', upsell_btn: 'Escolher o Pack 1 Ano',
+      upsell_saving: '', upsell_btn: 'Escolher o Pack 1 Ano',
       ba_before: 'Antes', ba_after: 'Depois',
       ba_section_eyebrow: 'Resultados comprovados',
       ba_section_title: 'A tua pele, <em>transformada</em>',
@@ -911,7 +911,7 @@ window.ALYA_T_PT = {
       related_title:   'Complete a sua <em>rotina</em>',
       related: [
         ['Luva esfoliante corporal — Seda de amoreira', '216 avaliações ★★★★★. Resultados visíveis desde a primeira utilização.'],
-        ['Pack 1 ano Full Body', 'Corpo + rosto num único pack. Poupe 50 %.'],
+        ['Pack 1 ano Full Body', 'Corpo + rosto num único pack.'],
         ['Elástico de seda — Fixação perfeita', 'Seda de amoreira. Protege o seu cabelo, sem quebra.']
       ],
       nl_eyebrow: 'Junte-se à família',
@@ -948,7 +948,7 @@ window.ALYA_T_PT = {
         ['Luva corporal',    '100 % seda de amoreira natural'],
         ['Luva facial',      '100 % seda de amoreira natural'],
         ['Certificação',     'OEKO TEX® Standard 100'],
-        ['Poupança',         '48 % vs compra separada'],
+        ['Poupança',         ''],
         ['Uso',              'Corpo e rosto'],
         ['Tipo de pele',     'Todos, incluindo sensível'],
         ['Eficácia',         'Células mortas, pontos negros, poros entupidos, pelos encravados, acne, etc.'],
@@ -970,7 +970,7 @@ window.ALYA_T_PT = {
       related: [
         ['Luva esfoliante corporal — Seda de amoreira', '216 avaliações ★★★★★. A luva estrela da ALYA & CO.'],
         ['Luva esfoliante facial — Seda de amoreira', 'Ultra-suave para o rosto. Anti-acne natural.'],
-        ['Pack Siwak Completo', 'Escova + cabeças + dentífrico. Poupe 30 %.']
+        ['Pack Siwak Completo', 'Escova + cabeças + dentífrico.']
       ],
       nl_eyebrow: 'Junte-se à família',
       nl_title:   'Cuide de si,<br><em>naturalmente.</em>',
@@ -982,8 +982,8 @@ window.ALYA_T_PT = {
       ba_intro: 'Desliza para revelar a diferença',
       pack_contents_title: 'Conteúdo do pack',
       pack_items: [
-        ['1 × Luva Esfoliante Corporal — Seda de Amoreira', 'Valor: 21,59€ (preço normal 35,99€)'],
-        ['1 × Luva Esfoliante Facial — Seda de Amoreira', 'Valor: 13,19€ (preço normal 21,99€)']
+        ['1 × Luva Esfoliante Corporal — Seda de Amoreira', ''],
+        ['1 × Luva Esfoliante Facial — Seda de Amoreira', '']
       ],
       ba_before: 'Antes', ba_after: 'Depois',
       ba_section_eyebrow: 'Resultados comprovados',
@@ -1012,7 +1012,7 @@ window.ALYA_T_PT = {
         ['Escova',           '1 cabo Siwak + 3 cabeças incluídas'],
         ['Cabeças extra',    '3 cabeças de substituição biodegradáveis'],
         ['Dentífrico',       '50 g de pó Siwak bio'],
-        ['Poupança',         '30 % vs compra separada'],
+        ['Poupança',         ''],
         ['Duração estimada', 'Mais de 12 meses'],
         ['Embalagem',        'Pronto a oferecer']
       ],
@@ -1030,7 +1030,7 @@ window.ALYA_T_PT = {
       related: [
         ['Luva esfoliante corporal — Seda de amoreira', 'Certificada OEKO TEX®. Resultados visíveis desde a primeira utilização.'],
         ['Luva esfoliante facial — Seda de amoreira', 'Ultra-suave para o rosto. Eficaz contra acne e pontos negros.'],
-        ['Pack 1 ano Full Body', 'Corpo + rosto. Poupe 50 % vs compra separada.']
+        ['Pack 1 ano Full Body', 'Corpo + rosto.']
       ],
       nl_eyebrow: 'Junte-se à família',
       nl_title:   'Cuide de si,<br><em>naturalmente.</em>',
@@ -1052,9 +1052,9 @@ window.ALYA_T_PT = {
       ],
       pack_contents_title: 'Conteúdo do pack',
       pack_items: [
-        ['1 × Escova de Dentes Siwak Recarregável', 'Valor: 12,99€'],
-        ['3 × Cabeças de Substituição Siwak adicionais', 'Valor: 6,99€'],
-        ['1 × Pasta de Dentes Siwak em Pó', 'Valor: 5,99€']
+        ['1 × Escova de Dentes Siwak Recarregável', ''],
+        ['3 × Cabeças de Substituição Siwak adicionais', ''],
+        ['1 × Pasta de Dentes Siwak em Pó', '']
       ]
     },
     'pack-tetes-x3': {
@@ -1074,7 +1074,7 @@ window.ALYA_T_PT = {
         ['Fixação',          'Aparafusável — compatível ALYA & CO.'],
         ['Certificação',     '100 % natural · Bio'],
         ['Duração estimada', 'Mais de 18 meses'],
-        ['Poupança',         '33 % vs compra unitária']
+        ['Poupança',         '']
       ],
       faq_eyebrow: 'As suas perguntas',
       faq_title:   'Perguntas <em>frequentes</em>',
@@ -1090,7 +1090,7 @@ window.ALYA_T_PT = {
       related: [
         ['Escova de dentes Siwak recarregável', 'O cabo icónico reutilizável. Compatível com todas as nossas cabeças.'],
         ['Dentífrico Siwak em pó', 'Bio, sem flúor, sem sulfatos. Branqueamento natural visível em 2 semanas.'],
-        ['Pack Siwak Completo', 'Escova + 3 cabeças + dentífrico. O kit ideal para começar. −30 %.']
+        ['Pack Siwak Completo', 'Escova + 3 cabeças + dentífrico. O kit ideal para começar.']
       ],
       nl_eyebrow: 'Junte-se à família',
       nl_title:   'Cuide de si,<br><em>naturalmente.</em>',
@@ -1101,7 +1101,7 @@ window.ALYA_T_PT = {
       reviews_title:   'Sempre<br><em>bem abastecidos</em>',
       pack_contents_title: 'Conteúdo do pack',
       pack_items: [
-        ['3 × caixas de 6 cabeças Siwak bio', '= 18 cabeças · Valor: 26,99€'],
+        ['3 × caixas de 6 cabeças Siwak bio', '= 18 cabeças'],
         ['100% natural · Biodegradável · De parafuso', 'Compatível com a escova Siwak recarregável ALYA & CO.']
       ]
     },
@@ -1113,7 +1113,7 @@ window.ALYA_T_PT = {
       desc_paragraphs: [
         'O Pack Dentífrico Siwak em Pó 3 meses oferece-lhe uma reserva completa para nunca ficar sem o seu produto favorito. Formulado em madeira de Arak (Salvadora persica), age naturalmente no branqueamento dos dentes, nas bactérias e na saúde das gengivas.',
         'Sem os ingredientes controversos das pastas de dentes convencionais: sem flúor, sem SLS, sem parabenos, sem triclosan. Apenas o poder da natureza num pó fino para uso diário.',
-        'Com stock para 3 meses, beneficia de uma tarifa vantajosa de −33 % em relação à compra unitária. Um gesto económico e ecológico.'
+        'Um gesto económico e ecológico.'
       ],
       specs_title: 'Características',
       specs: [
@@ -1122,7 +1122,7 @@ window.ALYA_T_PT = {
         ['Fórmula',          'Pó de madeira de Arak bio'],
         ['Sem',              'Flúor · SLS · Parabenos'],
         ['Resultado',        'Branqueamento visível em 2 semanas'],
-        ['Poupança',         '33 % vs compra unitária']
+        ['Poupança',         '']
       ],
       faq_eyebrow: 'As suas perguntas',
       faq_title:   'Perguntas <em>frequentes</em>',
@@ -1138,7 +1138,7 @@ window.ALYA_T_PT = {
       related: [
         ['Escova de dentes Siwak recarregável', 'O cabo icónico reutilizável. Compatível com todas as nossas cabeças.'],
         ['Cabeças de substituição Siwak Bio', 'Biodegradáveis, 100 % natural. Para aparafusar na escova recarregável.'],
-        ['Pack Siwak Completo', 'Escova + 3 cabeças + dentífrico. O kit ideal para começar. −30 %.']
+        ['Pack Siwak Completo', 'Escova + 3 cabeças + dentífrico. O kit ideal para começar.']
       ],
       nl_eyebrow: 'Junte-se à família',
       nl_title:   'Cuide de si,<br><em>naturalmente.</em>',
@@ -1149,7 +1149,7 @@ window.ALYA_T_PT = {
       reviews_title:   'Três meses<br><em>de sorrisos naturais</em>',
       pack_contents_title: 'Conteúdo do pack',
       pack_items: [
-        ['3 × frascos de pasta de dentes Siwak em pó bio', '= 3 meses de uso · Valor: 23,99€'],
+        ['3 × frascos de pasta de dentes Siwak em pó bio', '= 3 meses de uso'],
         ['Sem flúor · Sem SLS · Sem parabenos', '100% natural · Bio · Branqueamento visível em 2 semanas']
       ]
     }

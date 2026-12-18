@@ -6,7 +6,7 @@ window.ALYA_T_IT = {
   _lang: 'it',
 
   announce: [
-    'Spedizione Mondial Relay 72h gratuita da 45€*',
+    'Spedizione Mondial Relay gratuita in punto di ritiro da 45 € (FR, BE, LU, DE, NL)',
     '100% Naturale · Biologico · Ecologico',
     'Certificato OEKO TEX® Standard 100',
     'Oltre 1500 recensioni ★ 4,8/5'
@@ -84,7 +84,7 @@ window.ALYA_T_IT = {
     gants_title: 'Guanti<br><em>Esfolianti</em>',
     gants_sub:   'Seta di gelso — semplicemente la migliore seta al mondo. Naturale, morbida, ipoallergenica.',
     gants_p1_name:'Pack 1 Anno Full Body',
-    gants_p1_desc:'Corpo + viso. Pelle morbida tutto l\'anno. Risparmia vs. acquisto separato.',
+    gants_p1_desc:'Corpo + viso. Pelle morbida tutto l\'anno. Risparmia vs.',
     gants_p2_name:'Guanto Esfoliante Corpo — Raso',
     gants_p2_desc:'Esfoliazione delicata per il corpo. Ipoallergenico, tutti i tipi di pelle. Risultati visibili dal primo utilizzo.',
     gants_p3_name:'Guanto Esfoliante Viso — Raso',
@@ -106,8 +106,8 @@ window.ALYA_T_IT = {
     val2_text:   'Zero plastica inutile, testine biodegradabili, guanti senza prodotto chimico. Prendersi cura di sé senza danneggiare il pianeta.',
     val3_title:  'Certificato OEKO TEX®',
     val3_text:   'I nostri guanti sono certificati OEKO TEX® Standard 100 — nessuna sostanza tossica nella produzione. Una garanzia di qualità e sicurezza.',
-    val4_title:  'Consegna 72h Gratuita',
-    val4_text:   'Consegna Mondial Relay 72h gratuita da €45* di acquisto. Tutti i nostri prodotti sono in stock in Francia, pronti per essere spediti immediatamente.',
+    val4_title:  'Consegna 48–72h Gratuita',
+    val4_text:   'Consegna Mondial Relay 48–72h gratuita da €45 di acquisto. Tutti i nostri prodotti sono in stock in Francia, pronti per essere spediti immediatamente.',
 
     test_ey:     'Recensioni clienti',
     test_title:  'Si fidano <em>di noi</em>',
@@ -186,13 +186,13 @@ window.ALYA_T_IT = {
     a12: 'Il guanto è 100% naturale e privo di prodotti chimici. Si prega di consultare il medico prima dell\'uso.',
 
     q13: 'La spedizione è gratuita?',
-    a13: 'Sì! <strong>La spedizione Mondial Relay è gratuita per qualsiasi ordine da 45€*</strong> (Francia, Belgio, Lussemburgo, Germania & Paesi Bassi).',
+    a13: 'Sì! <strong>La spedizione Mondial Relay è gratuita per qualsiasi ordine da 45 €</strong> (Francia, Belgio, Lussemburgo, Germania & Paesi Bassi).',
 
     q14: 'Quando viene spedito il mio ordine?',
-    a14: 'Gli ordini effettuati <strong>prima delle 14h</strong> vengono spediti lo stesso giorno (dal lunedì al venerdì). Riceverai un\'email di conferma con il numero di tracciamento.',
+    a14: 'Il tuo ordine viene spedito entro <strong>24–48 ore lavorative</strong> (dal lunedì al venerdì) dopo la conferma del pagamento. Riceverai un\'email di conferma con il numero di tracciamento.',
 
     q15: 'Qual è il tempo di consegna?',
-    a15: '<strong>Mondial Relay:</strong> 2-5 giorni lavorativi. <strong>Colissimo:</strong> 2-3 giorni lavorativi.',
+    a15: 'Spediamo entro <strong>24–48 ore lavorative</strong>. Poi: <strong>Mondial Relay:</strong> 48–72 ore lavorative in punto di ritiro. <strong>Colissimo:</strong> 24–48 ore lavorative a domicilio.',
 
     q16: 'Posso modificare o annullare il mio ordine?',
     a16: 'Puoi modificare o annullare l\'ordine <strong>prima della spedizione</strong>, contattandoci rapidamente all\'indirizzo <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
@@ -204,13 +204,13 @@ window.ALYA_T_IT = {
     a18: 'Sì, assolutamente. Tutti i pagamenti vengono elaborati tramite <strong>Stripe</strong>. Le transazioni sono crittografate in SSL/TLS. I tuoi dati bancari non vengono mai memorizzati sui nostri server.',
 
     q19: 'Quali metodi di pagamento accettate?',
-    a19: 'Accettiamo tutte le <strong>carte bancarie</strong> (Visa, Mastercard, American Express), oltre ad <strong>Apple Pay e Google Pay</strong>. Il pagamento è elaborato in modo 100% sicuro tramite Stripe.',
+    a19: 'Accettiamo <strong>carte bancarie</strong>: Visa, Mastercard, American Express e CB. Al pagamento, <strong>Apple Pay o Google Pay</strong> compaiono solo se dispositivo e browser li supportano. Pagamento sicuro con Stripe.',
 
     cq1: 'Quali sono i tempi di consegna?',
-    ca1: 'La consegna standard via Mondial Relay richiede 3-5 giorni lavorativi. La consegna express a domicilio (Colissimo) richiede 2-3 giorni lavorativi.',
+    ca1: 'Spediamo entro 24–48 ore lavorative dalla Francia. Poi Mondial Relay consegna in punto di ritiro in 48–72 ore lavorative, Colissimo a domicilio in 24–48 ore lavorative.',
 
     cq2: 'La spedizione è davvero gratuita?',
-    ca2: 'Sì! La spedizione Mondial Relay è gratuita da 45€* (FR, BE, LU, DE & NL). Al di sotto, si applica una tariffa fissa di 3,90€.',
+    ca2: 'Sì, da 45 € la spedizione Mondial Relay in punto di ritiro è gratuita (FR, BE, LU, DE e NL). Al di sotto, da 4,15 € in base al peso. La consegna a domicilio Colissimo parte da 6,30 € e non è mai gratuita, qualunque sia l\'importo.',
 
     cq3: 'Posso restituire un prodotto?',
     ca3: 'I nostri prodotti sono articoli di igiene personale. Non possono essere restituiti né rimborsati.',
@@ -228,7 +228,7 @@ window.ALYA_T_IT = {
     ca7: 'Una testina di ricambio Siwak dura in media 4-6 settimane con uso quotidiano.',
 
     cq8: 'Posso pagare a rate?',
-    ca8: 'Accettiamo carte bancarie (Visa, Mastercard, Amex), Apple Pay e Google Pay. Pagamento 100% sicuro tramite Stripe.',
+    ca8: 'Accettiamo carte bancarie (Visa, Mastercard, American Express, CB). Apple Pay o Google Pay compaiono solo su dispositivi compatibili. Pagamento sicuro con Stripe.',
 
     no_results:  'Nessun risultato trovato',
     cta_eyebrow: 'Hai bisogno di aiuto?',
@@ -311,11 +311,11 @@ window.ALYA_T_IT = {
   livraison: {
     eyebrow:    'Servizio clienti',
     title:      'La tua<br><em>Spedizione</em>',
-    sub:        'Spedizione Mondial Relay 72h gratuita da 45€* di acquisto.',
+    sub:        'Spedizione Mondial Relay 48–72h gratuita da 45 € di acquisto.',
     i1_title:   'Gratuita da 45€',
-    i1_text:    'La spedizione Mondial Relay è gratuita da 45€*. Al di sotto, si applica una tariffa fissa.',
+    i1_text:    'La spedizione Mondial Relay è gratuita da 45 €. Al di sotto, si applicano costi in base al peso.',
     i2_title:   'Spedizione rapida',
-    i2_text:    'I tuoi ordini vengono spediti lo stesso giorno o il giorno seguente. Consegna in 48–72h via Mondial Relay.',
+    i2_text:    'I tuoi ordini vengono spediti entro 24–48 ore lavorative. Consegna in 48–72h via Mondial Relay.',
     i3_title:   'Pacco perso?',
     i3_text:    'Se un pacco non viene consegnato entro 10 giorni, avviamo un\'indagine e rispediamo o rimborsiamo completamente.',
     table_eyebrow: 'Tariffe di spedizione 2026',
@@ -324,7 +324,7 @@ window.ALYA_T_IT = {
     mr_desc:       'Consegna in punto di ritiro in 48–72h. Oltre 15.000 punti di ritiro in Francia.',
     colissimo_desc:'Consegna a domicilio in 24–48h tramite La Poste.',
     intl_desc:     'Consegniamo in Europa e a livello internazionale tramite Mondial Relay o Colissimo.',
-    free_note:     'Spedizione Mondial Relay GRATUITA da 45€*'
+    free_note:     'Spedizione Mondial Relay GRATUITA da 45 €'
   },
 
   col_siwak: {
@@ -335,7 +335,7 @@ window.ALYA_T_IT = {
     stat2:         'Valutazione media',
     stat3:         'Naturale & Bio',
     p1_name: 'Pack Siwak Completo',
-    p1_desc: 'Spazzolino + 3 testine di ricambio + dentifricio. Inizia l\'igiene orale naturale. Risparmia 30%.',
+    p1_desc: 'Spazzolino + 3 testine di ricambio + dentifricio. Inizia l\'igiene orale naturale.',
     p2_name: 'Spazzolino Siwak Ricaricabile',
     p2_desc: 'Biologico & 100% naturale, con 3 testine avvitabili di ricambio. Antibatterico, sbiancante.',
     p3_name: 'Testine di Ricambio Siwak',
@@ -363,7 +363,7 @@ window.ALYA_T_IT = {
     prod_eyebrow:  'Tutti i prodotti',
     prod_title:    'La collezione<br><em>Raso</em>',
     p1_name: 'Pack 1 Anno Full Body',
-    p1_desc: 'Corpo + viso. Pelle morbida tutto l\'anno. Risparmia 48% rispetto all\'acquisto separato.',
+    p1_desc: 'Corpo + viso. Pelle morbida tutto l\'anno.',
     p2_name: 'Guanto Esfoliante Corpo — Raso',
     p2_desc: 'Esfoliazione delicata per il corpo. Ipoallergenico, tutti i tipi di pelle. Risultati visibili dal primo utilizzo.',
     p3_name: 'Guanto Esfoliante Viso — Raso',
@@ -383,7 +383,7 @@ window.ALYA_T_IT = {
   nos_packs: {
     eyebrow:       'Offerte bundle',
     title:         'I Nostri<br><em>Pack</em>',
-    sub:           'Il meglio di ALYA & CO. in bundle per te. Risparmia fino al 50% e semplifica la tua routine di bellezza naturale.',
+    sub:           'Il meglio di ALYA & CO. in bundle per te.',
     packs_ey:      'I nostri bestseller',
     packs_title:   'Scegli il tuo<br><em>pack ideale</em>',
     p1_name: 'Pack 1 Anno Full Body',
@@ -542,43 +542,43 @@ window.ALYA_T_IT = {
       eyebrow: 'Collezione Siwak',
       title:   'Spazzolino da denti<br><em>Siwak Ricaricabile</em>',
       desc:    'Il primo spazzolino ricaricabile 100% naturale. Realizzato in legno di Salvadora persica (Siwak), riconosciuto dall\'OMS come superiore a uno spazzolino classico. Include 3 testine biodegradabili.',
-      bullets: ['Naturalmente antibatterico', 'Sbiancante senza agenti chimici', 'Biodegradabile', 'Adatto a tutta la famiglia', 'Spedizione Mondial Relay 72h']
+      bullets: ['Naturalmente antibatterico', 'Sbiancante senza agenti chimici', 'Biodegradabile', 'Adatto a tutta la famiglia', 'Spedizione Mondial Relay 48–72h']
     },
     'gant-corps': {
       eyebrow: 'Guanti Esfolianti',
       title:   'Guanto Esfoliante Corpo<br><em>Raso</em>',
       desc:    'Guanto esfoliante corpo in 100% raso naturale. Certificato OEKO TEX® Standard 100. Elimina delicatamente le cellule morte, libera i pori.',
-      bullets: ['Raso puro — morbido per i tuoi capelli', 'OEKO TEX® Standard 100', 'Adatto a tutti i tipi di pelle', 'Nessun prodotto chimico necessario', 'Dura 6-12 mesi']
+      bullets: ['Pura seta di gelso — la più morbida al mondo', 'Certificato OEKO TEX® Standard 100', '100% delle cellule morte eliminate dal 1° utilizzo', 'Ipoallergenico — tutti i tipi di pelle, anche sensibile', 'Senza prodotti chimici — solo acqua calda', 'Consegna Mondial Relay in 48–72h (punto di ritiro)']
     },
     'gant-visage': {
       eyebrow: 'Guanti Esfolianti',
       title:   'Guanto Esfoliante Viso<br><em>Raso</em>',
       desc:    'Guanto esfoliante viso in raso ultra-fine. Certificato OEKO TEX® Standard 100. Appositamente progettato per la pelle delicata del viso.',
-      bullets: ['Seta di gelso ultra-fine', 'OEKO TEX® Standard 100', 'Speciale per il viso', 'Adatto a pelle sensibile', 'Nessun prodotto chimico']
+      bullets: ['Seta di gelso ultra morbida — speciale viso', 'Ipoallergenico — pelli sensibili e acneiche', 'Certificato OEKO TEX® Standard 100', 'Efficace contro acne e punti neri', 'Senza prodotti chimici — solo acqua tiepida', 'Consegna Mondial Relay in 48–72h (punto di ritiro)']
     },
     'pack-1an-full-body': {
       eyebrow: 'I Nostri Pack',
       title:   'Pack 1 Anno<br><em>Full Body</em>',
       desc:    'La soluzione completa per una pelle perfettamente morbida tutto l\'anno. Include 1 guanto corpo + 1 guanto viso in pura raso, entrambi certificati OEKO TEX®.',
-      bullets: ['Guanto corpo + guanto viso', '100% raso', 'Certificato OEKO TEX®', '48% di risparmio', 'Ideale come regalo']
+      bullets: ['', 'Corpo + viso — routine di bellezza completa', 'Entrambi certificati OEKO TEX® Standard 100', 'Risultati visibili dal 1° utilizzo', 'Consegna Mondial Relay in 48–72h (punto di ritiro)']
     },
     'pack-siwak-complet': {
       eyebrow: 'I Nostri Pack',
       title:   'Pack Siwak<br><em>Completo</em>',
-      desc:    'Il pack Siwak completo: spazzolino ricaricabile + 3 testine + dentifricio in polvere. Tutto per la tua igiene orale naturale. 30% di risparmio.',
-      bullets: ['Spazzolino Siwak ricaricabile', '3 testine biodegradabili', 'Dentifricio naturale in polvere', '30% di risparmio', 'Il kit di avvio ideale']
+      desc:    'Il pack Siwak completo: spazzolino ricaricabile + 3 testine + dentifricio in polvere. Tutto per la tua igiene orale naturale.',
+      bullets: ['', 'Tutto incluso — ideale per iniziare con il Siwak', 'Regalo naturale ed ecoresponsabile perfetto', 'Consegna Mondial Relay in 48–72h (punto di ritiro)']
     },
     'tetes-recharges': {
       eyebrow: 'Collezione Siwak',
       title:   'Testine di<br><em>Ricambio Siwak</em>',
       desc:    'Pack di 3 testine biodegradabili Siwak per lo spazzolino ricaricabile ALYA & CO. Zero plastica, 100% naturale. Cambia ogni 4-6 settimane per un\'igiene orale ottimale.',
-      bullets: ['Legno di Siwak 100% naturale', 'Compatibile con lo spazzolino ALYA & CO.', 'Biodegradabile — zero plastica', 'Pack di 3 = 3-4 mesi di fornitura', 'Consegna Mondial Relay 72h']
+      bullets: ['Legno di Siwak 100% naturale', 'Compatibile con lo spazzolino ALYA & CO.', 'Biodegradabile — zero plastica', 'Pack di 3 = 3-4 mesi di fornitura', 'Consegna Mondial Relay 48–72h']
     },
     'dentifrice-siwak': {
       eyebrow: 'Collezione Siwak',
       title:   'Dentifricio Siwak<br><em>in Polvere</em>',
       desc:    'Dentifricio in polvere di Siwak 100% naturale. Senza fluoro, senza SLS, senza additivi artificiali. Rimineralizza, sbianca e rinfresca l\'alito in modo naturale.',
-      bullets: ['100% ingredienti naturali', 'Senza fluoro, senza SLS', 'Rimineralizzante e sbiancante', 'Alito fresco naturalmente', 'Consegna Mondial Relay 72h']
+      bullets: ['100% ingredienti naturali', 'Senza fluoro, senza SLS', 'Rimineralizzante e sbiancante', 'Alito fresco naturalmente', 'Consegna Mondial Relay 48–72h']
     },
     'chouchou-soie': {
       eyebrow: 'Accessori',
@@ -590,7 +590,7 @@ window.ALYA_T_IT = {
         'Riduce il crespo e l\'elettricità statica',
         'Durevole — resistente all\'uso quotidiano',
         'Elegante — finitura premium curata',
-        'Consegna Mondial Relay 72h'
+        'Consegna Mondial Relay 48–72h'
       ]
     },
     'pack-tetes-x3': {
@@ -603,7 +603,7 @@ window.ALYA_T_IT = {
       eyebrow: 'Collezione Siwak',
       title:   'Dentifricio<br><em>Pack 3 Mesi</em>',
       desc:    'Fornitura per 3 mesi di dentifricio naturale Siwak. Soluzione di ricarica economica ed eco-responsabile. Senza prodotti chimici, senza additivi artificiali.',
-      bullets: ['Fornitura per 3 mesi', '100% ingredienti naturali', 'Senza fluoro, senza SLS', 'Confezione eco-responsabile', 'Risparmio rispetto all\'acquisto singolo']
+      bullets: ['Fornitura per 3 mesi', '100% ingredienti naturali', 'Senza fluoro, senza SLS', 'Confezione eco-responsabile', 'Consegna Mondial Relay in 48–72h']
     }
   },
 
@@ -640,7 +640,7 @@ window.ALYA_T_IT = {
     related: [
       ['Guanto Esfoliante Viso — Seta di Gelso', 'Ultra-delicato, ipoallergenico. Certificato OEKO TEX®.'],
       ['Guanto Esfoliante Corpo — Seta di Gelso', '216 recensioni ★★★★★. Il guanto star di ALYA & CO.'],
-      ['Pack 1 Anno Full Body', 'Corpo + viso. Risparmia 48% vs. acquisto separato.']
+      ['Pack 1 Anno Full Body', 'Corpo + viso.']
     ],
     nl_eyebrow: 'Unisciti alla famiglia',
     nl_title:   'Prenditi cura di te,<br><em>in modo naturale.</em>',
@@ -686,7 +686,7 @@ window.ALYA_T_IT = {
       related: [
         ['Testine di ricambio Siwak', 'Confezione da 3 testine biodegradabili. Compatibili con lo spazzolino ALYA & CO.'],
         ['Dentifricio Siwak in polvere', 'Bio, senza fluoro, senza solfati. Sbiancamento naturale in 2 settimane.'],
-        ['Kit Siwak Completo', 'Spazzolino + testine + dentifricio. Risparmiate il 30 % vs acquisto separato.']
+        ['Kit Siwak Completo', 'Spazzolino + testine + dentifricio.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
       nl_title:   'Prenditi cura di te,<br><em>naturalmente.</em>',
@@ -697,7 +697,7 @@ window.ALYA_T_IT = {
       reviews_title:   'Hanno adottato<br><em>la routine naturale</em>',
       upsell_badge: 'Scelta migliore', upsell_title: 'Pack Siwak Completo',
       upsell_desc: 'Spazzolino + 3 testine + Dentifricio in polvere',
-      upsell_saving: 'Risparmia 9€ vs. acquisto separato', upsell_btn: 'Scegliere il Pack Completo',
+      upsell_saving: '', upsell_btn: 'Scegliere il Pack Completo',
       ba_before: 'Prima', ba_after: 'Dopo',
       ba_section_eyebrow: 'Risultati provati',
       ba_section_title: 'Il tuo sorriso, <em>trasformato</em>',
@@ -743,7 +743,7 @@ window.ALYA_T_IT = {
       related: [
         ['Spazzolino Siwak ricaricabile', 'Lo spazzolino compatibile con queste testine. 3 testine incluse.'],
         ['Dentifricio Siwak in polvere', 'Bio, senza fluoro, senza solfati. Sbiancamento naturale in 2 settimane.'],
-        ['Kit Siwak Completo', 'Spazzolino + testine + dentifricio. Risparmiate il 30 %.']
+        ['Kit Siwak Completo', 'Spazzolino + testine + dentifricio.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
       nl_title:   'Prenditi cura di te,<br><em>naturalmente.</em>',
@@ -797,7 +797,7 @@ window.ALYA_T_IT = {
       related: [
         ['Spazzolino Siwak ricaricabile', 'Lo spazzolino perfetto da usare con questo dentifricio bio.'],
         ['Testine di ricambio Siwak', 'Confezione da 3 testine biodegradabili. Compatibili con lo spazzolino ALYA & CO.'],
-        ['Kit Siwak Completo', 'Spazzolino + testine + questo dentifricio. Risparmiate il 30 %.']
+        ['Kit Siwak Completo', 'Spazzolino + testine + questo dentifricio.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
       nl_title:   'Prenditi cura di te,<br><em>naturalmente.</em>',
@@ -852,7 +852,7 @@ window.ALYA_T_IT = {
       related_title:   'Completate la vostra <em>routine</em>',
       related: [
         ['Guanto esfoliante viso — Seta di gelso', 'Ultra-delicato. Efficace contro acne e punti neri.'],
-        ['Pack 1 anno Full Body', 'Corpo + viso. Risparmiate il 50 % vs acquisto separato.'],
+        ['Pack 1 anno Full Body', 'Corpo + viso.'],
         ['Elastico in seta — Tenuta perfetta', 'Seta di gelso. Protegge i capelli, niente rotture o nodi.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
@@ -864,7 +864,7 @@ window.ALYA_T_IT = {
       reviews_title:   'Una pelle<br><em>trasformata</em>',
       upsell_badge: 'Scelta migliore', upsell_title: 'Pack 1 Anno Full Body',
       upsell_desc: 'Guanto corpo + Guanto viso — routine completa',
-      upsell_saving: 'Risparmia 48% vs. acquisto separato', upsell_btn: 'Scegliere il Pack 1 Anno',
+      upsell_saving: '', upsell_btn: 'Scegliere il Pack 1 Anno',
       ba_before: 'Prima', ba_after: 'Dopo',
       ba_section_eyebrow: 'Risultati provati',
       ba_section_title: 'La tua pelle, <em>trasformata</em>',
@@ -911,7 +911,7 @@ window.ALYA_T_IT = {
       related_title:   'Completate la vostra <em>routine</em>',
       related: [
         ['Guanto esfoliante corpo — Seta di gelso', '216 recensioni ★★★★★. Risultati visibili dal primo utilizzo.'],
-        ['Pack 1 anno Full Body', 'Corpo + viso in un unico pack. Risparmiate il 50 %.'],
+        ['Pack 1 anno Full Body', 'Corpo + viso in un unico pack.'],
         ['Elastico in seta — Tenuta perfetta', 'Seta di gelso. Protegge i capelli, niente rotture.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
@@ -948,7 +948,7 @@ window.ALYA_T_IT = {
         ['Guanto corpo',    '100 % seta di gelso naturale'],
         ['Guanto viso',     '100 % seta di gelso naturale'],
         ['Certificazione',  'OEKO TEX® Standard 100'],
-        ['Risparmio',       '48 % vs acquisto separato'],
+        ['Risparmio',       ''],
         ['Utilizzo',        'Corpo e viso'],
         ['Tipo di pelle',   'Tutti, inclusa la sensibile'],
         ['Efficacia',       'Cellule morte, punti neri, pori ostruiti, peli incarniti, acne, ecc.'],
@@ -970,7 +970,7 @@ window.ALYA_T_IT = {
       related: [
         ['Guanto esfoliante corpo — Seta di gelso', '216 recensioni ★★★★★. Il guanto star di ALYA & CO.'],
         ['Guanto esfoliante viso — Seta di gelso', 'Ultra-delicato per il viso. Naturalmente anti-acne.'],
-        ['Kit Siwak Completo', 'Spazzolino + testine + dentifricio. Risparmiate il 30 %.']
+        ['Kit Siwak Completo', 'Spazzolino + testine + dentifricio.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
       nl_title:   'Prenditi cura di te,<br><em>naturalmente.</em>',
@@ -982,8 +982,8 @@ window.ALYA_T_IT = {
       ba_intro: 'Scorri per rivelare la differenza',
       pack_contents_title: 'Contenuto del pack',
       pack_items: [
-        ['1 x Guanto Esfoliante Corpo - Seta di Gelso', 'Valore: 21,59EUR (prezzo normale 35,99EUR)'],
-        ['1 x Guanto Esfoliante Viso - Seta di Gelso', 'Valore: 13,19EUR (prezzo normale 21,99EUR)']
+        ['1 x Guanto Esfoliante Corpo - Seta di Gelso', ''],
+        ['1 x Guanto Esfoliante Viso - Seta di Gelso', '']
       ],
       ba_before: 'Prima', ba_after: 'Dopo',
       ba_section_eyebrow: 'Risultati provati',
@@ -1012,7 +1012,7 @@ window.ALYA_T_IT = {
         ['Spazzolino',       '1 manico Siwak + 3 testine incluse'],
         ['Testine extra',    '3 testine di ricambio biodegradabili'],
         ['Dentifricio',      '50 g di polvere Siwak bio'],
-        ['Risparmio',        '30 % vs acquisto separato'],
+        ['Risparmio',        ''],
         ['Durata stimata',   'Oltre 12 mesi'],
         ['Confezione',       'Pronta da regalare']
       ],
@@ -1030,7 +1030,7 @@ window.ALYA_T_IT = {
       related: [
         ['Guanto esfoliante corpo — Seta di gelso', 'Certificato OEKO TEX®. Risultati visibili dal primo utilizzo.'],
         ['Guanto esfoliante viso — Seta di gelso', 'Ultra-delicato per il viso. Efficace contro acne e punti neri.'],
-        ['Pack 1 anno Full Body', 'Corpo + viso. Risparmiate il 50 % vs acquisto separato.']
+        ['Pack 1 anno Full Body', 'Corpo + viso.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
       nl_title:   'Prenditi cura di te,<br><em>naturalmente.</em>',
@@ -1052,9 +1052,9 @@ window.ALYA_T_IT = {
       ],
       pack_contents_title: 'Contenuto del pack',
       pack_items: [
-        ['1 x Spazzolino Siwak Ricaricabile', 'Valore: 12,99EUR'],
-        ['3 x Testine di ricambio Siwak aggiuntive', 'Valore: 6,99EUR'],
-        ['1 x Dentifricio Siwak in Polvere', 'Valore: 5,99EUR']
+        ['1 x Spazzolino Siwak Ricaricabile', ''],
+        ['3 x Testine di ricambio Siwak aggiuntive', ''],
+        ['1 x Dentifricio Siwak in Polvere', '']
       ]
     },
     'pack-tetes-x3': {
@@ -1074,7 +1074,7 @@ window.ALYA_T_IT = {
         ['Fissaggio',        'A vite — compatibile ALYA & CO.'],
         ['Certificazione',   '100 % naturale · Bio'],
         ['Durata stimata',   'Oltre 18 mesi'],
-        ['Risparmio',        '33 % vs acquisto unitario']
+        ['Risparmio',        '']
       ],
       faq_eyebrow: 'Le vostre domande',
       faq_title:   'Domande <em>frequenti</em>',
@@ -1090,7 +1090,7 @@ window.ALYA_T_IT = {
       related: [
         ['Spazzolino Siwak ricaricabile', 'Il manico iconico riutilizzabile. Compatibile con tutte le nostre testine.'],
         ['Dentifricio Siwak in polvere', 'Bio, senza fluoro, senza solfati. Sbiancamento naturale visibile in 2 settimane.'],
-        ['Kit Siwak Completo', 'Spazzolino + 3 testine + dentifricio. Il kit ideale per iniziare. −30 %.']
+        ['Kit Siwak Completo', 'Spazzolino + 3 testine + dentifricio. Il kit ideale per iniziare.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
       nl_title:   'Prenditi cura di te,<br><em>naturalmente.</em>',
@@ -1101,7 +1101,7 @@ window.ALYA_T_IT = {
       reviews_title:   'Sempre<br><em>ben forniti</em>',
       pack_contents_title: 'Contenuto del pack',
       pack_items: [
-        ['3 x confezioni da 6 testine Siwak bio', '= 18 testine - Valore: 26,99EUR'],
+        ['3 x confezioni da 6 testine Siwak bio', '= 18 testine'],
         ['100% naturale - Biodegradabile - A vite', 'Compatibile con lo spazzolino Siwak ricaricabile ALYA & CO.']
       ]
     },
@@ -1113,7 +1113,7 @@ window.ALYA_T_IT = {
       desc_paragraphs: [
         'Il Pack Dentifricio Siwak in Polvere 3 mesi vi offre una scorta completa per non rimanere mai senza il vostro prodotto preferito. Formulato in legno di Arak (Salvadora persica), agisce naturalmente sull\'imbiancamento dei denti, i batteri e la salute delle gengive.',
         'Senza gli ingredienti controversi dei dentifrici convenzionali: niente fluoro, niente SLS, niente parabeni, niente triclosan. Solo il potere della natura in una polvere fine per uso quotidiano.',
-        'Con scorte per 3 mesi, beneficiate di una tariffa vantaggiosa di −33 % rispetto all\'acquisto unitario. Un gesto economico ed ecologico.'
+        'Un gesto economico ed ecologico.'
       ],
       specs_title: 'Caratteristiche',
       specs: [
@@ -1122,7 +1122,7 @@ window.ALYA_T_IT = {
         ['Formula',          'Polvere di legno di Arak bio'],
         ['Senza',            'Fluoro · SLS · Parabeni'],
         ['Risultato',        'Sbiancamento visibile in 2 settimane'],
-        ['Risparmio',        '33 % vs acquisto unitario']
+        ['Risparmio',        '']
       ],
       faq_eyebrow: 'Le vostre domande',
       faq_title:   'Domande <em>frequenti</em>',
@@ -1138,7 +1138,7 @@ window.ALYA_T_IT = {
       related: [
         ['Spazzolino Siwak ricaricabile', 'Il manico iconico riutilizzabile. Compatibile con tutte le nostre testine.'],
         ['Testine di ricambio Siwak Bio', 'Biodegradabili, 100 % naturale. Da avvitare sullo spazzolino ricaricabile.'],
-        ['Kit Siwak Completo', 'Spazzolino + 3 testine + dentifricio. Il kit ideale per iniziare. −30 %.']
+        ['Kit Siwak Completo', 'Spazzolino + 3 testine + dentifricio. Il kit ideale per iniziare.']
       ],
       nl_eyebrow: 'Unisciti alla famiglia',
       nl_title:   'Prenditi cura di te,<br><em>naturalmente.</em>',
@@ -1149,7 +1149,7 @@ window.ALYA_T_IT = {
       reviews_title:   'Tre mesi<br><em>di sorrisi naturali</em>',
       pack_contents_title: 'Contenuto del pack',
       pack_items: [
-        ['3 x vasetti di dentifricio Siwak in polvere bio', '= 3 mesi di utilizzo - Valore: 23,99EUR'],
+        ['3 x vasetti di dentifricio Siwak in polvere bio', '= 3 mesi di utilizzo'],
         ['Senza fluoro - Senza SLS - Senza parabeni', '100% naturale - Bio - Sbiancamento visibile in 2 settimane']
       ]
     }

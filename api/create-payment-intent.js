@@ -15,7 +15,8 @@ export default async function handler(req, res) {
   const secretKey = process.env.STRIPE_SECRET_KEY;
   if (!secretKey) return res.status(500).json({ error: 'Configuration manquante' });
 
-  const { amount, orderNumber, delivery, totalWeight, items, carrier, promoCode } = req.body || {};
+  const { amount, orderNumber, delivery, totalWeight, items, carrier, promoCode, country } = req.body || {};
+  const shipCountry = String(country || (delivery && delivery.pays) || 'FR').toUpperCase().slice(0, 2);
 
   // ── Résoudre le taux de remise depuis le code promo (jamais depuis le client) ──
   let verifiedPromoRate = 0;
@@ -30,8 +31,11 @@ export default async function handler(req, res) {
 
   // ── Vérification du montant côté serveur ──────────────────────
   if (items && Array.isArray(items)) {
-    const expected = await computeExpectedTotal(items, carrier || 'mondial-relay', verifiedPromoRate);
+    const expected = await computeExpectedTotal(items, carrier || 'mondial-relay', verifiedPromoRate, shipCountry);
     if (!expected.valid) {
+      if (expected.reason === 'shipping') {
+        return res.status(400).json({ error: 'Ce mode de livraison n\'est pas disponible pour ce pays ou ce poids. Revenez à l\'étape livraison pour en choisir un autre.' });
+      }
       return res.status(400).json({ error: 'Panier invalide. Actualisez la page.' });
     }
 
