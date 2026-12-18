@@ -203,7 +203,7 @@ export function loadPromoCodes() {
 //   livraison Mondial Relay offerte si sous-total (avant promo) >= 45 €
 //   remise = arrondi(sous-total × taux) ; total = arrondi(sous-total − remise + livraison)
 // promoRate : taux déjà vérifié par l'appelant (depuis loadPromoCodes, jamais depuis le navigateur).
-export async function computeExpectedTotal(items, carrier, promoRate) {
+export async function computeExpectedTotal(items, carrier, promoRate, country) {
   if (!Array.isArray(items) || items.length === 0 || items.length > 30) return { valid: false };
   const prices = await getPrices();
 
@@ -220,7 +220,8 @@ export async function computeExpectedTotal(items, carrier, promoRate) {
 
   const rate = Math.min(Math.max(parseFloat(promoRate) || 0, 0), 0.5);
 
-  const shipping = shippingCost(carrier, totalWeightG, subtotal);
+  const shipping = shippingCost(carrier, totalWeightG, subtotal, country || 'FR');
+  if (shipping === null) return { valid: false, reason: 'shipping' }; // pays ou transporteur non desservi
   const discount = Math.round(subtotal * rate * 100) / 100;
   const total = Math.round((subtotal - discount + shipping) * 100) / 100;
   return { subtotal, discount, shipping, total, valid: true };

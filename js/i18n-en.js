@@ -92,7 +92,7 @@ window.ALYA_T_EN = {
     gants_title: 'Exfoliating<br><em>Gloves</em>',
     gants_sub:   'Mulberry silk — quite simply the best silk in the world. Natural, soft, hypoallergenic.',
     gants_p1_name:'1-Year Full Body Pack',
-    gants_p1_desc:'Body + face. Smooth skin all year round. Save vs separate purchase.',
+    gants_p1_desc:'Body + face. Smooth skin all year round.',
     gants_p2_name:'Body Exfoliating Glove — Mulberry Silk',
     gants_p2_desc:'Gentle body exfoliation. Hypoallergenic, all skin types. Visible results from first use.',
     gants_p3_name:'Face Exfoliating Glove — Mulberry Silk',
@@ -205,7 +205,7 @@ window.ALYA_T_EN = {
     a13: 'Yes! <strong>Mondial Relay delivery is free for any order from €45</strong> (France, Belgium, Luxembourg, Germany & Netherlands). Below this threshold, delivery charges apply depending on the delivery method chosen at checkout. Check our <a href="livraison">shipping page</a> for detailed rates.',
 
     q14: 'When is my order shipped?',
-    a14: 'Orders placed <strong>before 2pm</strong> are shipped the same day (Monday to Friday). Orders placed after 2pm or at weekends are shipped the next business day. You will receive a confirmation email with your tracking number as soon as it ships.',
+    a14: 'Your order is shipped within <strong>24–48 business hours</strong> (Monday to Friday) after payment is confirmed. You will receive a confirmation email with your tracking number as soon as it ships.',
 
     q15: 'What is the delivery time?',
     a15: 'Orders are dispatched within <strong>24–48 business hours</strong>. Then: <strong>Mondial Relay:</strong> 48–72 business hours to a pickup point. <strong>Colissimo:</strong> 24–48 business hours to your home. Times are indicative and may vary in busy periods. In case of unusual delay, contact us at <a href="mailto:contact@alyanco.com">contact@alyanco.com</a>.',
@@ -336,7 +336,7 @@ window.ALYA_T_EN = {
     i1_title:   'Free from €45',
     i1_text:    'Mondial Relay delivery is free from €45. Below this threshold, shipping is charged by weight.',
     i2_title:   'Fast shipping',
-    i2_text:    'Your orders are dispatched the same day or the following day. Delivery in 48–72h via Mondial Relay across France.',
+    i2_text:    'Your orders are dispatched within 24–48 business hours. Delivery in 48–72h via Mondial Relay across France.',
     i3_title:   'Lost parcel?',
     i3_text:    'If a parcel is not delivered within 10 days, we launch a carrier investigation and reship or fully refund.',
     table_eyebrow: '2026 delivery rates',
@@ -357,7 +357,7 @@ window.ALYA_T_EN = {
     stat2:         'Average rating',
     stat3:         'Natural & Organic',
     p1_name: 'Complete Siwak Pack',
-    p1_desc: 'Brush + 3 replacement heads + toothpowder. Start natural oral hygiene. Save 30%.',
+    p1_desc: 'Brush + 3 replacement heads + toothpowder. Start natural oral hygiene.',
     p2_name: 'Rechargeable Siwak Toothbrush',
     p2_desc: 'Organic & 100% natural, with 3 screw-on replacement heads. Antibacterial, whitening.',
     p3_name: 'Siwak Replacement Heads',
@@ -386,7 +386,7 @@ window.ALYA_T_EN = {
     prod_eyebrow:  'All products',
     prod_title:    'The Mulberry Silk<br><em>Collection</em>',
     p1_name: '1-Year Full Body Pack',
-    p1_desc: 'Body + face. Smooth skin all year. Save 48% vs separate purchase.',
+    p1_desc: 'Body + face. Smooth skin all year.',
     p2_name: 'Body Exfoliating Glove — Mulberry Silk',
     p2_desc: 'Gentle body exfoliation. Hypoallergenic, all skin types. Visible results from first use.',
     p3_name: 'Face Exfoliating Glove — Mulberry Silk',
@@ -407,7 +407,7 @@ window.ALYA_T_EN = {
   nos_packs: {
     eyebrow:       'Bundle offers',
     title:         'Our<br><em>Packs</em>',
-    sub:           'The best of ALYA & CO. bundled for you. Save up to 50% and simplify your natural beauty routine.',
+    sub:           'The best of ALYA & CO. bundled for you.',
     packs_ey:      'Our bestsellers',
     packs_title:   'Choose your<br><em>ideal pack</em>',
     p1_name: '1-Year Full Body Pack',
@@ -635,19 +635,19 @@ window.ALYA_T_EN = {
         'Body glove + face glove included',
         'Pure satin — gentle for your hair',
         'Protects against breakage and tangles',
-        '48% saving vs separate purchase',
+        '',
         'Ideal for gifting'
       ]
     },
     'pack-siwak-complet': {
       eyebrow: 'Our Packs',
       title:   'Complete<br><em>Siwak Pack</em>',
-      desc:    'The complete Siwak pack: rechargeable brush + 3 replacement heads + toothpowder. Everything you need to start your natural oral hygiene routine. 30% saving vs separate purchase.',
+      desc:    'The complete Siwak pack: rechargeable brush + 3 replacement heads + toothpowder. Everything you need to start your natural oral hygiene routine.',
       bullets: [
         'Rechargeable Siwak brush included',
         '3 biodegradable replacement heads',
         'Natural Siwak toothpowder',
-        '30% saving vs separate purchase',
+        '',
         'The ideal starter kit'
       ]
     },
@@ -685,7 +685,7 @@ window.ALYA_T_EN = {
         '100% natural ingredients',
         'No fluoride, no SLS',
         'Eco-responsible packaging',
-        'Saving vs single purchase'
+        'Mondial Relay 48–72h delivery'
       ]
     }
   },
@@ -723,7 +723,7 @@ window.ALYA_T_EN = {
     related: [
       ['Face Exfoliating Glove — Mulberry Silk', 'Ultra-gentle, hypoallergenic. OEKO TEX® certified.'],
       ['Body Exfoliating Glove — Mulberry Silk', '216 reviews ★★★★★. The star glove from ALYA & CO.'],
-      ['1-Year Full Body Pack', 'Body + face. Save 48% vs separate purchase.']
+      ['1-Year Full Body Pack', 'Body + face.']
     ],
     nl_eyebrow: 'Join the family',
     nl_title:   'Take care of yourself,<br><em>naturally.</em>',
@@ -769,7 +769,7 @@ window.ALYA_T_EN = {
       related: [
         ['Siwak Replacement Heads', 'Pack of 3 biodegradable heads. Compatible with the ALYA & CO. brush.'],
         ['Siwak Toothpowder', 'Organic, no fluoride, no sulphates. Natural whitening from 2 weeks.'],
-        ['Complete Siwak Pack', 'Brush + heads + toothpowder. Save 30% vs separate purchase.']
+        ['Complete Siwak Pack', 'Brush + heads + toothpowder.']
       ],
       nl_eyebrow: 'Join the family',
       nl_title:   'Take care of yourself,<br><em>naturally.</em>',
@@ -780,7 +780,7 @@ window.ALYA_T_EN = {
       reviews_title:   'They\'ve adopted<br><em>the natural routine</em>',
       upsell_badge: 'Best value', upsell_title: 'Complete Siwak Pack',
       upsell_desc: 'Brush + 3 replacement heads + Toothpowder',
-      upsell_saving: 'Save €9 vs separate purchase', upsell_btn: 'Choose the Complete Pack',
+      upsell_saving: '', upsell_btn: 'Choose the Complete Pack',
       ba_before: 'Before', ba_after: 'After',
       ba_section_eyebrow: 'Proven results',
       ba_section_title: 'Your smile, <em>transformed</em>',
@@ -826,7 +826,7 @@ window.ALYA_T_EN = {
       related: [
         ['Rechargeable Siwak Toothbrush', 'The brush compatible with these heads. 3 heads included.'],
         ['Siwak Toothpowder', 'Organic, no fluoride, no sulphates. Natural whitening from 2 weeks.'],
-        ['Complete Siwak Pack', 'Brush + heads + toothpowder. Save 30%.']
+        ['Complete Siwak Pack', 'Brush + heads + toothpowder.']
       ],
       nl_eyebrow: 'Join the family',
       nl_title:   'Take care of yourself,<br><em>naturally.</em>',
@@ -880,7 +880,7 @@ window.ALYA_T_EN = {
       related: [
         ['Rechargeable Siwak Toothbrush', 'The perfect brush to use with this organic toothpowder.'],
         ['Siwak Replacement Heads', 'Pack of 3 biodegradable heads. Compatible with the ALYA & CO. brush.'],
-        ['Complete Siwak Pack', 'Brush + heads + this toothpowder. Save 30%.']
+        ['Complete Siwak Pack', 'Brush + heads + this toothpowder.']
       ],
       nl_eyebrow: 'Join the family',
       nl_title:   'Take care of yourself,<br><em>naturally.</em>',
@@ -935,7 +935,7 @@ window.ALYA_T_EN = {
       related_title:   'Complete your <em>routine</em>',
       related: [
         ['Face Exfoliating Glove — Mulberry Silk', 'Ultra-gentle. Effective against acne and blackheads.'],
-        ['1-Year Full Body Pack', 'Body + face. Save 50% vs separate purchase.'],
+        ['1-Year Full Body Pack', 'Body + face.'],
         ['Perfect Hold Scrunchie — Silk', 'Mulberry silk. Protects your hair, no breakage or tangles.']
       ],
       nl_eyebrow: 'Join the family',
@@ -947,7 +947,7 @@ window.ALYA_T_EN = {
       reviews_title:   'A skin<br><em>transformed</em>',
       upsell_badge: 'Best value', upsell_title: '1-Year Full Body Pack',
       upsell_desc: 'Body glove + Face glove — complete routine',
-      upsell_saving: 'Save 48% vs separate purchase', upsell_btn: 'Choose the 1-Year Pack',
+      upsell_saving: '', upsell_btn: 'Choose the 1-Year Pack',
       ba_before: 'Before', ba_after: 'After',
       ba_section_eyebrow: 'Proven results',
       ba_section_title: 'Your skin, <em>transformed</em>',
@@ -994,7 +994,7 @@ window.ALYA_T_EN = {
       related_title:   'Complete your <em>routine</em>',
       related: [
         ['Body Exfoliating Glove — Mulberry Silk', '216 reviews ★★★★★. Results visible from first use.'],
-        ['1-Year Full Body Pack', 'Body + face in one pack. Save 50%.'],
+        ['1-Year Full Body Pack', 'Body + face in one pack.'],
         ['Perfect Hold Scrunchie — Silk', 'Mulberry silk. Protects your hair, no breakage.']
       ],
       nl_eyebrow: 'Join the family',
@@ -1031,7 +1031,7 @@ window.ALYA_T_EN = {
         ['Body glove',     '100% natural mulberry silk'],
         ['Face glove',     '100% natural mulberry silk'],
         ['Certification',  'OEKO TEX® Standard 100'],
-        ['Saving',         '48% vs separate purchase'],
+        ['Saving',         ''],
         ['Use',            'Body & face'],
         ['Skin type',      'All, including sensitive'],
         ['Effectiveness',  'Dead cells, blackheads, blocked pores, ingrown hairs, acne, etc.'],
@@ -1053,7 +1053,7 @@ window.ALYA_T_EN = {
       related: [
         ['Body Exfoliating Glove — Mulberry Silk', '216 reviews ★★★★★. The star glove from ALYA & CO.'],
         ['Face Exfoliating Glove — Mulberry Silk', 'Ultra-gentle for the face. Natural anti-acne.'],
-        ['Complete Siwak Pack', 'Brush + heads + toothpowder. Save 30%.']
+        ['Complete Siwak Pack', 'Brush + heads + toothpowder.']
       ],
       nl_eyebrow: 'Join the family',
       nl_title:   'Take care of yourself,<br><em>naturally.</em>',
@@ -1065,8 +1065,8 @@ window.ALYA_T_EN = {
       ba_intro: 'Slide to reveal the difference',
       pack_contents_title: 'Pack contents',
       pack_items: [
-        ['1 × Body Exfoliating Glove — Mulberry Silk', 'Value: €21.59 (normal price €35.99)'],
-        ['1 × Face Exfoliating Glove — Mulberry Silk', 'Value: €13.19 (normal price €21.99)']
+        ['1 × Body Exfoliating Glove — Mulberry Silk', ''],
+        ['1 × Face Exfoliating Glove — Mulberry Silk', '']
       ],
       ba_before: 'Before', ba_after: 'After',
       ba_section_eyebrow: 'Proven results',
@@ -1095,7 +1095,7 @@ window.ALYA_T_EN = {
         ['Brush',          '1 Siwak handle + 3 heads included'],
         ['Extra heads',    '3 biodegradable replacement heads'],
         ['Toothpowder',    '50g of organic Siwak powder'],
-        ['Saving',         '30% vs separate purchase'],
+        ['Saving',         ''],
         ['Estimated duration','Over 12 months'],
         ['Packaging',      'Ready to give']
       ],
@@ -1113,7 +1113,7 @@ window.ALYA_T_EN = {
       related: [
         ['Body Exfoliating Glove — Mulberry Silk', 'OEKO TEX® certified. Results visible from first use.'],
         ['Face Exfoliating Glove — Mulberry Silk', 'Ultra-gentle for the face. Effective against acne and blackheads.'],
-        ['1-Year Full Body Pack', 'Body + face. Save 50% vs separate purchase.']
+        ['1-Year Full Body Pack', 'Body + face.']
       ],
       nl_eyebrow: 'Join the family',
       nl_title:   'Take care of yourself,<br><em>naturally.</em>',
@@ -1135,9 +1135,9 @@ window.ALYA_T_EN = {
       ],
       pack_contents_title: 'Pack contents',
       pack_items: [
-        ['1 × Rechargeable Siwak Toothbrush', 'Value: €12.99'],
-        ['3 × Additional Siwak Replacement Heads', 'Value: €6.99'],
-        ['1 × Siwak Toothpowder', 'Value: €5.99']
+        ['1 × Rechargeable Siwak Toothbrush', ''],
+        ['3 × Additional Siwak Replacement Heads', ''],
+        ['1 × Siwak Toothpowder', '']
       ]
     },
     'pack-tetes-x3': {
@@ -1157,7 +1157,7 @@ window.ALYA_T_EN = {
         ['Fixing',         'Screw-on — ALYA & CO. compatible'],
         ['Certification',  '100% natural · Organic'],
         ['Estimated duration','Over 18 months'],
-        ['Saving',         '33% vs single purchase']
+        ['Saving',         '']
       ],
       faq_eyebrow: 'Your questions',
       faq_title:   'Frequently asked <em>questions</em>',
@@ -1173,7 +1173,7 @@ window.ALYA_T_EN = {
       related: [
         ['Rechargeable Siwak Toothbrush', 'The iconic reusable handle. Compatible with all our heads.'],
         ['Siwak Toothpowder', 'Organic, no fluoride, no sulphates. Natural whitening visible from 2 weeks.'],
-        ['Complete Siwak Pack', 'Brush + 3 heads + toothpowder. The ideal starter kit. −30%.']
+        ['Complete Siwak Pack', 'Brush + 3 heads + toothpowder. The ideal starter kit.']
       ],
       nl_eyebrow: 'Join the family',
       nl_title:   'Take care of yourself,<br><em>naturally.</em>',
@@ -1184,7 +1184,7 @@ window.ALYA_T_EN = {
       reviews_title:   'Always<br><em>well stocked</em>',
       pack_contents_title: 'Pack contents',
       pack_items: [
-        ['3 × boxes of 6 organic Siwak replacement heads', '= 18 heads total · Value: €26.99'],
+        ['3 × boxes of 6 organic Siwak replacement heads', '= 18 heads total'],
         ['100% natural · Biodegradable · Screw-on', 'Compatible with ALYA & CO. rechargeable Siwak brush']
       ]
     },
@@ -1196,7 +1196,7 @@ window.ALYA_T_EN = {
       desc_paragraphs: [
         'The Siwak Toothpowder 3-month Pack gives you a complete reserve so you never run out of your favourite toothpowder. Formulated from Arak wood (Salvadora persica), it acts naturally on tooth whiteness, bacteria and gum health.',
         'Without the controversial ingredients found in conventional toothpastes: no fluoride, no SLS, no parabens, no triclosan. Just the power of nature, concentrated in a fine powder for daily use.',
-        'In stock for 3 months, you benefit from an advantageous rate of −33% compared to single purchase. An economical and ecological gesture.'
+        'An economical and ecological gesture.'
       ],
       specs_title: 'Specifications',
       specs: [
@@ -1205,7 +1205,7 @@ window.ALYA_T_EN = {
         ['Formula',        'Organic Arak wood powder'],
         ['Free from',      'Fluoride · SLS · Parabens'],
         ['Result',         'Whitening visible from 2 weeks'],
-        ['Saving',         '33% vs single purchase']
+        ['Saving',         '']
       ],
       faq_eyebrow: 'Your questions',
       faq_title:   'Frequently asked <em>questions</em>',
@@ -1221,7 +1221,7 @@ window.ALYA_T_EN = {
       related: [
         ['Rechargeable Siwak Toothbrush', 'The iconic reusable handle. Compatible with all our heads.'],
         ['Siwak Replacement Heads (organic)', 'Biodegradable, 100% natural. Screw onto the rechargeable brush.'],
-        ['Complete Siwak Pack', 'Brush + 3 heads + toothpowder. The ideal starter kit. −30%.']
+        ['Complete Siwak Pack', 'Brush + 3 heads + toothpowder. The ideal starter kit.']
       ],
       nl_eyebrow: 'Join the family',
       nl_title:   'Take care of yourself,<br><em>naturally.</em>',
@@ -1232,7 +1232,7 @@ window.ALYA_T_EN = {
       reviews_title:   'Three months<br><em>of natural smiles</em>',
       pack_contents_title: 'Pack contents',
       pack_items: [
-        ['3 × jars of organic Siwak toothpowder', '= 3 months\' use · Value: €23.99'],
+        ['3 × jars of organic Siwak toothpowder', '= 3 months\' use'],
         ['Fluoride-free · SLS-free · Paraben-free', '100% natural · Organic · Visible whitening in 2 weeks']
       ]
     }

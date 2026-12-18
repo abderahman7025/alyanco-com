@@ -111,6 +111,7 @@ nav{position:sticky;top:0;z-index:90;padding:0 60px;height:72px;display:flex;ali
 .trust-icon{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--light);}
 /* CARRIER SELECTOR */
 .carrier-selector{margin:16px 0 8px;}
+.carrier-dest{font-size:12px;color:var(--mid);margin-bottom:10px;}
 .carrier-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--light);margin-bottom:10px;}
 .carrier-option{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid rgba(184,151,90,0.2);margin-bottom:8px;cursor:pointer;transition:all .25s var(--ease);background:transparent;}
 .carrier-option.selected{border-color:var(--gold);background:rgba(184,151,90,0.07);}
@@ -246,7 +247,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script src="/api/prices"></script>
-<script src="cart.js?v=6"></script>
+<script src="cart.js?v=7"></script>
 <script>
 const dot = document.getElementById('cursorDot'), ring = document.getElementById('cursorRing');
 let mx=0,my=0,rx=0,ry=0;
@@ -371,8 +372,12 @@ function renderCart() {
   var items = getCartItems();
   var subtotal = getCartSubtotal();
   var weight = getCartTotalWeight();
+  var shipCountry = getShipCountry();
   var carrier = getSelectedCarrier();
+  if (!carrierAvailable(carrier, shipCountry)) { carrier = carrierAvailable('mondial-relay', shipCountry) ? 'mondial-relay' : 'colissimo'; setSelectedCarrier(carrier); }
   var delivery = getShippingCost(carrier);
+  var deliveryKnown = delivery !== null;
+  if (!deliveryKnown) delivery = 0;
   var total = subtotal + delivery;
 
   if (items.length === 0) {
@@ -397,35 +402,38 @@ function renderCart() {
   /* ── carrier selector ── */
   var mrCost = getShippingCost('mondial-relay');
   var colCost = getShippingCost('colissimo');
-  var mrPriceHtml = mrCost === 0
-    ? '<span class="carrier-price free">'+CT.free+'</span>'
+  var mrPriceHtml = mrCost === null ? '<span class="carrier-price">—</span>'
+    : mrCost === 0 ? '<span class="carrier-price free">'+CT.free+'</span>'
     : '<span class="carrier-price">'+fmt(mrCost)+'</span>';
-  var colPriceHtml = '<span class="carrier-price">'+fmt(colCost)+'</span>';
+  var colPriceHtml = '<span class="carrier-price">'+(colCost === null ? '—' : fmt(colCost))+'</span>';
 
   var carrierHtml = '<div class="carrier-selector">' +
     '<div class="carrier-label">'+CT.carrier_label+'</div>' +
-    '<div class="carrier-option'+(carrier==='mondial-relay'?' selected':'')+'" onclick="selectCarrier(\'mondial-relay\')">' +
+    '<div class="carrier-dest">'+_fill(_shipT().dest, { p: SHIP.countries[shipCountry].name })+'</div>' +
+    '<div class="carrier-option'+(carrier==='mondial-relay'?' selected':'')+'"'+(mrCost===null?' style="opacity:.5;pointer-events:none"':' onclick="selectCarrier(\'mondial-relay\')"')+'>' +
       '<div class="carrier-radio"></div>' +
-      '<div class="carrier-info"><div class="carrier-name">'+CT.carrier_mr+' <small>('+SHIP.carriers['mondial-relay'].delay+')</small></div>'+mrPriceHtml+'</div>' +
+      '<div class="carrier-info"><div class="carrier-name">'+CT.carrier_mr+' <small>('+carrierDelay('mondial-relay', shipCountry)+')</small></div>'+mrPriceHtml+'</div>' +
     '</div>' +
-    '<div class="carrier-option'+(carrier==='colissimo'?' selected':'')+'" onclick="selectCarrier(\'colissimo\')">' +
+    '<div class="carrier-option'+(carrier==='colissimo'?' selected':'')+'"'+(colCost===null?' style="opacity:.5;pointer-events:none"':' onclick="selectCarrier(\'colissimo\')"')+'>' +
       '<div class="carrier-radio"></div>' +
-      '<div class="carrier-info"><div class="carrier-name">'+CT.carrier_col+' <small>('+SHIP.carriers['colissimo'].delay+')</small></div>'+colPriceHtml+'</div>' +
+      '<div class="carrier-info"><div class="carrier-name">'+CT.carrier_col+' <small>('+carrierDelay('colissimo', shipCountry)+')</small></div>'+colPriceHtml+'</div>' +
     '</div>' +
     '</div>';
 
   /* ── shipping summary line ── */
   var deliveryText;
-  if (delivery === 0) {
+  if (!deliveryKnown) {
+    deliveryText = '<div class="summary-line"><span>'+CT.delivery+'</span><span>—</span></div>';
+  } else if (delivery === 0) {
     deliveryText = '<div class="summary-line delivery"><span>'+CT.delivery+'</span><span style="color:#4a7c59;font-weight:500">'+CT.free+'</span></div>';
     deliveryText += '<div class="free-delivery-bar fdb-reached"><strong>'+CT.mr_ok+'</strong><div class="fdb-track"><div class="fdb-fill" style="width:100%"></div></div></div>';
   } else {
     deliveryText = '<div class="summary-line"><span>'+CT.delivery+'<br><small style="color:var(--light);font-size:12px">'+CT.weight_pre+weight+CT.weight_suf+'</small></span><span>'+fmt(delivery)+'</span></div>';
-    if (carrier === 'mondial-relay' && subtotal < SHIP.freeThreshold) {
+    if (carrier === 'mondial-relay' && subtotal < SHIP.freeThreshold && freeShippingCountry(shipCountry)) {
       var remaining = SHIP.freeThreshold - subtotal;
       var pct = Math.round((subtotal / SHIP.freeThreshold) * 100);
       deliveryText += '<div class="free-delivery-bar">'+CT.mr_rem.replace('{amt}', fmt(remaining))+'<div class="fdb-track"><div class="fdb-fill" style="width:'+pct+'%"></div></div></div>';
-    } else if (carrier === 'colissimo' && subtotal >= SHIP.freeThreshold) {
+    } else if (carrier === 'colissimo' && subtotal >= SHIP.freeThreshold && freeShippingCountry(shipCountry)) {
       /* La gratuité ne concerne que Mondial Relay : on le dit clairement */
       deliveryText += '<div class="free-delivery-bar">'+_fill(_shipT().col_note, { m: SHIP.carriers['mondial-relay'].name })+'</div>';
     }
