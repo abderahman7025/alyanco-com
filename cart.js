@@ -183,7 +183,7 @@ var SHIP = window.ALYA_SHIPPING || {
       'mondial-relay': [[150,4.15],[250,4.15],[500,4.49],[1000,5.99],[2000,7.99],[5000,15.99],[10000,15.99],[20000,25.99],[30000,25.99]],
       'colissimo': [[250,6.30],[500,7.59],[750,9.29],[1000,9.59],[2000,11.19],[5000,17.39],[10000,25.29],[15000,31.99],[20000,35.99],[25000,37.99],[30000,39.59]] }
   },
-  payment: { cards: ['Visa', 'Mastercard', 'American Express', 'CB'], wallets: false }
+  payment: { cards: ['Visa', 'Mastercard', 'American Express', 'CB'], wallets: true }
 };
 var FREE_SHIPPING_THRESHOLD = SHIP.freeThreshold;
 var MONDIAL_RELAY_TARIFS = SHIP.countries.FR['mondial-relay'];

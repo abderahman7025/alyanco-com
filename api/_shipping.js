@@ -51,13 +51,12 @@ export const SHIPPING = {
 
   // Moyens de paiement affichés avant l'étape paiement.
   // N'afficher que ce qui est réellement actif dans Stripe.
-  //   cards  : réseaux acceptés par l'élément carte Stripe (paiement.html). À CONFIRMER (Amex, CB).
-  //   wallets: Apple Pay / Google Pay. Le code les gère (paiement.html), mais leur activation
-  //            dépend du tableau de bord Stripe (domaine vérifié). Laisser false tant que ce
-  //            n'est pas confirmé.
+  //   cards  : réseaux acceptés par l'élément carte Stripe (paiement.html). Confirmés actifs dans Stripe (18/12/2026).
+  //   wallets: Apple Pay / Google Pay. Actifs dans Stripe, domaine alyanco.com enregistré (confirmé le 18/12/2026).
+  //            Le bouton n'apparaît au paiement que sur les appareils compatibles.
   payment: {
     cards: ['Visa', 'Mastercard', 'American Express', 'CB'],
-    wallets: false
+    wallets: true
   }
 };
 
