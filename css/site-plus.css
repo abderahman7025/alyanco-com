@@ -225,3 +225,17 @@ nav.nav-scrolled { box-shadow: 0 8px 30px rgba(28, 22, 18, .06); }
   nav.nav-hidden { transform: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
+
+/* ── Écrans moyens (téléphone en paysage, tablette) ─────────────────────
+   Le menu complet ne tient pas en largeur entre 769 et 1100 px : il poussait
+   la page au-delà de l'écran (bandeaux coupés à droite). On passe au menu
+   burger, comme sur mobile. */
+@media (max-width: 1100px) {
+  html body nav { padding: 0 24px !important; grid-template-columns: 1fr auto !important; }
+  .nav-links { display: none !important; }
+  .menu-toggle { display: flex !important; }
+  .nav-cart-text { display: none !important; }
+}
+/* Filet de sécurité : jamais de défilement horizontal de la page
+   (clip et non hidden, pour garder le menu collant en haut). */
+html, body { max-width: 100%; overflow-x: clip; }
