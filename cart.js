@@ -264,13 +264,13 @@ function updateCartBadge() {
 var FREE_SHIPPING_COUNTRIES = ['FR', 'BE', 'LU', 'DE', 'NL'];
 
 var FS_T = {
-  fr: { rem: 'Plus que {amt} pour la livraison offerte', ok: 'Livraison Mondial Relay offerte', with: 'Complétez avec', add: 'Ajouter' },
-  en: { rem: 'Only {amt} left for free delivery', ok: 'Free Mondial Relay delivery', with: 'Complete with', add: 'Add' },
-  nl: { rem: 'Nog {amt} tot gratis verzending', ok: 'Gratis verzending met Mondial Relay', with: 'Vul aan met', add: 'Toevoegen' },
-  de: { rem: 'Nur noch {amt} bis zum kostenlosen Versand', ok: 'Kostenloser Versand mit Mondial Relay', with: 'Ergänzen Sie mit', add: 'Hinzufügen' },
-  it: { rem: 'Ancora {amt} per la spedizione gratuita', ok: 'Spedizione Mondial Relay gratuita', with: 'Completa con', add: 'Aggiungi' },
-  pt: { rem: 'Faltam {amt} para a entrega grátis', ok: 'Entrega Mondial Relay grátis', with: 'Complete com', add: 'Adicionar' },
-  es: { rem: 'Solo faltan {amt} para el envío gratis', ok: 'Envío Mondial Relay gratis', with: 'Complétalo con', add: 'Añadir' }
+  fr: { rem: 'Plus que {amt} pour la livraison offerte', ok: 'Livraison Mondial Relay offerte', with: 'Complétez avec', add: 'Ajouter', with2: 'Complétez avec ce duo', add2: 'Ajouter les 2' },
+  en: { rem: 'Only {amt} left for free delivery', ok: 'Free Mondial Relay delivery', with: 'Complete with', add: 'Add', with2: 'Complete with this duo', add2: 'Add both' },
+  nl: { rem: 'Nog {amt} tot gratis verzending', ok: 'Gratis verzending met Mondial Relay', with: 'Vul aan met', add: 'Toevoegen', with2: 'Vul aan met dit duo', add2: 'Beide toevoegen' },
+  de: { rem: 'Nur noch {amt} bis zum kostenlosen Versand', ok: 'Kostenloser Versand mit Mondial Relay', with: 'Ergänzen Sie mit', add: 'Hinzufügen', with2: 'Ergänzen Sie mit diesem Duo', add2: 'Beide hinzufügen' },
+  it: { rem: 'Ancora {amt} per la spedizione gratuita', ok: 'Spedizione Mondial Relay gratuita', with: 'Completa con', add: 'Aggiungi', with2: 'Completa con questo duo', add2: 'Aggiungi entrambi' },
+  pt: { rem: 'Faltam {amt} para a entrega grátis', ok: 'Entrega Mondial Relay grátis', with: 'Complete com', add: 'Adicionar', with2: 'Complete com este duo', add2: 'Adicionar os 2' },
+  es: { rem: 'Solo faltan {amt} para el envío gratis', ok: 'Envío Mondial Relay gratis', with: 'Complétalo con', add: 'Añadir', with2: 'Complétalo con este dúo', add2: 'Añadir los 2' }
 };
 
 function _fsLang() {
@@ -306,20 +306,32 @@ function isFreeShippingCountry() {
     .catch(function () { sessionStorage.setItem('alyanco_geo', ''); });
 })();
 
-// Produit complémentaire (absent du panier) le moins cher qui fait atteindre le seuil.
-// Si aucun n'y suffit seul, celui qui en rapproche le plus.
-function getFreeShippingSuggestion(remaining) {
+// Suggestion pour franchir le seuil, parmi les produits absent du panier :
+//  1. le produit seul le moins cher qui suffit ;
+//  2. sinon, le duo de 2 produits le moins cher qui suffit ;
+//  3. sinon rien (on ne suggère jamais un ajout qui ne débloque pas la livraison).
+// Retourne { ids: [...], price: total } ou null.
+function getFreeShippingSuggestion(subtotal) {
   var inCart = {};
   getCart().forEach(function (i) { inCart[i.id] = true; });
-  var best = null, biggest = null;
-  Object.keys(PRODUCTS).forEach(function (id) {
-    if (id === 'sac-cadeau' || inCart[id]) return;
-    var p = PRODUCTS[id];
-    if (typeof p.price !== 'number') return;
-    if (p.price >= remaining && (!best || p.price < best.price)) best = { id: id, price: p.price };
-    if (!biggest || p.price > biggest.price) biggest = { id: id, price: p.price };
+  var cands = Object.keys(PRODUCTS).filter(function (id) {
+    return id !== 'sac-cadeau' && !inCart[id] && typeof PRODUCTS[id].price === 'number';
   });
-  return best || biggest;
+  // Même calcul que le panier (sous-total + ajout >= seuil), sans marge d'arrondi.
+  var reaches = function (add) { return subtotal + add >= FREE_SHIPPING_THRESHOLD; };
+  var best = null;
+  cands.forEach(function (id) {
+    var pr = PRODUCTS[id].price;
+    if (reaches(pr) && (!best || pr < best.price)) best = { ids: [id], price: pr };
+  });
+  if (best) return best;
+  for (var a = 0; a < cands.length; a++) {
+    for (var b = a + 1; b < cands.length; b++) {
+      var sum = PRODUCTS[cands[a]].price + PRODUCTS[cands[b]].price;
+      if (reaches(sum) && (!best || sum < best.price)) best = { ids: [cands[a], cands[b]], price: sum };
+    }
+  }
+  return best;
 }
 
 var _fsLastRatio = {};
@@ -349,16 +361,20 @@ function renderFreeShippingBlock(ctx) {
   var html = '<div class="fs-block" aria-live="polite">' +
     '<p class="fs-msg">' + t.rem.replace('{amt}', '<strong>' + _fsMoney(remaining) + '</strong>') + '</p>' + bar;
 
-  var sug = getFreeShippingSuggestion(remaining);
+  var sug = getFreeShippingSuggestion(subtotal);
   if (sug) {
     var names = PRODUCT_NAMES[_fsLang()] || PRODUCT_NAMES.fr;
-    var name = names[sug.id] || PRODUCTS[sug.id].name;
-    html += '<div class="fs-suggest">' +
-      '<img class="fs-s-img" src="' + PRODUCTS[sug.id].image + '" alt="" loading="lazy" width="52" height="52">' +
-      '<div class="fs-s-info"><span class="fs-s-label">' + t.with + '</span>' +
-        '<span class="fs-s-name">' + name + '</span>' +
+    var duo = sug.ids.length > 1;
+    var imgs = sug.ids.map(function (id) {
+      return '<img class="fs-s-img" src="' + PRODUCTS[id].image + '" alt="" loading="lazy" width="52" height="52">';
+    }).join('');
+    var label = sug.ids.map(function (id) { return names[id] || PRODUCTS[id].name; }).join(' + ');
+    html += '<div class="fs-suggest' + (duo ? ' fs-duo' : '') + '">' +
+      '<div class="fs-s-imgs">' + imgs + '</div>' +
+      '<div class="fs-s-info"><span class="fs-s-label">' + (duo ? t.with2 : t.with) + '</span>' +
+        '<span class="fs-s-name">' + label + '</span>' +
         '<span class="fs-s-price">' + _fsMoney(sug.price) + '</span></div>' +
-      '<button type="button" class="fs-add" onclick="freeShippingAdd(\'' + sug.id + '\',\'' + ctx + '\')">' + t.add + '</button>' +
+      '<button type="button" class="fs-add" onclick="freeShippingAdd(\'' + sug.ids.join(',') + '\',\'' + ctx + '\')">' + (duo ? t.add2 : t.add) + '</button>' +
     '</div>';
   }
   return html + '</div>';
@@ -376,11 +392,14 @@ function animateFreeShippingBars(root) {
 }
 
 // Ajoute le produit suggéré sans quitter le tiroir ni la page.
-function freeShippingAdd(id, ctx) {
-  if (!PRODUCTS[id]) return;
+function freeShippingAdd(ids, ctx) {
+  var list = String(ids).split(',').filter(function (id) { return PRODUCTS[id]; });
+  if (!list.length) return;
   var cart = getCart();
-  var existing = cart.find(function (i) { return i.id === id; });
-  if (existing) existing.qty += 1; else cart.push({ id: id, qty: 1 });
+  list.forEach(function (id) {
+    var existing = cart.find(function (i) { return i.id === id; });
+    if (existing) existing.qty += 1; else cart.push({ id: id, qty: 1 });
+  });
   saveCart(cart);
   if (ctx === 'page' && typeof renderCart === 'function') renderCart();
   else _renderDrawerItems();
@@ -402,7 +421,12 @@ function _injectFreeShippingCSS() {
     '.fs-done .fs-fill{background:#3F7A50;}',
     '.fs-check{width:18px;height:18px;flex-shrink:0;padding:2px;border-radius:50%;background:#3F7A50;color:#fff;box-sizing:border-box;}',
     '.fs-suggest{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(184,151,90,0.25);}',
+    '.fs-s-imgs{display:flex;flex-shrink:0;}',
     '.fs-s-img{width:52px;height:52px;object-fit:contain;background:var(--cream,#FAF6F1);flex-shrink:0;}',
+    '.fs-duo{flex-wrap:wrap;}',
+    '.fs-duo .fs-add{width:100%;}',
+    '.fs-duo .fs-s-img{width:44px;height:44px;}',
+    '.fs-duo .fs-s-img + .fs-s-img{margin-left:-12px;box-shadow:-2px 0 0 var(--warm,#F2E8DD);}',
     '.fs-s-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;}',
     '.fs-s-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid,#6B5B4E);}',
     '.fs-s-name{font-size:12px;line-height:1.35;color:var(--dark,#1C1612);}',
