@@ -345,31 +345,31 @@ var SHIP_T = {
   fr: { plus: '+ {p} de livraison {c}', from: 'offerte dès {t} d\'achat', free_now: 'Livraison {c} offerte', alt: 'ou {c} à domicile : {p}',
         total: 'Total estimé', ship_lbl: 'Livraison estimée ({c})', free: 'Offerte', subtotal: 'Sous-total',
         rem: 'Plus que {a} pour la livraison {c} offerte', pay: 'Paiement sécurisé', delay: 'livré en {d} en point relais',
-        empty: 'Votre panier est vide', remove: 'Retirer', title: 'Mon Panier', order: 'Commander →', cont: 'Continuer mes achats', col_note: 'La livraison offerte s\'applique uniquement à {m}.', tot_line: 'Total estimé : {v}', dest: 'Livraison vers : {p} (modifiable à l\'étape livraison)', pk_save: 'Économisez {a} (−{p} %) par rapport à l\'achat à l\'unité ({v})', pk_spec: '−{p} % · {a} par rapport à l\'unité', pk_none: 'Pas d\'économie significative par rapport à l\'unité', pk_unit: 'Prix à l\'unité : {v}', pk_unit_q: 'À l\'unité : {q} × {u} = {v}', days: 'jours ouvrés', fs_rem: 'Plus que {a} pour la livraison Mondial Relay offerte', fs_ok: 'Livraison Mondial Relay offerte', fs_one: 'Ajoutez {n} ({p}) et la livraison Mondial Relay est offerte', fs_two: 'Ajoutez {n1} + {n2} ({p} les 2) et la livraison Mondial Relay est offerte', fs_col: 'La livraison vous sera offerte si vous choisissez Mondial Relay', fs_add: 'Ajouter', fs_add2: 'Ajouter les 2', fs_added: 'Ajouté ✓' },
+        empty: 'Votre panier est vide', remove: 'Retirer', title: 'Mon Panier', order: 'Commander →', cont: 'Continuer mes achats', col_note: 'La livraison offerte s\'applique uniquement à {m}.', tot_line: 'Total estimé : {v}', dest: 'Livraison vers : {p} (modifiable à l\'étape livraison)', pk_save: 'Économisez {a} (−{p} %) par rapport à l\'achat à l\'unité ({v})', pk_spec: '−{p} % · {a} par rapport à l\'unité', pk_none: 'Pas d\'économie significative par rapport à l\'unité', pk_unit: 'Prix à l\'unité : {v}', pk_unit_q: 'À l\'unité : {q} × {u} = {v}', days: 'jours ouvrés', fs_rem: 'Plus que {a} pour la livraison Mondial Relay offerte', fs_ok: 'Livraison Mondial Relay offerte', fs_one: 'Ajoutez {n} ({p}) et la livraison Mondial Relay est offerte', fs_two: 'Ajoutez {n1} + {n2} ({p} les 2) et la livraison Mondial Relay est offerte', fs_col: 'La livraison vous sera offerte si vous choisissez Mondial Relay', fs_add: 'Ajouter', fs_add2: 'Ajouter les 2', fs_added: 'Ajouté ✓', pp_open: 'Choisir mes produits', pp_title: 'Choisir mes produits', pp_in: 'Dans votre panier', pp_add: 'Ajouter au panier', pp_close: 'Fermer', pp_minus: 'Retirer un', pp_plus: 'Ajouter un' },
   en: { plus: '+ {p} {c} shipping', from: 'free from {t}', free_now: 'Free {c} shipping', alt: 'or {c} home delivery: {p}',
         total: 'Estimated total', ship_lbl: 'Estimated shipping ({c})', free: 'Free', subtotal: 'Subtotal',
         rem: '{a} away from free {c} shipping', pay: 'Secure payment', delay: 'delivered in {d} to a pickup point',
-        empty: 'Your cart is empty', remove: 'Remove', title: 'My Cart', order: 'Checkout →', cont: 'Continue shopping', col_note: 'Free shipping applies to {m} only.', tot_line: 'Estimated total: {v}', dest: 'Shipping to: {p} (can be changed at the shipping step)', pk_save: 'Save {a} (−{p}%) vs buying separately ({v})', pk_spec: '−{p}% · {a} vs buying separately', pk_none: 'No significant saving vs buying separately', pk_unit: 'Price on its own: {v}', pk_unit_q: 'Bought separately: {q} × {u} = {v}', days: 'business days', fs_rem: '{a} away from free Mondial Relay delivery', fs_ok: 'Free Mondial Relay delivery', fs_one: 'Add {n} ({p}) and Mondial Relay delivery is free', fs_two: 'Add {n1} + {n2} ({p} for both) and Mondial Relay delivery is free', fs_col: 'Delivery will be free if you choose Mondial Relay', fs_add: 'Add', fs_add2: 'Add both', fs_added: 'Added ✓' },
+        empty: 'Your cart is empty', remove: 'Remove', title: 'My Cart', order: 'Checkout →', cont: 'Continue shopping', col_note: 'Free shipping applies to {m} only.', tot_line: 'Estimated total: {v}', dest: 'Shipping to: {p} (can be changed at the shipping step)', pk_save: 'Save {a} (−{p}%) vs buying separately ({v})', pk_spec: '−{p}% · {a} vs buying separately', pk_none: 'No significant saving vs buying separately', pk_unit: 'Price on its own: {v}', pk_unit_q: 'Bought separately: {q} × {u} = {v}', days: 'business days', fs_rem: '{a} away from free Mondial Relay delivery', fs_ok: 'Free Mondial Relay delivery', fs_one: 'Add {n} ({p}) and Mondial Relay delivery is free', fs_two: 'Add {n1} + {n2} ({p} for both) and Mondial Relay delivery is free', fs_col: 'Delivery will be free if you choose Mondial Relay', fs_add: 'Add', fs_add2: 'Add both', fs_added: 'Added ✓', pp_open: 'Choose my products', pp_title: 'Choose my products', pp_in: 'In your cart', pp_add: 'Add to cart', pp_close: 'Close', pp_minus: 'Remove one', pp_plus: 'Add one' },
   nl: { plus: '+ {p} verzendkosten {c}', from: 'gratis vanaf {t}', free_now: 'Gratis verzending {c}', alt: 'of {c} thuisbezorging: {p}',
         total: 'Geschat totaal', ship_lbl: 'Geschatte verzending ({c})', free: 'Gratis', subtotal: 'Subtotaal',
         rem: 'Nog {a} voor gratis verzending {c}', pay: 'Veilig betalen', delay: 'geleverd in {d} bij een afhaalpunt',
-        empty: 'Je winkelwagen is leeg', remove: 'Verwijderen', title: 'Mijn winkelwagen', order: 'Bestellen →', cont: 'Verder winkelen', col_note: 'Gratis verzending geldt alleen voor {m}.', tot_line: 'Geschat totaal: {v}', dest: 'Verzending naar: {p} (aan te passen bij de verzendstap)', pk_save: 'Bespaar {a} (−{p}%) t.o.v. los kopen ({v})', pk_spec: '−{p}% · {a} t.o.v. los kopen', pk_none: 'Geen noemenswaardige besparing t.o.v. los kopen', pk_unit: 'Losse prijs: {v}', pk_unit_q: 'Los gekocht: {q} × {u} = {v}', days: 'werkdagen', fs_rem: 'Nog {a} voor gratis Mondial Relay verzending', fs_ok: 'Gratis Mondial Relay verzending', fs_one: 'Voeg {n} ({p}) toe en de Mondial Relay verzending is gratis', fs_two: 'Voeg {n1} + {n2} ({p} samen) toe en de Mondial Relay verzending is gratis', fs_col: 'De verzending is gratis als je Mondial Relay kiest', fs_add: 'Toevoegen', fs_add2: 'Beide toevoegen', fs_added: 'Toegevoegd ✓' },
+        empty: 'Je winkelwagen is leeg', remove: 'Verwijderen', title: 'Mijn winkelwagen', order: 'Bestellen →', cont: 'Verder winkelen', col_note: 'Gratis verzending geldt alleen voor {m}.', tot_line: 'Geschat totaal: {v}', dest: 'Verzending naar: {p} (aan te passen bij de verzendstap)', pk_save: 'Bespaar {a} (−{p}%) t.o.v. los kopen ({v})', pk_spec: '−{p}% · {a} t.o.v. los kopen', pk_none: 'Geen noemenswaardige besparing t.o.v. los kopen', pk_unit: 'Losse prijs: {v}', pk_unit_q: 'Los gekocht: {q} × {u} = {v}', days: 'werkdagen', fs_rem: 'Nog {a} voor gratis Mondial Relay verzending', fs_ok: 'Gratis Mondial Relay verzending', fs_one: 'Voeg {n} ({p}) toe en de Mondial Relay verzending is gratis', fs_two: 'Voeg {n1} + {n2} ({p} samen) toe en de Mondial Relay verzending is gratis', fs_col: 'De verzending is gratis als je Mondial Relay kiest', fs_add: 'Toevoegen', fs_add2: 'Beide toevoegen', fs_added: 'Toegevoegd ✓', pp_open: 'Mijn producten kiezen', pp_title: 'Mijn producten kiezen', pp_in: 'In je winkelwagen', pp_add: 'In winkelwagen', pp_close: 'Sluiten', pp_minus: 'Eén minder', pp_plus: 'Eén meer' },
   de: { plus: '+ {p} Versand {c}', from: 'kostenlos ab {t}', free_now: 'Kostenloser Versand mit {c}', alt: 'oder {c} Hauszustellung: {p}',
         total: 'Geschätzte Summe', ship_lbl: 'Geschätzter Versand ({c})', free: 'Kostenlos', subtotal: 'Zwischensumme',
         rem: 'Noch {a} bis zum kostenlosen Versand mit {c}', pay: 'Sichere Zahlung', delay: 'Lieferung in {d} an einen Abholpunkt',
-        empty: 'Ihr Warenkorb ist leer', remove: 'Entfernen', title: 'Mein Warenkorb', order: 'Zur Kasse →', cont: 'Weiter einkaufen', col_note: 'Kostenloser Versand gilt nur für {m}.', tot_line: 'Geschätzte Summe: {v}', dest: 'Versand nach: {p} (im Versandschritt änderbar)', pk_save: 'Sie sparen {a} (−{p} %) gegenüber dem Einzelkauf ({v})', pk_spec: '−{p} % · {a} gegenüber Einzelkauf', pk_none: 'Keine nennenswerte Ersparnis gegenüber dem Einzelkauf', pk_unit: 'Einzelpreis: {v}', pk_unit_q: 'Einzeln gekauft: {q} × {u} = {v}', days: 'Werktage', fs_rem: 'Noch {a} bis zum kostenlosen Mondial Relay Versand', fs_ok: 'Kostenloser Mondial Relay Versand', fs_one: 'Fügen Sie {n} ({p}) hinzu und der Mondial Relay Versand ist kostenlos', fs_two: 'Fügen Sie {n1} + {n2} ({p} zusammen) hinzu und der Mondial Relay Versand ist kostenlos', fs_col: 'Der Versand ist kostenlos, wenn Sie Mondial Relay wählen', fs_add: 'Hinzufügen', fs_add2: 'Beide hinzufügen', fs_added: 'Hinzugefügt ✓' },
+        empty: 'Ihr Warenkorb ist leer', remove: 'Entfernen', title: 'Mein Warenkorb', order: 'Zur Kasse →', cont: 'Weiter einkaufen', col_note: 'Kostenloser Versand gilt nur für {m}.', tot_line: 'Geschätzte Summe: {v}', dest: 'Versand nach: {p} (im Versandschritt änderbar)', pk_save: 'Sie sparen {a} (−{p} %) gegenüber dem Einzelkauf ({v})', pk_spec: '−{p} % · {a} gegenüber Einzelkauf', pk_none: 'Keine nennenswerte Ersparnis gegenüber dem Einzelkauf', pk_unit: 'Einzelpreis: {v}', pk_unit_q: 'Einzeln gekauft: {q} × {u} = {v}', days: 'Werktage', fs_rem: 'Noch {a} bis zum kostenlosen Mondial Relay Versand', fs_ok: 'Kostenloser Mondial Relay Versand', fs_one: 'Fügen Sie {n} ({p}) hinzu und der Mondial Relay Versand ist kostenlos', fs_two: 'Fügen Sie {n1} + {n2} ({p} zusammen) hinzu und der Mondial Relay Versand ist kostenlos', fs_col: 'Der Versand ist kostenlos, wenn Sie Mondial Relay wählen', fs_add: 'Hinzufügen', fs_add2: 'Beide hinzufügen', fs_added: 'Hinzugefügt ✓', pp_open: 'Meine Produkte wählen', pp_title: 'Meine Produkte wählen', pp_in: 'In Ihrem Warenkorb', pp_add: 'In den Warenkorb', pp_close: 'Schließen', pp_minus: 'Eins weniger', pp_plus: 'Eins mehr' },
   it: { plus: '+ {p} di spedizione {c}', from: 'gratuita da {t}', free_now: 'Spedizione {c} gratuita', alt: 'oppure {c} a domicilio: {p}',
         total: 'Totale stimato', ship_lbl: 'Spedizione stimata ({c})', free: 'Gratuita', subtotal: 'Subtotale',
         rem: 'Ancora {a} per la spedizione {c} gratuita', pay: 'Pagamento sicuro', delay: 'consegna in {d} in punto di ritiro',
-        empty: 'Il tuo carrello è vuoto', remove: 'Rimuovi', title: 'Il mio carrello', order: 'Ordina →', cont: 'Continua gli acquisti', col_note: 'La spedizione gratuita vale solo per {m}.', tot_line: 'Totale stimato: {v}', dest: 'Spedizione verso: {p} (modificabile al passo spedizione)', pk_save: 'Risparmi {a} (−{p}%) rispetto all\'acquisto singolo ({v})', pk_spec: '−{p}% · {a} rispetto all\'acquisto singolo', pk_none: 'Nessun risparmio significativo rispetto all\'acquisto singolo', pk_unit: 'Prezzo singolo: {v}', pk_unit_q: 'Acquistati singolarmente: {q} × {u} = {v}', days: 'giorni lavorativi', fs_rem: 'Ancora {a} per la spedizione Mondial Relay gratuita', fs_ok: 'Spedizione Mondial Relay gratuita', fs_one: 'Aggiungi {n} ({p}) e la spedizione Mondial Relay è gratuita', fs_two: 'Aggiungi {n1} + {n2} ({p} insieme) e la spedizione Mondial Relay è gratuita', fs_col: 'La spedizione sarà gratuita se scegli Mondial Relay', fs_add: 'Aggiungi', fs_add2: 'Aggiungi entrambi', fs_added: 'Aggiunto ✓' },
+        empty: 'Il tuo carrello è vuoto', remove: 'Rimuovi', title: 'Il mio carrello', order: 'Ordina →', cont: 'Continua gli acquisti', col_note: 'La spedizione gratuita vale solo per {m}.', tot_line: 'Totale stimato: {v}', dest: 'Spedizione verso: {p} (modificabile al passo spedizione)', pk_save: 'Risparmi {a} (−{p}%) rispetto all\'acquisto singolo ({v})', pk_spec: '−{p}% · {a} rispetto all\'acquisto singolo', pk_none: 'Nessun risparmio significativo rispetto all\'acquisto singolo', pk_unit: 'Prezzo singolo: {v}', pk_unit_q: 'Acquistati singolarmente: {q} × {u} = {v}', days: 'giorni lavorativi', fs_rem: 'Ancora {a} per la spedizione Mondial Relay gratuita', fs_ok: 'Spedizione Mondial Relay gratuita', fs_one: 'Aggiungi {n} ({p}) e la spedizione Mondial Relay è gratuita', fs_two: 'Aggiungi {n1} + {n2} ({p} insieme) e la spedizione Mondial Relay è gratuita', fs_col: 'La spedizione sarà gratuita se scegli Mondial Relay', fs_add: 'Aggiungi', fs_add2: 'Aggiungi entrambi', fs_added: 'Aggiunto ✓', pp_open: 'Scegli i miei prodotti', pp_title: 'Scegli i miei prodotti', pp_in: 'Nel tuo carrello', pp_add: 'Aggiungi al carrello', pp_close: 'Chiudi', pp_minus: 'Togli uno', pp_plus: 'Aggiungi uno' },
   pt: { plus: '+ {p} de envio {c}', from: 'grátis a partir de {t}', free_now: 'Envio {c} grátis', alt: 'ou {c} ao domicílio: {p}',
         total: 'Total estimado', ship_lbl: 'Envio estimado ({c})', free: 'Grátis', subtotal: 'Subtotal',
         rem: 'Faltam {a} para o envio {c} grátis', pay: 'Pagamento seguro', delay: 'entregue em {d} num ponto de recolha',
-        empty: 'O seu carrinho está vazio', remove: 'Remover', title: 'O meu carrinho', order: 'Encomendar →', cont: 'Continuar a comprar', col_note: 'O envio grátis aplica-se apenas a {m}.', tot_line: 'Total estimado: {v}', dest: 'Envio para: {p} (pode alterar no passo de envio)', pk_save: 'Poupa {a} (−{p}%) face à compra individual ({v})', pk_spec: '−{p}% · {a} face à compra individual', pk_none: 'Sem poupança significativa face à compra individual', pk_unit: 'Preço individual: {v}', pk_unit_q: 'Comprados individualmente: {q} × {u} = {v}', days: 'dias úteis', fs_rem: 'Faltam {a} para o envio Mondial Relay grátis', fs_ok: 'Envio Mondial Relay grátis', fs_one: 'Adicione {n} ({p}) e o envio Mondial Relay é grátis', fs_two: 'Adicione {n1} + {n2} ({p} os 2) e o envio Mondial Relay é grátis', fs_col: 'O envio será grátis se escolher Mondial Relay', fs_add: 'Adicionar', fs_add2: 'Adicionar os 2', fs_added: 'Adicionado ✓' },
+        empty: 'O seu carrinho está vazio', remove: 'Remover', title: 'O meu carrinho', order: 'Encomendar →', cont: 'Continuar a comprar', col_note: 'O envio grátis aplica-se apenas a {m}.', tot_line: 'Total estimado: {v}', dest: 'Envio para: {p} (pode alterar no passo de envio)', pk_save: 'Poupa {a} (−{p}%) face à compra individual ({v})', pk_spec: '−{p}% · {a} face à compra individual', pk_none: 'Sem poupança significativa face à compra individual', pk_unit: 'Preço individual: {v}', pk_unit_q: 'Comprados individualmente: {q} × {u} = {v}', days: 'dias úteis', fs_rem: 'Faltam {a} para o envio Mondial Relay grátis', fs_ok: 'Envio Mondial Relay grátis', fs_one: 'Adicione {n} ({p}) e o envio Mondial Relay é grátis', fs_two: 'Adicione {n1} + {n2} ({p} os 2) e o envio Mondial Relay é grátis', fs_col: 'O envio será grátis se escolher Mondial Relay', fs_add: 'Adicionar', fs_add2: 'Adicionar os 2', fs_added: 'Adicionado ✓', pp_open: 'Escolher os meus produtos', pp_title: 'Escolher os meus produtos', pp_in: 'No seu carrinho', pp_add: 'Adicionar ao carrinho', pp_close: 'Fechar', pp_minus: 'Tirar um', pp_plus: 'Adicionar um' },
   es: { plus: '+ {p} de envío {c}', from: 'gratis desde {t}', free_now: 'Envío {c} gratis', alt: 'o {c} a domicilio: {p}',
         total: 'Total estimado', ship_lbl: 'Envío estimado ({c})', free: 'Gratis', subtotal: 'Subtotal',
         rem: 'Faltan {a} para el envío {c} gratis', pay: 'Pago seguro', delay: 'entregado en {d} en punto de recogida',
-        empty: 'Tu carrito está vacío', remove: 'Quitar', title: 'Mi carrito', order: 'Pedir →', cont: 'Seguir comprando', col_note: 'El envío gratis solo se aplica a {m}.', tot_line: 'Total estimado: {v}', dest: 'Envío a: {p} (puedes cambiarlo en el paso de envío)', pk_save: 'Ahorras {a} (−{p}%) frente a la compra por separado ({v})', pk_spec: '−{p}% · {a} frente a la compra por separado', pk_none: 'Sin ahorro significativo frente a la compra por separado', pk_unit: 'Precio por separado: {v}', pk_unit_q: 'Por separado: {q} × {u} = {v}', days: 'días hábiles', fs_rem: 'Faltan {a} para el envío Mondial Relay gratis', fs_ok: 'Envío Mondial Relay gratis', fs_one: 'Añade {n} ({p}) y el envío Mondial Relay es gratis', fs_two: 'Añade {n1} + {n2} ({p} los 2) y el envío Mondial Relay es gratis', fs_col: 'El envío será gratis si eliges Mondial Relay', fs_add: 'Añadir', fs_add2: 'Añadir los 2', fs_added: 'Añadido ✓' }
+        empty: 'Tu carrito está vacío', remove: 'Quitar', title: 'Mi carrito', order: 'Pedir →', cont: 'Seguir comprando', col_note: 'El envío gratis solo se aplica a {m}.', tot_line: 'Total estimado: {v}', dest: 'Envío a: {p} (puedes cambiarlo en el paso de envío)', pk_save: 'Ahorras {a} (−{p}%) frente a la compra por separado ({v})', pk_spec: '−{p}% · {a} frente a la compra por separado', pk_none: 'Sin ahorro significativo frente a la compra por separado', pk_unit: 'Precio por separado: {v}', pk_unit_q: 'Por separado: {q} × {u} = {v}', days: 'días hábiles', fs_rem: 'Faltan {a} para el envío Mondial Relay gratis', fs_ok: 'Envío Mondial Relay gratis', fs_one: 'Añade {n} ({p}) y el envío Mondial Relay es gratis', fs_two: 'Añade {n1} + {n2} ({p} los 2) y el envío Mondial Relay es gratis', fs_col: 'El envío será gratis si eliges Mondial Relay', fs_add: 'Añadir', fs_add2: 'Añadir los 2', fs_added: 'Añadido ✓', pp_open: 'Elegir mis productos', pp_title: 'Elegir mis productos', pp_in: 'En tu carrito', pp_add: 'Añadir al carrito', pp_close: 'Cerrar', pp_minus: 'Quitar uno', pp_plus: 'Añadir uno' }
 };
 
 function _shipT() {
@@ -547,6 +547,7 @@ function freeShipBlockHTML(subtotal, country, carrier) {
       '<button type="button" class="fsb-btn" onclick="addSuggested([' + sg.ids.map(function (i) { return '\'' + i + '\''; }).join(',') + '], this)">' +
       (sg.ids.length === 1 ? T.fs_add : T.fs_add2) + '</button></div>';
   }
+  html += '<button type="button" class="fsb-pick" onclick="openProductPicker()">' + T.pp_open + ' →</button>';
   return html + '</div>';
 }
 
@@ -567,7 +568,165 @@ function _injectFsbCSS() {
     '.fsb-imgs img+img{margin-left:-10px;}',
     '.fsb-sug-txt{flex:1;font-size:12px;color:var(--mid,#6B5B4E);line-height:1.4;}',
     '.fsb-btn{flex:1 1 100%;padding:11px 12px;background:var(--dark,#1C1612);color:#fff;border:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-family:inherit;}',
-    '.fsb-btn:disabled{background:#4a7c59;cursor:default;}'
+    '.fsb-btn:disabled{background:#4a7c59;cursor:default;}',
+    '.fsb-pick{display:block;width:100%;margin-top:8px;padding:10px 12px;background:transparent;color:var(--dark,#1C1612);border:1px solid var(--dark,#1C1612);font-size:11px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-family:inherit;}'
+  ].join('');
+  document.head.appendChild(s);
+}
+
+/* ── Fenêtre « Choisir mes produits » ──────────────────────────────────
+   Liste tous les produits en stock (hors sac cadeau), quantités modifiables,
+   progression vers la livraison Mondial Relay offerte mise à jour en direct.
+   « Ajouter au panier » applique toute la sélection d'un coup. */
+var _pickSel = null;
+
+function _pickerIds() {
+  return Object.keys(PRODUCTS).filter(function (id) {
+    if (id === 'sac-cadeau') return false;
+    return !(_stockStatus && _stockStatus[id] === 'rupture');
+  });
+}
+
+function _pickSubtotal() {
+  var sub = 0;
+  getCart().forEach(function (i) {        // articles hors liste (ex. sac cadeau) gardés tels quels
+    if (!(i.id in _pickSel) && PRODUCTS[i.id]) sub += PRODUCTS[i.id].price * i.qty;
+  });
+  Object.keys(_pickSel).forEach(function (id) { sub += PRODUCTS[id].price * _pickSel[id]; });
+  return Math.round(sub * 100) / 100;
+}
+
+function _renderPickerProgress() {
+  var el = document.getElementById('ppProgress');
+  if (!el) return;
+  var T = _shipT(), thr = SHIP.freeThreshold, sub = _pickSubtotal();
+  var pct = Math.max(0, Math.min(100, Math.round(sub / thr * 100)));
+  var ok = sub >= thr;
+  el.className = 'fsb' + (ok ? ' fsb-ok' : '');
+  el.innerHTML = '<div class="fsb-msg">' + (ok ? '✓ ' + T.fs_ok : _fill(T.fs_rem, { a: '<strong>' + fmtEUR(thr - sub) + '</strong>' })) + '</div>' +
+    '<div class="fsb-track"><div class="fsb-fill" style="width:' + (ok ? 100 : pct) + '%"></div></div>';
+  // le bouton n'est actif que si la sélection change quelque chose
+  var btn = document.getElementById('ppAdd');
+  if (btn) {
+    var changed = getCart().some(function (i) { return (i.id in _pickSel) && _pickSel[i.id] !== i.qty; }) ||
+      Object.keys(_pickSel).some(function (id) { return _pickSel[id] > 0 && !getCart().some(function (i) { return i.id === id; }); });
+    btn.disabled = !changed;
+  }
+}
+
+function pickerQty(id, delta) {
+  _pickSel[id] = Math.max(0, Math.min(99, (_pickSel[id] || 0) + delta));
+  var q = document.querySelector('.pp-row[data-id="' + id + '"] .pp-qty');
+  if (q) q.textContent = _pickSel[id];
+  var row = document.querySelector('.pp-row[data-id="' + id + '"]');
+  if (row) row.classList.toggle('pp-sel', _pickSel[id] > 0);
+  _renderPickerProgress();
+}
+
+function openProductPicker() {
+  _injectFsbCSS();
+  _injectPickerCSS();
+  _loadStockOnce();
+  closeProductPicker(true);
+  var T = _shipT();
+  var inCart = {};
+  getCart().forEach(function (i) { inCart[i.id] = i.qty; });
+  _pickSel = {};
+  var rows = _pickerIds().map(function (id) {
+    var p = PRODUCTS[id], q = inCart[id] || 0;
+    _pickSel[id] = q;
+    var old = (typeof p.oldPrice === 'number' && p.oldPrice > p.price) ? ' <s>' + fmtEUR(p.oldPrice) + '</s>' : '';
+    return '<div class="pp-row' + (q > 0 ? ' pp-sel' : '') + '" data-id="' + id + '">' +
+      '<img src="' + p.image + '" alt="" loading="lazy">' +
+      '<div class="pp-info"><div class="pp-name">' + _productName(id) + '</div>' +
+      '<div class="pp-price">' + fmtEUR(p.price) + old + '</div>' +
+      (q > 0 ? '<div class="pp-in">' + T.pp_in + '</div>' : '') + '</div>' +
+      '<div class="pp-ctrl"><button type="button" aria-label="' + T.pp_minus + '" onclick="pickerQty(\'' + id + '\',-1)">−</button>' +
+      '<span class="pp-qty">' + q + '</span>' +
+      '<button type="button" aria-label="' + T.pp_plus + '" onclick="pickerQty(\'' + id + '\',1)">+</button></div></div>';
+  }).join('');
+  var ov = document.createElement('div');
+  ov.id = 'ppOverlay';
+  ov.setAttribute('role', 'dialog');
+  ov.setAttribute('aria-modal', 'true');
+  ov.innerHTML = '<div class="pp-card">' +
+    '<div class="pp-head"><span class="pp-title">' + T.pp_title + '</span>' +
+    '<button type="button" class="pp-x" aria-label="' + T.pp_close + '" onclick="closeProductPicker()">✕</button></div>' +
+    '<div class="pp-prog"><div id="ppProgress"></div></div>' +
+    '<div class="pp-list">' + rows + '</div>' +
+    '<div class="pp-foot"><button type="button" id="ppAdd" class="pp-add" onclick="applyProductPicker()">' + T.pp_add + '</button>' +
+    '<button type="button" class="pp-close" onclick="closeProductPicker()">' + T.pp_close + '</button></div></div>';
+  ov.addEventListener('click', function (e) { if (e.target === ov) closeProductPicker(); });
+  document.body.appendChild(ov);
+  document.documentElement.classList.add('pp-lock');
+  document.addEventListener('keydown', _ppKey);
+  _renderPickerProgress();
+  var add = document.getElementById('ppAdd'); if (add) add.focus();
+}
+
+function _ppKey(e) {
+  if (e.key === 'Escape' && document.getElementById('ppOverlay')) closeProductPicker();
+}
+
+function closeProductPicker(silent) {
+  var ov = document.getElementById('ppOverlay');
+  if (ov) ov.remove();
+  document.documentElement.classList.remove('pp-lock');
+  document.removeEventListener('keydown', _ppKey);
+  if (!silent) _pickSel = null;
+}
+
+function applyProductPicker() {
+  if (!_pickSel) return;
+  var sel = _pickSel;
+  // Articles déjà présents : même place, nouvelle quantité (retirés si 0).
+  // Articles hors liste (ex. sac cadeau) : inchangés. Nouveaux : ajoutés à la fin.
+  var seen = {};
+  var cart = getCart().filter(function (i) {
+    seen[i.id] = true;
+    if (!(i.id in sel)) return true;
+    i.qty = sel[i.id];
+    return i.qty > 0;
+  });
+  Object.keys(sel).forEach(function (id) {
+    if (!seen[id] && sel[id] > 0) cart.push({ id: id, qty: sel[id] });
+  });
+  saveCart(cart);
+  closeProductPicker();
+  if (document.querySelector('.cart-drawer.open')) _renderDrawerItems();
+  if (typeof renderCart === 'function' && document.getElementById('cartSection')) renderCart();
+}
+
+function _injectPickerCSS() {
+  if (document.getElementById('pp-css')) return;
+  var s = document.createElement('style');
+  s.id = 'pp-css';
+  s.textContent = [
+    'html.pp-lock,html.pp-lock body{overflow:hidden;}',
+    '#ppOverlay{position:fixed;inset:0;z-index:100000;background:rgba(28,22,18,0.55);display:flex;align-items:flex-end;justify-content:center;}',
+    '@media(min-width:601px){#ppOverlay{align-items:center;padding:20px;}}',
+    '.pp-card{background:var(--cream,#FAF6F1);width:100%;max-width:480px;max-height:92vh;max-height:92dvh;display:flex;flex-direction:column;font-family:var(--font-sans,system-ui,sans-serif);box-shadow:0 -10px 40px rgba(0,0,0,.2);}',
+    '.pp-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid rgba(184,151,90,0.2);}',
+    '.pp-title{font-family:var(--font-serif,Georgia,serif);font-size:20px;color:var(--dark,#1C1612);}',
+    '.pp-x{background:none;border:none;font-size:20px;cursor:pointer;color:var(--mid,#6B5B4E);padding:4px 8px;}',
+    '.pp-prog{padding:12px 20px 0;}',
+    '.pp-prog .fsb{margin:0 0 8px;}',
+    '.pp-list{overflow-y:auto;padding:4px 20px;flex:1;-webkit-overflow-scrolling:touch;}',
+    '.pp-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(184,151,90,0.12);}',
+    '.pp-row img{width:52px;height:52px;object-fit:contain;background:var(--warm,#F2E8DD);flex-shrink:0;}',
+    '.pp-info{flex:1;min-width:0;}',
+    '.pp-name{font-size:13px;color:var(--dark,#1C1612);line-height:1.3;}',
+    '.pp-price{font-size:13px;color:var(--gold,#B8975A);margin-top:2px;}',
+    '.pp-price s{color:var(--light,#A8958A);margin-left:6px;font-size:12px;}',
+    '.pp-in{display:inline-block;margin-top:4px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#4a7c59;background:rgba(74,124,89,.1);padding:2px 6px;}',
+    '.pp-sel .pp-name{font-weight:600;}',
+    '.pp-ctrl{display:flex;align-items:center;flex-shrink:0;border:1px solid rgba(184,151,90,0.4);}',
+    '.pp-ctrl button{width:34px;height:34px;border:none;background:none;font-size:17px;cursor:pointer;color:var(--dark,#1C1612);}',
+    '.pp-qty{min-width:22px;text-align:center;font-size:14px;}',
+    '.pp-foot{padding:12px 20px calc(12px + env(safe-area-inset-bottom));border-top:1px solid rgba(184,151,90,0.2);display:flex;flex-direction:column;gap:6px;}',
+    '.pp-add{padding:14px;background:var(--dark,#1C1612);color:#fff;border:none;font-size:12px;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;font-family:inherit;}',
+    '.pp-add:disabled{opacity:.4;cursor:default;}',
+    '.pp-close{padding:8px;background:none;border:none;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid,#6B5B4E);cursor:pointer;font-family:inherit;}'
   ].join('');
   document.head.appendChild(s);
 }
@@ -708,7 +867,9 @@ function drawerRemove(id) {
 }
 
 function _handleDrawerKey(e) {
-  if (e.key === 'Escape') closeCartDrawer();
+  if (e.key !== 'Escape') return;
+  if (document.getElementById('ppOverlay')) { closeProductPicker(); return; } // d'abord la fenêtre produits
+  closeCartDrawer();
 }
 
 function openCartDrawer() {
