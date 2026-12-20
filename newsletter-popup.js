@@ -15,16 +15,34 @@
   };
   var t = NLT[lang] || NLT.fr;
 
-  // Attendre 7s — si banner cookie visible, attendre qu'il soit fermé
+  // Jamais pendant un achat : pas sur le panier, la livraison, le paiement ni la confirmation
+  if (/\/(cart|checkout|paiement|confirmation)(\.html)?\/?$/.test(location.pathname)) return;
+
+  // Attendre 7s — si banner cookie visible, attendre qu'il soit fermé ;
+  // si le tiroir panier est ouvert, attendre qu'il soit refermé
   function tryShow() {
     var banner = document.getElementById('cookieBanner');
     if (banner && !window._cookieDone) {
       setTimeout(tryShow, 2000);
       return;
     }
+    if (document.querySelector('.cart-drawer.open')) {
+      setTimeout(tryShow, 3000);
+      return;
+    }
+    if (document.getElementById('nlOverlay')) return;
     showPopup();
   }
   setTimeout(tryShow, 7000);
+
+  // Appelé à l'ouverture du tiroir panier : la fenêtre se retire sans être
+  // marquée comme vue, et reviendra une fois le tiroir refermé.
+  window.nlHide = function() {
+    var el = document.getElementById('nlOverlay');
+    if (!el) return;
+    el.remove();
+    setTimeout(tryShow, 3000);
+  };
 
   function showPopup() {
     var css = document.createElement('style');
@@ -99,6 +117,7 @@
     localStorage.setItem(KEY, '1');
     var el = document.getElementById('nlOverlay');
     if (!el) return;
+    el.style.pointerEvents = 'none'; // ne bloque plus aucun clic pendant la disparition
     el.style.opacity = '0';
     setTimeout(function(){ el.remove(); }, 400);
   };

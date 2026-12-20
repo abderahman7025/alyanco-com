@@ -16,7 +16,8 @@ export default async function handler(req, res) {
   if (!secretKey) return res.status(500).json({ error: 'Configuration manquante' });
 
   const { amount, orderNumber, delivery, totalWeight, items, carrier, promoCode, country } = req.body || {};
-  const shipCountry = String(country || (delivery && delivery.pays) || 'FR').toUpperCase().slice(0, 2);
+  // Pays de l'ADRESSE de livraison en priorité : c'est lui qui décide du tarif et de la gratuité
+  const shipCountry = String((delivery && delivery.pays) || country || 'FR').toUpperCase().slice(0, 2);
 
   // ── Résoudre le taux de remise depuis le code promo (jamais depuis le client) ──
   let verifiedPromoRate = 0;
