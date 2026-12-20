@@ -101,12 +101,6 @@ nav{position:sticky;top:0;z-index:90;padding:0 60px;height:72px;display:flex;ali
 .summary-line.delivery{color:var(--gold);}
 .summary-line.total{font-family:var(--font-serif);font-size:22px;font-weight:500;color:var(--dark);margin-top:16px;padding-top:16px;border-top:1px solid rgba(184,151,90,0.3);}
 .summary-divider{height:1px;background:rgba(184,151,90,0.2);margin:16px 0;}
-.free-delivery-bar{background:rgba(184,151,90,0.08);border:1px solid rgba(184,151,90,0.25);padding:14px 18px;margin-bottom:20px;font-size:12px;color:var(--mid);line-height:1.6;border-radius:2px;}
-.free-delivery-bar strong{color:var(--gold);}
-.fdb-track{height:5px;background:rgba(184,151,90,0.18);border-radius:3px;margin-top:10px;overflow:hidden;}
-.fdb-fill{height:100%;background:linear-gradient(90deg,var(--gold-light),var(--gold));border-radius:3px;transition:width 0.8s cubic-bezier(0.16,1,0.3,1);}
-.fdb-reached{background:rgba(74,124,89,0.1);border-color:rgba(74,124,89,0.3);color:#2d6a4f;}
-.fdb-reached strong{color:#2d6a4f;}
 .trust-icons{display:flex;gap:16px;margin-top:24px;padding-top:20px;border-top:1px solid rgba(184,151,90,0.15);}
 .trust-icon{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--light);}
 /* CARRIER SELECTOR */
@@ -246,7 +240,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script src="/api/prices"></script>
-<script src="cart.js?v=5"></script>
+<script src="cart.js?v=6"></script>
 <script>
 const dot = document.getElementById('cursorDot'), ring = document.getElementById('cursorRing');
 let mx=0,my=0,rx=0,ry=0;
@@ -285,7 +279,6 @@ var CT = (function(){
       continue:'← Continuer mes achats', order:'Passer la commande →',
       carrier_label:'Mode de livraison', carrier_mr:'Mondial Relay', carrier_col:'Colissimo domicile',
       free:'Offerte ✓', delivery:'Livraison', weight_pre:'Poids total : ', weight_suf:' g',
-      mr_ok:'✓ Livraison Mondial Relay offerte !', mr_rem:'Plus que {amt} pour la livraison <strong>Mondial Relay offerte</strong>',
       summary:'Récapitulatif', subtotal:'Sous-total', total:'Total', checkout:'Commander →',
       secure:'🔒 Paiement sécurisé', err_msg:"Une erreur s'est produite lors du chargement du panier.", err_btn:'Vider le panier et réessayer',
       gift_question:'Il s\'agit d\'un cadeau ?', gift_name:'Sac cadeau ALYA&nbsp;&amp;&nbsp;CO.', gift_unit:'sac', gift_added:'✦ Ajouté à votre commande', gift_per:'/ sac' },
@@ -295,7 +288,6 @@ var CT = (function(){
       continue:'← Continue shopping', order:'Place order →',
       carrier_label:'Delivery method', carrier_mr:'Mondial Relay', carrier_col:'Colissimo home delivery',
       free:'Free ✓', delivery:'Shipping', weight_pre:'Total weight: ', weight_suf:' g',
-      mr_ok:'✓ Free Mondial Relay delivery!', mr_rem:'Only {amt} more for <strong>free Mondial Relay delivery</strong>',
       summary:'Order summary', subtotal:'Subtotal', total:'Total', checkout:'Checkout →',
       secure:'🔒 Secure payment', err_msg:'An error occurred while loading your cart.', err_btn:'Clear cart and retry',
       gift_question:'Is this a gift?', gift_name:'ALYA&nbsp;&amp;&nbsp;CO. gift bag', gift_unit:'bag', gift_added:'✦ Added to your order', gift_per:'/ bag' },
@@ -305,7 +297,6 @@ var CT = (function(){
       continue:'← Verder winkelen', order:'Bestelling plaatsen →',
       carrier_label:'Bezorgmethode', carrier_mr:'Mondial Relay', carrier_col:'Colissimo thuisbezorging',
       free:'Gratis ✓', delivery:'Verzending', weight_pre:'Totaalgewicht: ', weight_suf:' g',
-      mr_ok:'✓ Gratis Mondial Relay levering!', mr_rem:'Nog {amt} voor <strong>gratis Mondial Relay levering</strong>',
       summary:'Besteloverzicht', subtotal:'Subtotaal', total:'Totaal', checkout:'Bestellen →',
       secure:'🔒 Veilige betaling', err_msg:'Er is een fout opgetreden bij het laden van uw winkelwagen.', err_btn:'Winkelwagen leegmaken en opnieuw proberen',
       gift_question:'Is dit een cadeau?', gift_name:'ALYA&nbsp;&amp;&nbsp;CO. cadeautas', gift_unit:'tas', gift_added:'✦ Toegevoegd aan uw bestelling', gift_per:'/ tas' },
@@ -315,7 +306,6 @@ var CT = (function(){
       continue:'← Weiter einkaufen', order:'Bestellung aufgeben →',
       carrier_label:'Liefermethode', carrier_mr:'Mondial Relay', carrier_col:'Colissimo Hauszustellung',
       free:'Kostenlos ✓', delivery:'Versand', weight_pre:'Gesamtgewicht: ', weight_suf:' g',
-      mr_ok:'✓ Kostenlose Mondial Relay Lieferung!', mr_rem:'Noch {amt} für <strong>kostenlose Mondial Relay Lieferung</strong>',
       summary:'Bestellübersicht', subtotal:'Zwischensumme', total:'Gesamt', checkout:'Bestellen →',
       secure:'🔒 Sichere Zahlung', err_msg:'Beim Laden Ihres Warenkorbs ist ein Fehler aufgetreten.', err_btn:'Warenkorb leeren und erneut versuchen',
       gift_question:'Ist das ein Geschenk?', gift_name:'ALYA&nbsp;&amp;&nbsp;CO. Geschenktasche', gift_unit:'Tasche', gift_added:'✦ Zu Ihrer Bestellung hinzugefügt', gift_per:'/ Tasche' },
@@ -325,7 +315,6 @@ var CT = (function(){
       continue:'← Continua gli acquisti', order:'Effettua ordine →',
       carrier_label:'Metodo di consegna', carrier_mr:'Mondial Relay', carrier_col:'Colissimo a domicilio',
       free:'Gratuita ✓', delivery:'Spedizione', weight_pre:'Peso totale: ', weight_suf:' g',
-      mr_ok:'✓ Consegna Mondial Relay gratuita!', mr_rem:'Ancora {amt} per la <strong>consegna Mondial Relay gratuita</strong>',
       summary:'Riepilogo ordine', subtotal:'Subtotale', total:'Totale', checkout:'Ordina →',
       secure:'🔒 Pagamento sicuro', err_msg:'Si è verificato un errore durante il caricamento del carrello.', err_btn:'Svuota carrello e riprova',
       gift_question:'È un regalo?', gift_name:'Borsa regalo ALYA&nbsp;&amp;&nbsp;CO.', gift_unit:'borsa', gift_added:'✦ Aggiunto al tuo ordine', gift_per:'/ borsa' },
@@ -335,7 +324,6 @@ var CT = (function(){
       continue:'← Continuar a comprar', order:'Efetuar encomenda →',
       carrier_label:'Método de entrega', carrier_mr:'Mondial Relay', carrier_col:'Colissimo ao domicílio',
       free:'Grátis ✓', delivery:'Envio', weight_pre:'Peso total: ', weight_suf:' g',
-      mr_ok:'✓ Entrega Mondial Relay gratuita!', mr_rem:'Ainda {amt} para <strong>entrega Mondial Relay gratuita</strong>',
       summary:'Resumo da encomenda', subtotal:'Subtotal', total:'Total', checkout:'Encomendar →',
       secure:'🔒 Pagamento seguro', err_msg:'Ocorreu um erro ao carregar o seu carrinho.', err_btn:'Limpar carrinho e tentar novamente',
       gift_question:'É um presente?', gift_name:'Saco de presente ALYA&nbsp;&amp;&nbsp;CO.', gift_unit:'saco', gift_added:'✦ Adicionado à sua encomenda', gift_per:'/ saco' },
@@ -345,7 +333,6 @@ var CT = (function(){
       continue:'← Seguir comprando', order:'Realizar pedido →',
       carrier_label:'Método de entrega', carrier_mr:'Mondial Relay', carrier_col:'Colissimo a domicilio',
       free:'Gratis ✓', delivery:'Envío', weight_pre:'Peso total: ', weight_suf:' g',
-      mr_ok:'✓ ¡Envío Mondial Relay gratuito!', mr_rem:'Solo {amt} más para <strong>envío Mondial Relay gratuito</strong>',
       summary:'Resumen del pedido', subtotal:'Subtotal', total:'Total', checkout:'Pedir →',
       secure:'🔒 Pago seguro', err_msg:'Se ha producido un error al cargar tu carrito.', err_btn:'Vaciar carrito e intentar de nuevo',
       gift_question:'¿Es un regalo?', gift_name:'Bolsa de regalo ALYA&nbsp;&amp;&nbsp;CO.', gift_unit:'bolsa', gift_added:'✦ Añadido a tu pedido', gift_per:'/ bolsa' }
@@ -366,6 +353,7 @@ var CT = (function(){
 
 function renderCart() {
   var section = document.getElementById('cartSection');
+  _injectFreeShippingCSS();
   try {
 
   var items = getCartItems();
@@ -380,8 +368,11 @@ function renderCart() {
     return;
   }
 
+  /* ── bloc livraison offerte (Mondial Relay uniquement) ── */
+  var fsHtml = carrier === 'mondial-relay' ? renderFreeShippingBlock('page') : '';
+
   /* ── items list ── */
-  var itemsHtml = '<div class="cart-items-header"><span>'+CT.col_product+'</span><span>'+CT.col_qty+'</span><span>'+CT.col_total+'</span><span></span></div>';
+  var itemsHtml = fsHtml + '<div class="cart-items-header"><span>'+CT.col_product+'</span><span>'+CT.col_qty+'</span><span>'+CT.col_total+'</span><span></span></div>';
   items.forEach(function(item) {
     var p = PRODUCTS[item.id];
     var weightInfo = p ? ' · ' + (p.weight * item.qty) + ' g' : '';
@@ -418,14 +409,8 @@ function renderCart() {
   var deliveryText;
   if (delivery === 0) {
     deliveryText = '<div class="summary-line delivery"><span>'+CT.delivery+'</span><span style="color:#4a7c59;font-weight:500">'+CT.free+'</span></div>';
-    deliveryText += '<div class="free-delivery-bar fdb-reached"><strong>'+CT.mr_ok+'</strong><div class="fdb-track"><div class="fdb-fill" style="width:100%"></div></div></div>';
   } else {
     deliveryText = '<div class="summary-line"><span>'+CT.delivery+'<br><small style="color:var(--light);font-size:12px">'+CT.weight_pre+weight+CT.weight_suf+'</small></span><span>'+fmt(delivery)+'</span></div>';
-    if (carrier === 'mondial-relay' && subtotal < 45) {
-      var remaining = 45 - subtotal;
-      var pct = Math.round((subtotal / 45) * 100);
-      deliveryText += '<div class="free-delivery-bar">'+CT.mr_rem.replace('{amt}', fmt(remaining))+'<div class="fdb-track"><div class="fdb-fill" style="width:'+pct+'%"></div></div></div>';
-    }
   }
 
   /* ── gift bag section ── */
@@ -460,6 +445,7 @@ function renderCart() {
     '<div class="trust-icons"><div class="trust-icon">'+CT.secure+'</div></div></div>';
 
   section.innerHTML = '<div>' + itemsHtml + '</div>' + giftHtml + summaryHtml;
+  animateFreeShippingBars(section);
 
   } catch(err) {
     console.error('[ALYA cart] Erreur renderCart:', err);

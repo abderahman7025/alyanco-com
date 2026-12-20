@@ -242,7 +242,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- Sendcloud Service Point Picker -->
 <script src="https://embed.sendcloud.sc/spp/1.0.0/api.min.js"></script>
 <script src="/api/prices"></script>
-<script src="cart.js?v=5"></script>
+<script src="cart.js?v=6"></script>
 <script>
 /* ── Traductions checkout ── */
 var CHT = (function(){
@@ -484,7 +484,9 @@ var CHT = (function(){
     /* Country options */
     var sel=document.querySelector('select[name="pays"]');
     if(sel){ var m={'BE':'opt_BE','CH':'opt_CH','LU':'opt_LU','ES':'opt_ES','IT':'opt_IT','DE':'opt_DE'};
-      Array.from(sel.options).forEach(function(o){ if(m[o.value] && cht[m[o.value]]) o.text=cht[m[o.value]]; }); }
+      Array.from(sel.options).forEach(function(o){ if(m[o.value] && cht[m[o.value]]) o.text=cht[m[o.value]]; });
+      /* Pays retenu pour le bloc « livraison offerte » du panier */
+      sel.addEventListener('change', function(){ localStorage.setItem('alyanco_country', sel.value); }); }
     /* Relay */
     sid('_co_relay_lbl', cht.relay_lbl);
     sid('_co_relay_empty', cht.relay_empty);

@@ -129,6 +129,9 @@ const PRODUCTS = {
   });
 })();
 
+// Seuil de livraison Mondial Relay offerte (même valeur que api/_security.js)
+var FREE_SHIPPING_THRESHOLD = 45;
+
 // Grille Mondial Relay 2026 — France métropolitaine [poids max g, tarif €]
 var MONDIAL_RELAY_TARIFS = [
   [150,   4.15],
@@ -176,8 +179,8 @@ function getShippingCost(carrier) {
   carrier = carrier || getSelectedCarrier();
   var subtotal = getCartSubtotal();
   var weight = getCartTotalWeight();
-  // Livraison offerte dès 45€ UNIQUEMENT pour Mondial Relay
-  if (carrier === 'mondial-relay' && subtotal >= 45) return 0;
+  // Livraison offerte dès le seuil UNIQUEMENT pour Mondial Relay
+  if (carrier === 'mondial-relay' && subtotal >= FREE_SHIPPING_THRESHOLD) return 0;
   var grid = carrier === 'colissimo' ? COLISSIMO_TARIFS : MONDIAL_RELAY_TARIFS;
   for (var j = 0; j < grid.length; j++) {
     if (weight <= grid[j][0]) return grid[j][1];
@@ -255,6 +258,163 @@ function updateCartBadge() {
   });
 }
 
+/* ── Bloc « livraison offerte » (tiroir + page panier) ── */
+
+// Pays où la livraison Mondial Relay est offerte dès le seuil
+var FREE_SHIPPING_COUNTRIES = ['FR', 'BE', 'LU', 'DE', 'NL'];
+
+var FS_T = {
+  fr: { rem: 'Plus que {amt} pour la livraison offerte', ok: 'Livraison Mondial Relay offerte', with: 'Complétez avec', add: 'Ajouter' },
+  en: { rem: 'Only {amt} left for free delivery', ok: 'Free Mondial Relay delivery', with: 'Complete with', add: 'Add' },
+  nl: { rem: 'Nog {amt} tot gratis verzending', ok: 'Gratis verzending met Mondial Relay', with: 'Vul aan met', add: 'Toevoegen' },
+  de: { rem: 'Nur noch {amt} bis zum kostenlosen Versand', ok: 'Kostenloser Versand mit Mondial Relay', with: 'Ergänzen Sie mit', add: 'Hinzufügen' },
+  it: { rem: 'Ancora {amt} per la spedizione gratuita', ok: 'Spedizione Mondial Relay gratuita', with: 'Completa con', add: 'Aggiungi' },
+  pt: { rem: 'Faltam {amt} para a entrega grátis', ok: 'Entrega Mondial Relay grátis', with: 'Complete com', add: 'Adicionar' },
+  es: { rem: 'Solo faltan {amt} para el envío gratis', ok: 'Envío Mondial Relay gratis', with: 'Complétalo con', add: 'Añadir' }
+};
+
+function _fsLang() {
+  var l = localStorage.getItem('alya_lang') || 'fr';
+  return FS_T[l] ? l : 'fr';
+}
+
+function _fsMoney(n) { return n.toFixed(2).replace('.', ',') + ' €'; }
+
+// Pays de livraison : celui choisi au checkout, sinon celui déduit de l'IP.
+// Inconnu (IP non résolue, site en local) : on considère la France, marché principal.
+function getShippingCountry() {
+  var c = localStorage.getItem('alyanco_country') || sessionStorage.getItem('alyanco_geo') || '';
+  return c || 'FR';
+}
+
+function isFreeShippingCountry() {
+  return FREE_SHIPPING_COUNTRIES.indexOf(getShippingCountry()) !== -1;
+}
+
+// Une seule requête par session ; le panier se met à jour quand la réponse arrive.
+(function _fsLoadGeo() {
+  if (localStorage.getItem('alyanco_country') || sessionStorage.getItem('alyanco_geo') !== null) return;
+  if (!window.fetch) return;
+  fetch('/api/geo', { credentials: 'same-origin' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      sessionStorage.setItem('alyanco_geo', (d && d.country) || '');
+      if (!d || !d.country) return;
+      if (document.querySelector('.cart-drawer')) _renderDrawerItems();
+      if (typeof renderCart === 'function' && document.getElementById('cartSection')) renderCart();
+    })
+    .catch(function () { sessionStorage.setItem('alyanco_geo', ''); });
+})();
+
+// Produit complémentaire (absent du panier) le moins cher qui fait atteindre le seuil.
+// Si aucun n'y suffit seul, celui qui en rapproche le plus.
+function getFreeShippingSuggestion(remaining) {
+  var inCart = {};
+  getCart().forEach(function (i) { inCart[i.id] = true; });
+  var best = null, biggest = null;
+  Object.keys(PRODUCTS).forEach(function (id) {
+    if (id === 'sac-cadeau' || inCart[id]) return;
+    var p = PRODUCTS[id];
+    if (typeof p.price !== 'number') return;
+    if (p.price >= remaining && (!best || p.price < best.price)) best = { id: id, price: p.price };
+    if (!biggest || p.price > biggest.price) biggest = { id: id, price: p.price };
+  });
+  return best || biggest;
+}
+
+var _fsLastRatio = {};
+
+// Retourne le HTML du bloc, ou '' s'il ne doit pas s'afficher.
+// ctx : 'drawer' ou 'page' (sert à savoir quoi rafraîchir après un ajout).
+function renderFreeShippingBlock(ctx) {
+  if (!isFreeShippingCountry()) return '';
+  var t = FS_T[_fsLang()];
+  var subtotal = getCartSubtotal();
+  var threshold = FREE_SHIPPING_THRESHOLD;
+  var ratio = Math.min(subtotal / threshold, 1);
+  var from = _fsLastRatio[ctx] !== undefined ? _fsLastRatio[ctx] : ratio;
+  _fsLastRatio[ctx] = ratio;
+
+  var bar = '<div class="fs-track" role="progressbar" aria-valuemin="0" aria-valuemax="' + threshold +
+    '" aria-valuenow="' + Math.min(subtotal, threshold).toFixed(2) + '">' +
+    '<div class="fs-fill" data-to="' + ratio + '" style="transform:scaleX(' + from + ')"></div></div>';
+
+  if (subtotal >= threshold) {
+    return '<div class="fs-block fs-done" aria-live="polite">' +
+      '<p class="fs-msg"><svg class="fs-check" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>' + t.ok + '</p>' +
+      bar + '</div>';
+  }
+
+  var remaining = Math.round((threshold - subtotal) * 100) / 100;
+  var html = '<div class="fs-block" aria-live="polite">' +
+    '<p class="fs-msg">' + t.rem.replace('{amt}', '<strong>' + _fsMoney(remaining) + '</strong>') + '</p>' + bar;
+
+  var sug = getFreeShippingSuggestion(remaining);
+  if (sug) {
+    var names = PRODUCT_NAMES[_fsLang()] || PRODUCT_NAMES.fr;
+    var name = names[sug.id] || PRODUCTS[sug.id].name;
+    html += '<div class="fs-suggest">' +
+      '<img class="fs-s-img" src="' + PRODUCTS[sug.id].image + '" alt="" loading="lazy" width="52" height="52">' +
+      '<div class="fs-s-info"><span class="fs-s-label">' + t.with + '</span>' +
+        '<span class="fs-s-name">' + name + '</span>' +
+        '<span class="fs-s-price">' + _fsMoney(sug.price) + '</span></div>' +
+      '<button type="button" class="fs-add" onclick="freeShippingAdd(\'' + sug.id + '\',\'' + ctx + '\')">' + t.add + '</button>' +
+    '</div>';
+  }
+  return html + '</div>';
+}
+
+// Anime la barre depuis sa valeur précédente jusqu'à la nouvelle.
+function animateFreeShippingBars(root) {
+  var fills = (root || document).querySelectorAll('.fs-fill[data-to]');
+  if (!fills.length) return;
+  requestAnimationFrame(function () {
+    requestAnimationFrame(function () {
+      fills.forEach(function (f) { f.style.transform = 'scaleX(' + f.getAttribute('data-to') + ')'; });
+    });
+  });
+}
+
+// Ajoute le produit suggéré sans quitter le tiroir ni la page.
+function freeShippingAdd(id, ctx) {
+  if (!PRODUCTS[id]) return;
+  var cart = getCart();
+  var existing = cart.find(function (i) { return i.id === id; });
+  if (existing) existing.qty += 1; else cart.push({ id: id, qty: 1 });
+  saveCart(cart);
+  if (ctx === 'page' && typeof renderCart === 'function') renderCart();
+  else _renderDrawerItems();
+}
+
+function _injectFreeShippingCSS() {
+  if (document.getElementById('fs-block-css')) return;
+  var s = document.createElement('style');
+  s.id = 'fs-block-css';
+  s.textContent = [
+    '.fs-block{background:var(--warm,#F2E8DD);padding:14px 16px 16px;margin:0 0 16px;border-radius:2px;}',
+    '.fs-msg{margin:0 0 10px;font-size:13px;line-height:1.45;color:var(--dark,#1C1612);}',
+    '.fs-msg strong{font-weight:600;color:var(--dark,#1C1612);white-space:nowrap;}',
+    '.fs-track{height:6px;background:rgba(184,151,90,0.22);border-radius:3px;overflow:hidden;}',
+    '.fs-fill{height:100%;width:100%;background:var(--gold,#B8975A);border-radius:3px;transform-origin:left center;transition:transform .7s cubic-bezier(0.25,1,0.5,1);}',
+    '.fs-done{background:#E6EFE3;}',
+    '.fs-done .fs-msg{display:flex;align-items:center;gap:8px;color:#2F5E3D;font-weight:500;}',
+    '.fs-done .fs-track{background:rgba(47,94,61,0.15);}',
+    '.fs-done .fs-fill{background:#3F7A50;}',
+    '.fs-check{width:18px;height:18px;flex-shrink:0;padding:2px;border-radius:50%;background:#3F7A50;color:#fff;box-sizing:border-box;}',
+    '.fs-suggest{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(184,151,90,0.25);}',
+    '.fs-s-img{width:52px;height:52px;object-fit:contain;background:var(--cream,#FAF6F1);flex-shrink:0;}',
+    '.fs-s-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;}',
+    '.fs-s-label{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid,#6B5B4E);}',
+    '.fs-s-name{font-size:12px;line-height:1.35;color:var(--dark,#1C1612);}',
+    '.fs-s-price{font-family:var(--font-serif,Georgia,serif);font-size:15px;color:var(--gold,#B8975A);}',
+    '.fs-add{flex-shrink:0;min-height:40px;padding:0 16px;background:var(--dark,#1C1612);color:var(--cream,#FAF6F1);border:1px solid var(--dark,#1C1612);font-family:inherit;font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .25s,color .25s;}',
+    '.fs-add:hover{background:transparent;color:var(--dark,#1C1612);}',
+    '.fs-add:focus-visible{outline:2px solid var(--gold,#B8975A);outline-offset:2px;}',
+    '@media (prefers-reduced-motion:reduce){.fs-fill{transition:none;}}'
+  ].join('');
+  document.head.appendChild(s);
+}
+
 /* ── Mini-panier drawer ── */
 
 function _injectDrawerCSS() {
@@ -289,7 +449,7 @@ function _injectDrawerCSS() {
     '.drawer-subtotal{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;}',
     '.drawer-subtotal-label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid,#6B5B4E);}',
     '.drawer-subtotal-amount{font-family:var(--font-serif,Georgia,serif);font-size:22px;color:var(--dark,#1C1612);}',
-    '.drawer-shipping-note{font-size:11px;color:var(--light,#A8958A);margin-bottom:16px;text-align:center;}',
+    '.drawer-subtotal + .drawer-cta{margin-top:14px;}',
     '.drawer-cta{display:block;width:100%;padding:15px;background:var(--dark,#1C1612);color:var(--cream,#FAF6F1);text-align:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:1px solid var(--dark,#1C1612);transition:all .3s;margin-bottom:10px;box-sizing:border-box;}',
     '.drawer-cta:hover{background:transparent;color:var(--dark,#1C1612);}',
     '.drawer-continue{display:block;width:100%;padding:8px;background:none;border:none;cursor:pointer;font-size:11px;color:var(--light,#A8958A);letter-spacing:.12em;text-transform:uppercase;text-align:center;}',
@@ -341,16 +501,10 @@ function _renderDrawerItems() {
   var amountEl = document.querySelector('.drawer-subtotal-amount');
   if (amountEl) amountEl.textContent = subtotal.toFixed(2).replace('.', ',') + ' €';
 
-  var noteEl = document.querySelector('.drawer-shipping-note');
-  if (noteEl) {
-    if (subtotal >= 45) {
-      noteEl.textContent = '✓ Livraison Mondial Relay offerte';
-      noteEl.style.color = '#4a7c59';
-    } else {
-      var rem = (45 - subtotal).toFixed(2).replace('.', ',');
-      noteEl.textContent = 'Plus que ' + rem + ' € pour la livraison offerte';
-      noteEl.style.color = '';
-    }
+  var fsEl = document.querySelector('.drawer-free-shipping');
+  if (fsEl) {
+    fsEl.innerHTML = renderFreeShippingBlock('drawer');
+    animateFreeShippingBars(fsEl);
   }
 }
 
@@ -374,6 +528,7 @@ function _handleDrawerKey(e) {
 
 function openCartDrawer() {
   _injectDrawerCSS();
+  _injectFreeShippingCSS();
 
   var overlay = document.querySelector('.drawer-overlay');
   var drawer = document.querySelector('.cart-drawer');
@@ -393,11 +548,11 @@ function openCartDrawer() {
       '</div>' +
       '<div class="drawer-items"></div>' +
       '<div class="drawer-footer">' +
+        '<div class="drawer-free-shipping"></div>' +
         '<div class="drawer-subtotal">' +
           '<span class="drawer-subtotal-label">Sous-total</span>' +
           '<span class="drawer-subtotal-amount"></span>' +
         '</div>' +
-        '<p class="drawer-shipping-note"></p>' +
         '<a href="' + _getCartHref() + '" class="drawer-cta">Commander →</a>' +
         '<button class="drawer-continue" onclick="closeCartDrawer()">Continuer mes achats</button>' +
       '</div>';
