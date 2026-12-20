@@ -239,3 +239,84 @@ nav.nav-scrolled { box-shadow: 0 8px 30px rgba(28, 22, 18, .06); }
 /* Filet de sécurité : jamais de défilement horizontal de la page
    (clip et non hidden, pour garder le menu collant en haut). */
 html, body { max-width: 100%; overflow-x: clip; }
+
+/* ── Très petits écrans (≤ 380 px) ─────────────────────────────────────
+   En-tête : le bouton menu dépassait à droite sur 320 px.
+   Étapes Panier / Livraison / Paiement : dépassaient sur 375 px (surtout en allemand). */
+@media (max-width: 380px) {
+  html body nav { padding: 0 12px !important; }
+  html body .nav-logo { font-size: 17px !important; letter-spacing: .04em !important; }
+  html body .nav-right { gap: 8px !important; }
+  html body .lang-btn { padding: 4px 6px !important; }
+}
+@media (max-width: 480px) {
+  .progress-bar { padding-left: 8px !important; padding-right: 8px !important; }
+  .progress-step { gap: 6px !important; font-size: 10px !important; letter-spacing: .06em !important; }
+  .progress-num { width: 22px !important; height: 22px !important; font-size: 11px !important; flex-shrink: 0; }
+  .progress-divider { width: 14px !important; margin: 0 6px !important; flex-shrink: 1; }
+}
+
+/* ── Mobile : aucune colonne ne doit s'élargir au-delà de l'écran ───────── */
+@media (max-width: 600px) {
+  /* checkout : la colonne formulaire suivait son contenu le plus large */
+  .checkout-layout { grid-template-columns: minmax(0, 1fr) !important; }
+  .checkout-form-col, .checkout-summary-col { min-width: 0 !important; }
+  .btn-relay { white-space: normal !important; max-width: 100%; }
+  /* panier : ligne d'article et sac cadeau trop larges à 320 px */
+  .cart-section { grid-template-columns: minmax(0, 1fr) !important; }
+  .cart-section > * { min-width: 0; }
+  .cart-item { grid-template-columns: minmax(0, 1fr) auto auto !important; }
+  .cart-item-info { min-width: 0; gap: 12px !important; }
+  .cart-item-info > div { min-width: 0; }
+  .cart-item-name { overflow-wrap: anywhere; }
+  .gift-bag-name { white-space: normal !important; }
+  .gift-bag-body { flex-wrap: wrap; }
+  .gift-bag-info { min-width: 0; }
+  /* contact : newsletter (champ + bouton) et colonnes */
+  .contact-bottom { grid-template-columns: minmax(0, 1fr) !important; }
+  .contact-bottom > * { min-width: 0; }
+  .contact-bottom .nl-form { flex-wrap: wrap; }
+  .contact-bottom .nl-form input { min-width: 0; flex: 1 1 180px; }
+  .contact-bottom .nl-form .nl-submit { flex: 1 1 auto; }
+}
+@media (max-width: 600px) {
+  /* checkout : champ code promo + bouton */
+  .promo-row, .promo-wrap, .promo-form { flex-wrap: wrap; }
+  .promo-row input, .promo-wrap input, .promo-form input { min-width: 0; flex: 1 1 160px; }
+  .promo-btn { flex: 1 1 auto; }
+  /* fiches produits : la colonne image/texte suivait son contenu le plus large */
+  .product-hero { grid-template-columns: minmax(0, 1fr) !important; }
+  .product-hero > * { min-width: 0; }
+  .product-ctas { flex-wrap: wrap; }
+}
+
+@media (max-width: 600px) {
+  /* bloc newsletter des fiches produits : le bouton était coupé à droite sur 320 px */
+  .newsletter-form { flex-wrap: wrap; }
+  .newsletter-form input { min-width: 0; flex: 1 1 180px; }
+  .newsletter-form .newsletter-btn { flex: 1 1 auto; }
+}
+@media (max-width: 600px) {
+  /* cartes produits : le prix barré passe à la ligne au lieu de sortir de la carte */
+  .product-price, .product-price-row, .pack-price-row, .pack-price { flex-wrap: wrap; row-gap: 2px; }
+  /* accueil : le grand titre (52 px) dépassait de l'écran avec les mots longs (« Zufriedenheit ») */
+  .hero { grid-template-columns: minmax(0, 1fr) !important; }
+  .hero-left { min-width: 0; }
+  .hero-title { font-size: clamp(28px, 9vw, 52px) !important; overflow-wrap: anywhere; }
+}
+@media (max-width: 600px) {
+  /* accueil : boutons Découvrir / Notre histoire et chiffres clés sur 320 px */
+  .hero-ctas { flex-wrap: wrap; gap: 12px !important; }
+  .hero-ctas > a { flex: 1 1 auto; text-align: center; padding-left: 18px !important; padding-right: 18px !important; }
+  .hero-stats { gap: 16px !important; flex-wrap: wrap; }
+  .hero-stats > * { min-width: 0; }
+  .stat-num { font-size: clamp(24px, 8vw, 32px) !important; }
+}
+@media (max-width: 600px) {
+  /* Notre histoire : cartes « valeurs » trop larges avec les mots longs (allemand, néerlandais) */
+  .values-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+  .value-card { min-width: 0; padding: 24px 12px !important; overflow-wrap: anywhere; hyphens: auto; }
+}
+@media (max-width: 400px) {
+  .values-grid { grid-template-columns: minmax(0, 1fr) !important; }
+}

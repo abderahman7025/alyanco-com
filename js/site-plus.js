@@ -92,3 +92,93 @@
     }, { passive: true });
   }
 })();
+
+/* ── Insécables ─────────────────────────────────────────────────────────
+   Prix (« 6,30 € »), délais (« (24–48 h) », « 3–5 jours ouvrés »),
+   pourcentages (« −14 % »), notes (« 4,9/5 », « 4,8★ ») et dates ne doivent
+   jamais être coupés sur deux lignes : s'il manque de place, l'élément entier
+   passe à la ligne. On les entoure d'un <span class="nw"> (white-space: nowrap),
+   y compris dans les textes ajoutés après coup (traductions, panier, tiroir). */
+(function () {
+  'use strict';
+  if (!window.MutationObserver || !document.createTreeWalker) return;
+  var MONTHS = 'janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|' +
+    'january|february|march|april|june|july|august|september|october|november|december|' +
+    'januar|februar|märz|juni|juli|oktober|dezember|enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|' +
+    'gennaio|febbraio|aprile|maggio|giugno|luglio|settembre|ottobre|dicembre|janeiro|fevereiro|março|maio|junho|julho|setembro|outubro|novembro|dezembro|' +
+    'januari|februari|maart|mei|augustus';
+  var UNITS = 'heures ouvrées|jours ouvrés|jours|business hours|business days|days|hours|werkuren|werkdagen|dagen|' +
+    'Werkstunden|Werktage|Tage|ore lavorative|giorni lavorativi|giorni|h úteis|dias úteis|dias|h hábiles|días hábiles|días|minutes|minuti|minutos|Minuten|minuten|h|u|j';
+  var RE = new RegExp(
+    '\\(\\d+\\s?[–-]\\s?\\d+[^()]{0,28}\\)' +                                  // (24–48 h)
+    '|\\d+\\s?[–-]\\s?\\d+(?:\\s?(?:' + UNITS + ')(?![\\wÀ-ÿ]))?' +             // 48–72 h, 3–5 jours ouvrés
+    '|[−-]?\\s?\\d+(?:[.,]\\d+)?\\s?%' +                                       // −14 %
+    '|€\\s?\\d+(?:[.,]\\d{1,2})?|\\d+(?:[  .]\\d{3})*(?:[.,]\\d{1,2})?\\s?€' + // 6,30 € / €45
+    '|\\d[.,]\\d\\s?\\/\\s?5|\\d[.,]\\d\\s?★' +                                // 4,9/5, 4,8★
+    '|\\b\\d{1,2}(?:er)?\\s(?:' + MONTHS + ')\\s\\d{4}|\\b(?:' + MONTHS + ')\\s\\d{4}', // 18 décembre 2026, Mars 2026
+    'gi');
+  var SKIP = /^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|INPUT|SELECT|OPTION|TITLE|SVG|CODE|PRE)$/;
+
+  function css() {
+    if (document.getElementById('nw-css')) return;
+    var s = document.createElement('style');
+    s.id = 'nw-css';
+    s.textContent = '.nw{white-space:nowrap;}';
+    document.head.appendChild(s);
+  }
+
+  function wrapText(node) {
+    var el = node.parentNode;
+    if (!el || el.nodeType !== 1) return;
+    if (SKIP.test(el.nodeName.toUpperCase()) || (el.classList && el.classList.contains('nw')) || el.isContentEditable) return;
+    if (el.closest && el.closest('svg,.nw,[contenteditable="true"]')) return;
+    var text = node.data;
+    RE.lastIndex = 0;
+    if (!RE.test(text)) return;
+    RE.lastIndex = 0;
+    var frag = document.createDocumentFragment(), last = 0, m;
+    while ((m = RE.exec(text))) {
+      if (!m[0]) { RE.lastIndex++; continue; }
+      if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+      var span = document.createElement('span');
+      span.className = 'nw';
+      span.textContent = m[0];
+      frag.appendChild(span);
+      last = m.index + m[0].length;
+    }
+    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    // Dans un conteneur flex ou grid, chaque morceau deviendrait un bloc séparé
+    // (phrase éclatée en colonnes) : on garde la phrase d'un seul tenant.
+    var d = getComputedStyle(el).display;
+    if (/flex|grid/.test(d)) {
+      var host = document.createElement('span');
+      host.className = 'nw-host';
+      host.appendChild(frag);
+      el.replaceChild(host, node);
+      return;
+    }
+    el.replaceChild(frag, node);
+  }
+
+  function scan(root) {
+    if (!root) return;
+    if (root.nodeType === 3) { wrapText(root); return; }
+    if (root.nodeType !== 1 || SKIP.test(root.nodeName.toUpperCase())) return;
+    var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), list = [], n;
+    while ((n = tw.nextNode())) list.push(n);
+    list.forEach(wrapText);
+  }
+
+  function start() {
+    css();
+    scan(document.body);
+    new MutationObserver(function (muts) {
+      muts.forEach(function (m) {
+        if (m.type === 'characterData') wrapText(m.target);
+        else m.addedNodes.forEach(scan);
+      });
+    }).observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
