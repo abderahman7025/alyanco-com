@@ -106,7 +106,7 @@ window.ALYA_T_ES = {
     val2_text:   'Cero plástico innecesario, cabezales biodegradables, guantes sin producto químico. Cuidarte sin dañar el planeta.',
     val3_title:  'Certificado OEKO TEX®',
     val3_text:   'Nuestros guantes están certificados OEKO TEX® Standard 100 — ninguna sustancia tóxica en la producción. Una garantía de calidad y seguridad.',
-    val4_title:  'Envío 48–72h Gratuito',
+    val4_title:  'Envío Mondial Relay gratis desde 45 €',
     val4_text:   'Envío Mondial Relay 48–72h gratuito desde €45 de compra. Todos nuestros productos están en stock en Francia, listos para ser enviados de inmediato.',
 
     test_ey:     'Opiniones de clientes',
@@ -312,7 +312,7 @@ window.ALYA_T_ES = {
     eyebrow:    'Atención al cliente',
     title:      'Tu<br><em>Envío</em>',
     sub:        'Envío Mondial Relay 48–72h gratis desde 45 € de compra.',
-    i1_title:   'Gratis desde 45€',
+    i1_title:   'Mondial Relay: gratis desde 45 €',
     i1_text:    'El envío Mondial Relay es gratuito desde 45 €. Por debajo, se cobran gastos según el peso.',
     i2_title:   'Envío rápido',
     i2_text:    'Tus pedidos se envían en 24–48 h hábiles. Entrega en 48–72h vía Mondial Relay.',

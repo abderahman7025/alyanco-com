@@ -106,7 +106,7 @@ window.ALYA_T_IT = {
     val2_text:   'Zero plastica inutile, testine biodegradabili, guanti senza prodotto chimico. Prendersi cura di sé senza danneggiare il pianeta.',
     val3_title:  'Certificato OEKO TEX®',
     val3_text:   'I nostri guanti sono certificati OEKO TEX® Standard 100 — nessuna sostanza tossica nella produzione. Una garanzia di qualità e sicurezza.',
-    val4_title:  'Consegna 48–72h Gratuita',
+    val4_title:  'Spedizione Mondial Relay gratuita da 45 €',
     val4_text:   'Consegna Mondial Relay 48–72h gratuita da €45 di acquisto. Tutti i nostri prodotti sono in stock in Francia, pronti per essere spediti immediatamente.',
 
     test_ey:     'Recensioni clienti',
@@ -312,7 +312,7 @@ window.ALYA_T_IT = {
     eyebrow:    'Servizio clienti',
     title:      'La tua<br><em>Spedizione</em>',
     sub:        'Spedizione Mondial Relay 48–72h gratuita da 45 € di acquisto.',
-    i1_title:   'Gratuita da 45€',
+    i1_title:   'Mondial Relay: gratuita da 45 €',
     i1_text:    'La spedizione Mondial Relay è gratuita da 45 €. Al di sotto, si applicano costi in base al peso.',
     i2_title:   'Spedizione rapida',
     i2_text:    'I tuoi ordini vengono spediti entro 24–48 ore lavorative. Consegna in 48–72h via Mondial Relay.',

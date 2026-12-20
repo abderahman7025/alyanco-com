@@ -106,7 +106,7 @@ window.ALYA_T_DE = {
     val2_text:   'Kein unnötiger Kunststoff, biologisch abbaubare Ersatzköpfe, Handschuhe ohne chemisches Produkt. Sich selbst pflegen, ohne dem Planeten zu schaden.',
     val3_title:  'OEKO TEX® Zertifiziert',
     val3_text:   'Unsere Handschuhe sind OEKO TEX® Standard 100 zertifiziert — keine giftigen Substanzen in der Produktion. Eine Garantie für Qualität und Sicherheit.',
-    val4_title:  'Kostenlose 48–72h Lieferung',
+    val4_title:  'Kostenloser Mondial Relay Versand ab 45 €',
     val4_text:   'Kostenlose Mondial Relay 48–72h Lieferung ab €45 Einkauf. Alle unsere Produkte sind auf Lager in Frankreich, bereit sofort versandt zu werden.',
 
     test_ey:     'Kundenbewertungen',
@@ -312,7 +312,7 @@ window.ALYA_T_DE = {
     eyebrow:    'Kundenservice',
     title:      'Ihr<br><em>Versand</em>',
     sub:        'Kostenloser Mondial Relay 48–72h Versand ab 45 € Einkauf.',
-    i1_title:   'Kostenlos ab 45€',
+    i1_title:   'Mondial Relay: kostenlos ab 45 €',
     i1_text:    'Mondial Relay Lieferung ist ab 45 € kostenlos. Darunter werden Versandkosten nach Gewicht berechnet.',
     i2_title:   'Schneller Versand',
     i2_text:    'Ihre Bestellungen werden innerhalb von 24–48 Werkstunden versandt. Lieferung in 48–72h über Mondial Relay.',

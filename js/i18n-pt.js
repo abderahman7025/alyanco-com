@@ -106,7 +106,7 @@ window.ALYA_T_PT = {
     val2_text:   'Zero plástico desnecessário, cabeças biodegradáveis, luvas sem produto químico. Cuidar de si sem prejudicar o planeta.',
     val3_title:  'Certificado OEKO TEX®',
     val3_text:   'As nossas luvas são certificadas OEKO TEX® Standard 100 — nenhuma substância tóxica na produção. Uma garantia de qualidade e segurança.',
-    val4_title:  'Envio 48–72h Gratuito',
+    val4_title:  'Envio Mondial Relay grátis a partir de 45 €',
     val4_text:   'Envio Mondial Relay 48–72h gratuito a partir de €45 de compra. Todos os nossos produtos estão em stock em França, prontos para serem enviados imediatamente.',
 
     test_ey:     'Avaliações de clientes',
@@ -312,7 +312,7 @@ window.ALYA_T_PT = {
     eyebrow:    'Serviço ao cliente',
     title:      'O teu<br><em>Envio</em>',
     sub:        'Envio Mondial Relay 48–72h gratuito a partir de 45 € de compra.',
-    i1_title:   'Gratuito a partir de 45€',
+    i1_title:   'Mondial Relay: grátis a partir de 45 €',
     i1_text:    'O envio Mondial Relay é gratuito a partir de 45 €. Abaixo deste valor, aplicam-se custos consoante o peso.',
     i2_title:   'Envio rápido',
     i2_text:    'As tuas encomendas são enviadas em 24–48 h úteis. Entrega em 48–72h via Mondial Relay.',

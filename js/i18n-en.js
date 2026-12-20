@@ -116,7 +116,7 @@ window.ALYA_T_EN = {
     val2_text:   'Zero unnecessary plastic, biodegradable replacement heads, chemical-free gloves. Take care of yourself without harming the planet.',
     val3_title:  'OEKO TEX® Certified',
     val3_text:   'Our gloves are OEKO TEX® Standard 100 certified — no toxic substances in production. A guarantee of quality and safety.',
-    val4_title:  'Free 48–72h Delivery',
+    val4_title:  'Free Mondial Relay delivery from €45',
     val4_text:   'Free Mondial Relay 48–72h delivery from €45 purchase. All our products are in stock in France, ready to be dispatched immediately.',
 
     /* Testimonials */
@@ -333,7 +333,7 @@ window.ALYA_T_EN = {
     eyebrow:    'Customer service',
     title:      'Your<br><em>Shipping</em>',
     sub:        'Free Mondial Relay 48–72h delivery from €45 purchase. We support you at every step of your order.',
-    i1_title:   'Free from €45',
+    i1_title:   'Mondial Relay: free from €45',
     i1_text:    'Mondial Relay delivery is free from €45. Below this threshold, shipping is charged by weight.',
     i2_title:   'Fast shipping',
     i2_text:    'Your orders are dispatched within 24–48 business hours. Delivery in 48–72h via Mondial Relay across France.',

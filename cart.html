@@ -247,7 +247,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 <script src="/api/prices"></script>
-<script src="cart.js?v=9"></script>
+<script src="cart.js?v=10"></script>
 <script>
 const dot = document.getElementById('cursorDot'), ring = document.getElementById('cursorRing');
 let mx=0,my=0,rx=0,ry=0;
@@ -428,15 +428,11 @@ function renderCart() {
     deliveryText = '<div class="summary-line delivery"><span>'+CT.delivery+'</span><span style="color:#4a7c59;font-weight:500">'+CT.free+'</span></div>';
   } else {
     deliveryText = '<div class="summary-line"><span>'+CT.delivery+'<br><small style="color:var(--light);font-size:12px">'+CT.weight_pre+weight+CT.weight_suf+'</small></span><span>'+fmt(delivery)+'</span></div>';
-    if (carrier === 'colissimo' && subtotal >= SHIP.freeThreshold && freeShippingCountry(shipCountry)) {
-      /* La gratuité ne concerne que Mondial Relay : on le dit clairement */
-      deliveryText += '<div class="free-delivery-bar">'+_fill(_shipT().col_note, { m: SHIP.carriers['mondial-relay'].name })+'</div>';
-    }
   }
 
   /* ── bloc livraison offerte (pays éligibles uniquement) ── */
   _injectFsbCSS();
-  deliveryText += freeShipBlockHTML(subtotal, shipCountry);
+  deliveryText += freeShipBlockHTML(subtotal, shipCountry, carrier); // affiché aussi avec Colissimo
 
   /* ── gift bag section ── */
   var giftItem = items.find(function(i){ return i.id === 'sac-cadeau'; });
@@ -515,7 +511,7 @@ function removeItem(id) { removeFromCart(id); renderCart(); }
 
 renderCart();
 </script>
-<script src="/newsletter-popup.js?v=2"></script>
+<script src="/newsletter-popup.js?v=3"></script>
 <script src="/js/i18n.js"></script>
 <script src="/js/site-plus.js?v=2" defer></script>
 </body>

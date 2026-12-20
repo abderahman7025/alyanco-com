@@ -106,7 +106,7 @@ window.ALYA_T_NL = {
     val2_text:   'Geen onnodig plastic, biologisch afbreekbare opzetborstels, handschoenen zonder chemisch product. Voor uzelf zorgen zonder de planeet te schaden.',
     val3_title:  'OEKO TEX® Gecertificeerd',
     val3_text:   'Onze handschoenen zijn OEKO TEX® Standard 100 gecertificeerd — geen giftige stoffen in de productie. Een garantie van kwaliteit en veiligheid.',
-    val4_title:  'Gratis 48–72u Levering',
+    val4_title:  'Gratis Mondial Relay levering vanaf €45',
     val4_text:   'Gratis Mondial Relay 48–72u levering vanaf €45 aankoop. Al onze producten zijn op voorraad in Frankrijk, klaar om direct verzonden te worden.',
 
     test_ey:     'Klantbeoordelingen',
@@ -312,7 +312,7 @@ window.ALYA_T_NL = {
     eyebrow:    'Klantenservice',
     title:      'Uw<br><em>Verzending</em>',
     sub:        'Gratis Mondial Relay 48–72u levering vanaf €45 aankoop.',
-    i1_title:   'Gratis vanaf €45',
+    i1_title:   'Mondial Relay: gratis vanaf €45',
     i1_text:    'Mondial Relay levering is gratis vanaf €45. Onder dit bedrag worden kosten per gewicht berekend.',
     i2_title:   'Snelle verzending',
     i2_text:    'Uw bestellingen worden binnen 24–48 werkuren verzonden. Levering in 48–72u via Mondial Relay.',
