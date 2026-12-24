@@ -320,6 +320,37 @@ export default async function handler(req, res) {
     [15000,28043],[20000,28044],[25000,28045],[30000,28046]
   ];
 
+  // Méthode Sendcloud pour un pays donné : lue dans le compte Sendcloud (méthodes activées).
+  // On garde celle du bon transporteur, qui livre ce pays, dont la tranche de poids
+  // convient, avec point relais pour Mondial Relay, sans pour Colissimo ; la moins chère.
+  async function findSendcloudMethod(auth, carrier, country, weightG, servicePointId) {
+    const qs = new URLSearchParams({ to_country: country });
+    if (servicePointId) qs.append('service_point_id', String(servicePointId));
+    const r = await fetch('https://panel.sendcloud.sc/api/v2/shipping_methods?' + qs.toString(), {
+      headers: { 'Authorization': `Basic ${auth}` }
+    });
+    if (!r.ok) throw new Error('Sendcloud shipping_methods ' + r.status);
+    const data = await r.json();
+    const kg = weightG / 1000;
+    const wantCarrier = carrier === 'colissimo' ? 'colissimo' : 'mondial_relay';
+    const wantPoint = carrier !== 'colissimo';
+    const ok = (data.shipping_methods || []).filter(m => {
+      if (String(m.carrier || '').toLowerCase() !== wantCarrier) return false;
+      const sp = m.service_point_input === 'required';
+      if (sp !== wantPoint) return false;
+      const min = parseFloat(m.min_weight || 0), max = parseFloat(m.max_weight || 0);
+      if (kg < min || (max && kg > max)) return false;
+      return (m.countries || []).some(c => String(c.iso_2 || '').toUpperCase() === country);
+    });
+    if (!ok.length) return null;
+    const price = m => {
+      const c = (m.countries || []).find(c => String(c.iso_2 || '').toUpperCase() === country);
+      return c && c.price != null ? parseFloat(c.price) : Infinity;
+    };
+    ok.sort((a, b) => price(a) - price(b) || parseFloat(a.max_weight || 0) - parseFloat(b.max_weight || 0));
+    return ok[0].id;
+  }
+
   function getShippingMethodId(carrier, weightG) {
     const table = carrier === 'colissimo' ? COLISSIMO_IDS : MONDIAL_RELAY_IDS;
     for (const [maxW, id] of table) {
@@ -338,8 +369,16 @@ export default async function handler(req, res) {
     try {
       const weightG = totalWeight || 200;
       const weightKg = Math.max(0.01, weightG / 1000).toFixed(3);
-      const methodId = getShippingMethodId(shipping, weightG);
       const auth = Buffer.from(`${scPublic}:${scSecret}`).toString('base64');
+      const destCountry = String(pays || 'FR').toUpperCase();
+      // France : IDs connus ci-dessus. Autres pays : les IDs France sont refusés par
+      // Sendcloud (« Invalid shipment.id ») : on demande à Sendcloud la bonne méthode.
+      let methodId = destCountry === 'FR' ? getShippingMethodId(shipping, weightG) : null;
+      if (!methodId) {
+        methodId = await findSendcloudMethod(auth, shipping, destCountry, weightG,
+          (shipping === 'mondial-relay' && relayPoint) ? relayPoint.id : null);
+        if (!methodId) throw new Error(`Aucune méthode Sendcloud ${shipping} trouvée pour ${destCountry} (${weightG} g)`);
+      }
 
       const scRes = await fetch('https://panel.sendcloud.sc/api/v2/parcels', {
         method: 'POST',
