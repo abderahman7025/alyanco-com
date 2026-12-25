@@ -735,7 +735,7 @@ window.ALYA_T_EN = {
       faq_title:   'Frequently asked <em>questions</em>',
       faq: [
         ['Does Siwak really whiten teeth?', 'Yes. Siwak wood contains natural whitening agents — silica, bicarbonate and active enzymes — that progressively eliminate surface stains without damaging enamel. Results visible from 2 to 4 weeks of regular use.'],
-        ['How do I use the Siwak toothbrush?', 'Lightly wet the head, apply a touch of toothpaste if you wish, and brush with gentle circular movements for 2 minutes, morning and evening. The natural wood releases its active ingredients on contact with moisture.'],
+        ['How do I use the Siwak toothbrush?', 'Lightly wet the head, add a pinch of our siwak powder if you wish (no industrial toothpaste), and brush with gentle circular movements for 2 minutes, morning and evening. The natural wood releases its active ingredients on contact with moisture.'],
         ['How long does a replacement head last?', 'About 3 to 4 weeks with daily morning and evening use. Replace the head as soon as the wood fibres spread or flatten — this is a sign that effectiveness is reducing.'],
         ['Is it suitable for children and pregnant women?', 'It is not recommended for children under 6. From age 6, under parental supervision, it can be used. Pregnant women can use it without any restriction — Siwak is 100% natural.'],
         ['Can I use it without toothpaste?', 'Yes, absolutely. Siwak wood naturally has antibacterial, remineralising and anti-inflammatory properties recognised by the WHO. You can use it alone, or combine it with our toothpowder for enhanced effect.']
@@ -1079,7 +1079,7 @@ window.ALYA_T_EN = {
       faq_title:   'Frequently asked <em>questions</em>',
       faq: [
         ['Does Siwak really whiten teeth?', 'Yes. Siwak wood contains natural whitening agents — silica, bicarbonate and active enzymes — that progressively eliminate surface stains without damaging enamel. Results visible from 2 to 4 weeks of regular use.'],
-        ['How do I use the Siwak toothbrush?', 'Lightly wet the head, apply a touch of toothpaste if you wish, and brush with gentle circular movements for 2 minutes, morning and evening. The natural wood releases its active ingredients on contact with moisture.'],
+        ['How do I use the Siwak toothbrush?', 'Lightly wet the head, add a pinch of our siwak powder if you wish (no industrial toothpaste), and brush with gentle circular movements for 2 minutes, morning and evening. The natural wood releases its active ingredients on contact with moisture.'],
         ['How long does a replacement head last?', 'About 3 to 4 weeks with daily morning and evening use. Replace the head as soon as the wood fibres spread or flatten.'],
         ['Is it suitable for children and pregnant women?', 'It is not recommended for children under 6. From age 6, under parental supervision, it can be used. Pregnant women can use it without restriction — Siwak is 100% natural.'],
         ['Can I use it without toothpaste?', 'Yes, absolutely. Siwak wood naturally has antibacterial, remineralising and anti-inflammatory properties recognised by the WHO. You can use it alone or combine it with the included toothpowder for enhanced effect.']
