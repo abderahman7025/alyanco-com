@@ -373,7 +373,7 @@
         var q = items[i].querySelector('.faq-question span:first-child');
         var a = items[i].querySelector('.faq-answer p');
         if (q) q.textContent = qa[0];
-        if (a) a.textContent = qa[1];
+        if (a) a.innerHTML = qa[1];
       });
     }
 
@@ -483,7 +483,7 @@
         var q = items[i].querySelector('.faq-question span:first-child');
         var a = items[i].querySelector('.faq-answer p');
         if (q) q.textContent = qa[0];
-        if (a) a.textContent = qa[1];
+        if (a) a.innerHTML = qa[1];
       });
     }
 
